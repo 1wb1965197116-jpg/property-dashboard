@@ -1,0 +1,12 @@
+services:
+  - type: web
+    name: property-dashboard
+    runtime: python
+    buildCommand: python -m compileall -q .
+    startCommand: python3 server.py
+    healthCheckPath: /health
+    envVars:
+      - key: GEMINI_API_KEY
+        sync: false
+      - key: ELEVENLABS_API_KEY
+        sync: false
