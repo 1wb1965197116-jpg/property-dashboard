@@ -100,11 +100,11 @@
     "units": null,
     "bedrooms": null,
     "financing_type": "sheriff sale",
-    "financing_details": "Sheriff sale FOR-25001822; recorded sale date 2/22/2027. Historical snapshot; verify with the county.",
-    "source_url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2296050431",
+    "financing_details": "Sheriff sale FOR-25001822; listed sale date 2/22/2027; status: Court Ordered Plaintiff Adjournment. Plaintiff: BC Loan Fund, LLC. Defendant: Barker Circle Partnership,LLC & Fort Monmouth Economic Revitalization Authority. County property description and notice: 2000 Avenue of Memories Oceanport, NJ 07703 Tax Block 110 n/k/a Tax Block 110.20, Tax Lot 1 on the Official Tax Map of the Borough of Oceanport 2200 Avenue of Memories Tax Block 110 n/k/a Tax Block 110.21, Tax Lot 1 on the Official Tax Map of the Borough of Oceanport 200-500 Barker Circle Drive Tax Block 110 n/k/a Tax Block 110.23, Tax Lot 1 on the Official Tax Map of the Borough of Oceanport 100 Barker Circle Drive Oceanport, NJ 07703 Tax Block 110 n/k/a Tax Block 110.22, Tax Lot 1 on the Official Tax Map of the Borough of Oceanport CONDITIONS OF SALE: This sale is subject to (i) unpaid taxes and assessments, of any kind or nature, including outstanding real estate taxes; (ii) water, sewer and other utility charges that may encumber the Property; (iii) such liens, easements and other encumbrances that run with the Property and that a title search will reveal, including any liens arising prior to the execution, delivery and recording of foreclosing Plaintiff’s mortgages; (iv) any contractual, statutory and other rights of Fort Monmouth Economic Revitalization Authority (“FMERA”) under that certain Purchase and Sale Agreementand Redevelopment Agreement dated November 7, 2019, as amended (“PSARA”) and related quitclaims deeds and ground leases by and between FMERA and defendant Barker Circle Partnership, LLC (by assignment from its predecessor), including without limitation qualified rights of reverter, repurchase, redevelopment enforcement and successor obligations, as further described and limited in the PSARA and related documents and instruments, which are of public record; (v) other rights, if any, of any federal, state or municipal governmental entity that run with the Property, including state, county, municipal or local rules, laws, regulations, ordinances and statutes, including zoning and environmental laws, which may be applicable; (vi) rights of tenants or occupants of the premises, if any; (vii) any,other liens, claims encumbrances, easements, reversions, restrictions of record, other rights or such state of facts which might be revealed by a reasonable inspection and/or survey of the Property; (viii) Sheriff’s fees and costs of sale; and (ix) advances for taxes, assessments and preservation of the Property, made by Plaintiff, if any.",
+    "source_url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2296196057",
     "photo_url": null,
     "date_found": null,
-    "equity_note": null,
+    "equity_note": "County sheriff sale snapshot 12/14/2026: Approx. Judgment field $10,840,376.04; published notice judgment not found. Judgment figures are not asking prices; verify with the county. Source: https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2296196057 Conflicting or unverified amounts; price left blank.",
     "snapshot_date": "2026-12-14"
   },
   {
@@ -1694,7 +1694,7 @@
   {
     "id": "monmouth_sheriff-FOR-26002509",
     "address": "602 Palmer Avenue Middletown NJ 07748",
-    "town": null,
+    "town": "Middletown",
     "county": "Monmouth",
     "state": "NJ",
     "price": null,
@@ -1702,11 +1702,11 @@
     "units": null,
     "bedrooms": null,
     "financing_type": "sheriff sale",
-    "financing_details": "Sheriff sale FOR-26002509; recorded sale date 2/8/2027. Historical snapshot; verify with the county.",
-    "source_url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2296051143",
+    "financing_details": "Sheriff sale FOR-26002509; listed sale date 2/8/2027; status: Scheduled. Plaintiff: Weichert Financial Services. Defendant: James Munnelly, et al.. County property description and notice: Shaun Golden MONMOUNTY COUNTY SHERIFF NOTICE OF FORECLOSURE SALE SUPERIOR COURT OF NEW JERSEY MONMOUTH COUNTY CHANCERY DIVISION Docket No. F00663126 Sheriff’s File # 26002509 PLAINTIFF – Weichert Financial Services vs: DEFENDANTS- James Munnelly, et al. By virtue of a writ of execution in the above stated action to me directed, I shall expose for sale at public vendue, at Monmouth County Sheriff’s Office Public Safety Center, 2500 Kozloski Road, in the township of Freehold, county of Monmouth, New Jersey, on Monday, the 8th day of February, 2027 at 1 o’clock, P.M. prevailing time. The property to be sold is located in Middletown, in the County of Monmouth, State of New Jersey. Lot Block Number if available: Lot and Block: Lot 51, Block 193 Tax Map of the Township of Middletown COMMONLY KNOWN AS: 602 Palmer Avenue Middletown, NJ 07748 Dimensions: 100 FT X 314 FT Nearest Cross Street: Clark Street *Subject to any unpaid taxes, municipal liens or other charges, and any such taxes, charges, liens, insurance premiums or other advances made by plaintiff prior to this sale. All interested parties are to conduct and rely upon their own independent investigation to ascertain whether or not any outstanding interests remain of record and/or have priority over the lien being foreclosed and, if so, the current amount due thereon. If the sale is set aside for any reason, the Purchaser at the sale shall be entitled only to a return of the deposit paid. The Purchaser shall have no further recourse against the Mortgagor, the Mortgagee or the Mortgagee's attorney. The occupancy status of the property is: OCCUPIED BY UNKNOWN Plantiff's good faith estimate of its upset price is $282,462.79 Surplus Money: If after the sale and satisfaction of the mortgage debt, including costs and expenses, there remains any surplus money, the money will be deposited into the Superior Court Trust Fund and any person claiming the surplus, or any part thereof, may file a motion pursuant to Court Rules 4:64-3 and 4:57-2 stating the nature and extent of that person's claim and asking for an order directing payment of the surplus money. The Sheriff or other person conducting the sale will have information regarding the surplus, if any. A full legal description of the premises can be found in the Office of The Sheriff of Monmouth County. TERMS OF SALE: DEPOSIT: 20% of the bid amount at the time of sale. Balance due in 30 days. Cash (with a limit of $1,000.00) or cashier’s check only. The approximate judgment amount is the sum of $277,858.28. The judgment amount may be subject to further Orders of additional sums. The successful bidder will be responsible for all fees, commissions and costs of sale. The Sheriff hereby reserves the right to adjourn this sale without further notice by publication. Shaun Golden, Sheriff DATED: December 10, 2026 Brock & Scott, PLLC 302 Fellowship Road Suite 130 Mount Laurel, NJ 08054 888-461-7908",
+    "source_url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2296196473",
     "photo_url": null,
     "date_found": "2026-12-14",
-    "equity_note": null,
+    "equity_note": "County sheriff sale snapshot 12/14/2026: Approx. Judgment field $260,875.55; published notice judgment $277,858.28. Judgment figures are not asking prices; verify with the county. Source: https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2296196473 Conflicting or unverified amounts; price left blank.",
     "snapshot_date": "2026-12-14"
   },
   {
