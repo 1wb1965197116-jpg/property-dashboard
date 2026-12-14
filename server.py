@@ -8,9 +8,9 @@ def gemini_answer(payload,key):
  def safe(text):
   return str(text).replace(key,'[REDACTED]')[:500]
  request=urllib.request.Request('https://generativelanguage.googleapis.com/v1beta/models/gemini-3.8-flash:generateContent',data=json.dumps(payload).encode(),headers={'Content-Type':'application/json','x-goog-api-key':key},method='POST')
- for attempt in range(2):
+ for attempt in range(3):
   try:
-   with urllib.request.urlopen(request,timeout=25) as response:
+   with urllib.request.urlopen(request,timeout=60) as response:
     raw=response.read(1000000).decode('utf-8','replace')
     status=response.status
    try:
@@ -30,14 +30,14 @@ def gemini_answer(payload,key):
     message=body.get('error',{}).get('message','')
     if not isinstance(message,str) or not message: message=raw or 'Google returned an HTTP error without an error message.'
    except (ValueError,TypeError,AttributeError): message=raw or 'Google returned an HTTP error without an error message.'
-   if error.code in (429,503) and attempt==0:
-    time.sleep(1)
+   if error.code in (429,503) and attempt<2:
+    time.sleep(4 if attempt==0 else 8)
     continue
    return None,error.code,safe(message)
   except (urllib.error.URLError,TimeoutError,socket.timeout,OSError) as error:
    reason=getattr(error,'reason',error)
-   if isinstance(reason,(TimeoutError,socket.timeout)) and attempt==0:
-    time.sleep(1)
+   if attempt<2:
+    time.sleep(4 if attempt==0 else 8)
     continue
    return None,None,'Gemini transport error: '+safe(reason)
  return None,None,'Gemini request failed.'
