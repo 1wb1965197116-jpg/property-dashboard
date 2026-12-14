@@ -110,7 +110,7 @@
   {
     "id": "monmouth_sheriff-FOR-26000911",
     "address": "11 Belfast Avenue Hazlet NJ 07730",
-    "town": null,
+    "town": "Hazlet",
     "county": "Monmouth",
     "state": "NJ",
     "price": null,
@@ -118,11 +118,11 @@
     "units": null,
     "bedrooms": null,
     "financing_type": "sheriff sale",
-    "financing_details": "Sheriff sale FOR-26000911; recorded sale date 12/7/2026. Historical snapshot; verify with the county.",
-    "source_url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2277365135",
+    "financing_details": "Sheriff sale FOR-26000911; listed sale date 12/7/2026; status: Bankrupt. Plaintiff: 1900 Capital Trust II, by US Bank Trust National Association, not in its individual capacity but solely as Certificate Trustee. Defendant: Craig Cannizzaro et al.. County property description and notice: Shaun Golden MONMOUNTY COUNTY SHERIFF NOTICE OF FORECLOSURE SALE SUPERIOR COURT OF NEW JERSEY MONMOUTH COUNTY CHANCERY DIVISION Docket No. F00495623 Sheriff’s File # 26000911 PLAINTIFF – 1900 Capital Trust II, by US Bank Trust National Association, not in its individual capacity but solely as Certificate Trustee vs: DEFENDANTS- Craig Cannizzaro et al. By virtue of a writ of execution in the above stated action to me directed, I shall expose for sale at public vendue, at Monmouth County Sheriff’s Office Public Safety Center, 2500 Kozloski Road, in the township of Freehold, county of Monmouth, New Jersey, on Monday, the 6th day of July, 2026 at 1 o’clock, P.M. prevailing time. The property to be sold is located in Hazlet, in the County of Monmouth, State of New Jersey. Lot Block Number if available: Lot and Block: Lot 6, Block 244 Tax Map of Township of Hazlet COMMONLY KNOWN AS: 11 Belfast Avenue Hazlet, NJ 07730 Occupancy Status: Borrower Occupied Nearest Cross Street: Approximately 357.26ft from the nearest cross street known as Line Road Approximate Dimensions: 100.00 x 70.00ft x 100.00ft x 70.00ft The full legal description can be found in the Office of the Clerk of Monmouth County in Deed Book 8677, at Page 4920 Approximate upset price is $655,553.85 for the Sheriff's Sale Pursuant to a municipal tax search dated October 9, 2026. Subject to: 2026 4th quarter taxes due 11/1/2026, $3,582.72 OPEN 2027 1st quarter taxes due 2/1/2027, $3,280.55 OPEN Sewer: Acct. 600-0, To: 10/30/2026, $304.84 OPEN PLUS PENALTY Surplus Money: If after the sale and satisfaction of the mortgage debt, including costs and expenses, there remains any surplus money, the money will be deposited into the Superior Court Trust Fund and any person claiming the surplus, or any part thereof, may file a motion pursuant to Court Rules 4:64-3 and 4:57-2 stating the nature and extent of that person's claim and asking for an order directing payment of the surplus money. The Sheriff or other person conducting the sale will have information regarding the surplus, if any. A full legal description of the premises can be found in the Office of The Sheriff of Monmouth County. TERMS OF SALE: DEPOSIT: 20% of the bid amount at the time of sale. Balance due in 30 days. Cash (with a limit of $1,000.00) or cashier’s check only. The approximate judgment amount is the sum of $631,600.48. The judgment amount may be subject to further Orders of additional sums. The successful bidder will be responsible for all fees, commissions and costs of sale. The Sheriff hereby reserves the right to adjourn this sale without further notice by publication. Shaun Golden, Sheriff DATED: April 24, 2026 Hill Wallack LLP 21 Roszel Road P.O. Box 5226 Princeton, NJ 08540 609-924-0808",
+    "source_url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2296196314",
     "photo_url": null,
     "date_found": null,
-    "equity_note": null,
+    "equity_note": "County sheriff sale snapshot 12/14/2026: Approx. Judgment field $516,966.75; published notice judgment $631,600.48. Judgment figures are not asking prices; verify with the county. Source: https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2296196314 Conflicting or unverified amounts; price left blank.",
     "snapshot_date": "2026-12-14"
   },
   {
@@ -136,17 +136,17 @@
     "units": null,
     "bedrooms": null,
     "financing_type": "sheriff sale",
-    "financing_details": "Sheriff sale FOR-26001307; recorded sale date 12/7/2026. Historical snapshot; verify with the county.",
-    "source_url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2277365215",
+    "financing_details": "Sheriff sale FOR-26001307; listed sale date 12/7/2026; status: Bankrupt. Plaintiff: Eric Rabinowitz. Defendant: Ryan Lai. County property description and notice: Lot Size: 609 Square Feet Nearest Cross Street: Boulevard DeJardin Year Built: 1992 Upset Bid Amount: $80,674.46 Occupancy Status:UNKNOWN Property is being sold subject to the following encumbraces: Mortgages: From Ryan M. Lai to PennyMac Loan Services LLC: $248,000.00 From Ryan M. Lai to Unison Migard Holdings LLC: $70,000.00 From Ryan M. Lai to Unlock Partnership Solutions AO1, Inc.:$39,110.00 From Ryan M. Lai to Hometap Investment Partners III SPV, LLC: $67,790.00 From Ryan M. Lai to New Jersey Housing and Mortgage Finance Agency: $13,873.18 TOTAL: $438,773.18 Condo Liens: 12/18/2024 (Pointe De Jardin Condominium Association): $4,120.03 10/14/2025 (Pointe De Jardin Condominium Association): $2,694.20 TOTAL: $6,814.23 Judgments: Debtor: Ryan Lai // Creditor: Eric Rabinowitz: $70,512.88 Debtor: Ryan Lai // Creditor: Auric Investment Holdings 2, LLC: $180,519.57 Debtor: Ryan M. Lai // Creditor: Motor Vehicle Commission: $190.00 Debtor: Ryan M. Lai // Creditor: Dr. Kevin Debiparshad: $1,900,000.00 TOTAL: $2,151,222.45",
+    "source_url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2296196358",
     "photo_url": null,
     "date_found": null,
-    "equity_note": null,
+    "equity_note": "County sheriff sale snapshot 12/14/2026: Approx. Judgment field $76,243.74; published notice judgment not found. Judgment figures are not asking prices; verify with the county. Source: https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2296196358 Conflicting or unverified amounts; price left blank.",
     "snapshot_date": "2026-12-14"
   },
   {
     "id": "monmouth_sheriff-FOR-26001527",
     "address": "13 Evan Drive Morganville NJ 07751",
-    "town": null,
+    "town": "Morganville",
     "county": "Monmouth",
     "state": "NJ",
     "price": null,
@@ -154,11 +154,11 @@
     "units": null,
     "bedrooms": null,
     "financing_type": "sheriff sale",
-    "financing_details": "Sheriff sale FOR-26001527; recorded sale date 12/7/2026. Historical snapshot; verify with the county.",
-    "source_url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2277365257",
+    "financing_details": "Sheriff sale FOR-26001527; listed sale date 12/7/2026; status: Purchased - Third Party. Plaintiff: U.S. Bank Trust National Association, not in its individual capacity, but solely as Owner Trustee for RCF 2 Acquisition Trust. Defendant: Vivek K. Chaturvedi; Pallavi Chaturvedi. County property description and notice: Shaun Golden MONMOUNTY COUNTY SHERIFF NOTICE OF FORECLOSURE SALE SUPERIOR COURT OF NEW JERSEY MONMOUTH COUNTY CHANCERY DIVISION Docket No. F00757025 Sheriff’s File # 26001527 PLAINTIFF – U.S. Bank Trust National Association, not in its individual capacity, but solely as Owner Trustee for RCF 2 Acquisition Trust vs: DEFENDANTS- Vivek K. Chaturvedi; Pallavi Chaturvedi By virtue of a writ of execution in the above stated action to me directed, I shall expose for sale at public vendue, at Monmouth County Sheriff’s Office Public Safety Center, 2500 Kozloski Road, in the township of Freehold, county of Monmouth, New Jersey, on Tuesday, the 13th day of October, 2026 at 1 o’clock, P.M. prevailing time. The property to be sold is located in Morganville, in the County of Monmouth, State of New Jersey. Lot Block Number if available: Lot and Block: Lot 23 Block 180 f/k/a Lot 7 Block 50.F Tax Map of Township of Marlboro COMMONLY KNOWN AS: 13 Evan Drive Morganville, NJ 07751 Dimensions of the Lot are (Approximately) 42.06 x 133.06 x 230.00 x 175.00 x 232.72 Nearest Cross Street: Nikki Court The sale is subject to any unpaid taxes and assessments, tax, water, and sewer liens and other municipal assessments. The amount due can be obtained from the local taxing authority. Pursuant to NJSA 46:8B-21 the sale may also be subject to the limited lien priority of any Condominium / Homeowner Association liens which may exist. The sale may be further subject to Restrictions, reversions, reservations, and easements of record. The occupancy status of the subject property is unknown. The approximate upset sum is $506,680.35 calculated through October 13, 2026 plus any additional advance, interest, Sheriff's cost and commission to the date of sale. Surplus Money: If after the sale and satisfaction of the mortgage debt, including costs and expenses, there remains any surplus money, the money will be deposited into the Superior Court Trust Fund and any person claiming the surplus, or any part thereof, may file a motion pursuant to Court Rules 4:64-3 and 4:57-2 stating the nature and extent of that person's claim and asking for an order directing payment of the surplus money. The Sheriff or other person conducting the sale will have information regarding the surplus, if any. A full legal description of the premises can be found in the Office of The Sheriff of Monmouth County. TERMS OF SALE: DEPOSIT: 20% of the bid amount at the time of sale. Balance due in 30 days. Cash (with a limit of $1,000.00) or cashier’s check only. The approximate judgment amount is the sum of $472,536.07. The judgment amount may be subject to further Orders of additional sums. The successful bidder will be responsible for all fees, commissions and costs of sale. The Sheriff hereby reserves the right to adjourn this sale without further notice by publication. Shaun Golden, Sheriff DATED: July 31, 2026 Logs Legal Group, LLP 14000 Commerce Pkwy Suite B Mt. Laurel, NJ 08054 856-793-3080",
+    "source_url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2296196381",
     "photo_url": null,
     "date_found": null,
-    "equity_note": null,
+    "equity_note": "County sheriff sale snapshot 12/14/2026: Approx. Judgment field $465,288.36; published notice judgment $472,536.07. Judgment figures are not asking prices; verify with the county. Source: https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2296196381 Conflicting or unverified amounts; price left blank.",
     "snapshot_date": "2026-12-14"
   },
   {
@@ -254,7 +254,7 @@
   {
     "id": "monmouth_sheriff-FOR-26001795",
     "address": "787 Ocean Avenue Apt. 909 Long Branch NJ 07740",
-    "town": null,
+    "town": "Long Branch",
     "county": "Monmouth",
     "state": "NJ",
     "price": null,
@@ -262,11 +262,11 @@
     "units": null,
     "bedrooms": null,
     "financing_type": "sheriff sale",
-    "financing_details": "Sheriff sale FOR-26001795; recorded sale date 12/7/2026. Historical snapshot; verify with the county.",
-    "source_url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2277365288",
+    "financing_details": "Sheriff sale FOR-26001795; listed sale date 12/7/2026; status: Bankrupt. Plaintiff: Christiana Trust as Custodian Gsran-Z, LLC. Defendant: The Morris Broader 2011 Revocable Trust Trust, et al.. County property description and notice: Shaun Golden MONMOUNTY COUNTY SHERIFF NOTICE OF FORECLOSURE SALE SUPERIOR COURT OF NEW JERSEY MONMOUTH COUNTY CHANCERY DIVISION Docket No. F00061826 Sheriff’s File # 26001795 PLAINTIFF – Christiana Trust as Custodian Gsran-Z, LLC vs: DEFENDANTS- The Morris Broader 2011 Revocable Trust Trust, et al. By virtue of a writ of execution in the above stated action to me directed, I shall expose for sale at public vendue, at Monmouth County Sheriff’s Office Public Safety Center, 2500 Kozloski Road, in the township of Freehold, county of Monmouth, New Jersey, on Tuesday, the 13th day of October, 2026 at 1 o’clock, P.M. prevailing time. The property to be sold is located in Long Branch, in the County of Monmouth, State of New Jersey. Lot Block Number if available: Lot and Block: Lot 1.0909, Block 87. Tax Map of City of Long Branch COMMONLY KNOWN AS: 787 Ocean Avenue Apt. 909 Long Branch, NJ 07740 Dimensions of Lot: (Approximately) 35 feet wide by 55 feet long Nearest Cross Street: Subject premises is a Condominium Unit in the Imperial House Condominium. This is a residential property. The approximate upset amount is $56,000.00. All liens and encumbrances known (actual and constructive) that exist against the property. With the approximate amount of such lien(s) and encumbrances. Sheriff sale subject to: 2026 open taxes in the approximate amount of $9,171.68 2027 open taxes in the approximate amount of $5,685.84 Totaling: $14,857.52 plus possible subsequent taxes, charges, interest and penalties. Surplus Money: If after the sale and satisfaction of the mortgage debt, including costs and expenses, there remains any surplus money, the money will be deposited into the Superior Court Trust Fund and any person claiming the surplus, or any part thereof, may file a motion pursuant to Court Rules 4:64-3 and 4:57-2 stating the nature and extent of that person's claim and asking for an order directing payment of the surplus money. The Sheriff or other person conducting the sale will have information regarding the surplus, if any. A full legal description of the premises can be found in the Office of The Sheriff of Monmouth County. TERMS OF SALE: DEPOSIT: 20% of the bid amount at the time of sale. Balance due in 30 days. Cash (with a limit of $1,000.00) or cashier’s check only. The approximate judgment amount is the sum of $55,075.11. The judgment amount may be subject to further Orders of additional sums. The successful bidder will be responsible for all fees, commissions and costs of sale. The Sheriff hereby reserves the right to adjourn this sale without further notice by publication. Shaun Golden, Sheriff DATED: September 2, 2026 Pellegrino & Feldstein LLC 290 Route 46 West Denville, NJ 07834 973-889-3622",
+    "source_url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2296196402",
     "photo_url": null,
     "date_found": null,
-    "equity_note": null,
+    "equity_note": "County sheriff sale snapshot 12/14/2026: Approx. Judgment field $50,827.98; published notice judgment $55,075.11. Judgment figures are not asking prices; verify with the county. Source: https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2296196402 Conflicting or unverified amounts; price left blank.",
     "snapshot_date": "2026-12-14"
   },
   {
@@ -326,7 +326,7 @@
   {
     "id": "monmouth_sheriff-FOR-26002055",
     "address": "1805 Logan Road Ocean Township NJ",
-    "town": null,
+    "town": "Ocean Township",
     "county": "Monmouth",
     "state": "NJ",
     "price": null,
@@ -334,11 +334,11 @@
     "units": null,
     "bedrooms": null,
     "financing_type": "sheriff sale",
-    "financing_details": "Sheriff sale FOR-26002055; recorded sale date 12/7/2026. Historical snapshot; verify with the county.",
-    "source_url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2277365328",
+    "financing_details": "Sheriff sale FOR-26002055; listed sale date 12/7/2026; status: Bankrupt. Plaintiff: The Bank Of New York Mellon FKA The Bank of New York, As Trustee For The Certificateholders Of The CWABS, Inc. Asset-Backed Certificates, Series 2007-4. Defendant: Kim Constance Leshynski, et al.. County property description and notice: Shaun Golden MONMOUNTY COUNTY SHERIFF NOTICE OF FORECLOSURE SALE SUPERIOR COURT OF NEW JERSEY MONMOUTH COUNTY CHANCERY DIVISION Docket No. F00943123 Sheriff’s File # 26002055 PLAINTIFF – The Bank Of New York Mellon FKA The Bank of New York, As Trustee For The Certificateholders Of The CWABS, Inc. Asset-Backed Certificates, Series 2007-4 vs: DEFENDANTS- Kim Constance Leshynski, et al. By virtue of a writ of execution in the above stated action to me directed, I shall expose for sale at public vendue, at Monmouth County Sheriff’s Office Public Safety Center, 2500 Kozloski Road, in the township of Freehold, county of Monmouth, New Jersey, on Monday, the 7th day of December, 2026 at 1 o’clock, P.M. prevailing time. The property to be sold is located in Ocean Township, in the County of Monmouth, State of New Jersey. Lot Block Number if available: Lot and Block: Lot 2, Block 212 Tax Map of Township of Ocean COMMONLY KNOWN AS: 1805 Logan Road Ocean Township, NJ Approximate Dimensions: 100 x 135 Nearest Cross Street: Thomas Avenue Upset price: $631,719.47 (Note, this is a good faith estimate of the upset price at sheriff's sale that is being provided to you pursuant to N.J.S.A.2A:50-64 (as amended)). It is not definitively known at this time whether the property is vacant, tenant-occupied. No representation is made regarding occupancy. *Also subject to subsequent taxes, water and sewer plus interest through date of payoff. For sale information, please visit Auction.com at www. Auction.com or call (800) 280-2832 Surplus Money: If after the sale and satisfaction of the mortgage debt, including costs and expenses, there remains any surplus money, the money will be deposited into the Superior Court Trust Fund and any person claiming the surplus, or any part thereof, may file a motion pursuant to Court Rules 4:64-3 and 4:57-2 stating the nature and extent of that person's claim and asking for an order directing payment of the surplus money. The Sheriff or other person conducting the sale will have information regarding the surplus, if any. A full legal description of the premises can be found in the Office of The Sheriff of Monmouth County. TERMS OF SALE: DEPOSIT: 20% of the bid amount at the time of sale. Balance due in 30 days. Cash (with a limit of $1,000.00) or cashier’s check only. The approximate judgment amount is the sum of $581,688.21. The judgment amount may be subject to further Orders of additional sums. The successful bidder will be responsible for all fees, commissions and costs of sale. The Sheriff hereby reserves the right to adjourn this sale without further notice by publication. Shaun Golden, Sheriff DATED: October 6, 2026 Parker McCay P.A. PO Box 5054 9000 Midlantic Drive Suite 300 Mount Laurel, NJ 08054 (856) 596-8900",
+    "source_url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2296196433",
     "photo_url": null,
     "date_found": null,
-    "equity_note": null,
+    "equity_note": "County sheriff sale snapshot 12/14/2026: Approx. Judgment field $467,966.76; published notice judgment $581,688.21. Judgment figures are not asking prices; verify with the county. Source: https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2296196433 Conflicting or unverified amounts; price left blank.",
     "snapshot_date": "2026-12-14"
   },
   {
