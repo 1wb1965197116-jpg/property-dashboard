@@ -4,28 +4,43 @@ from http.server import BaseHTTPRequestHandler,ThreadingHTTPServer
 ROOT=Path(__file__).resolve().parent
 
 def gemini_answer(payload,key):
- last_status=None
- last_message='No usable answer was returned by the Gemini models.'
- for model in ('gemini-3.8-flash',):
-  request=urllib.request.Request('https://generativelanguage.googleapis.com/v1beta/models/'+model+':generateContent',data=json.dumps(payload).encode(),headers={'Content-Type':'application/json','x-goog-api-key':key},method='POST')
+ import time, socket
+ def safe(text):
+  return str(text).replace(key,'[REDACTED]')[:500]
+ request=urllib.request.Request('https://generativelanguage.googleapis.com/v1beta/models/gemini-3.8-flash:generateContent',data=json.dumps(payload).encode(),headers={'Content-Type':'application/json','x-goog-api-key':key},method='POST')
+ for attempt in range(2):
   try:
-   with urllib.request.urlopen(request,timeout=25) as response: result=json.load(response)
-   parts=result['candidates'][0]['content']['parts']
-   answer=''.join(part.get('text','') for part in parts if isinstance(part,dict) and isinstance(part.get('text',''),str)).strip()
-   if answer: return answer,None,None
-   raise ValueError('empty answer')
-  except urllib.error.HTTPError as error:
-   last_status=error.code
+   with urllib.request.urlopen(request,timeout=25) as response:
+    raw=response.read(1000000).decode('utf-8','replace')
+    status=response.status
    try:
-    body=json.loads(error.read().decode('utf-8','replace'))
+    result=json.loads(raw)
+    candidates=result.get('candidates',[]) if isinstance(result,dict) else []
+    candidate=candidates[0] if isinstance(candidates,list) and candidates and isinstance(candidates[0],dict) else {}
+    content=candidate.get('content',{})
+    parts=content.get('parts',[]) if isinstance(content,dict) else []
+    answer=''.join(p.get('text','') for p in parts if isinstance(p,dict) and not p.get('thought') and isinstance(p.get('text'),str)).strip() if isinstance(parts,list) else ''
+    if answer: return answer,None,None
+   except (ValueError,TypeError): pass
+   return None,status,'Gemini returned no usable answer. Response excerpt: '+safe(raw)
+  except urllib.error.HTTPError as error:
+   raw=error.read(1000000).decode('utf-8','replace')
+   try:
+    body=json.loads(raw)
     message=body.get('error',{}).get('message','')
-    last_message=message if isinstance(message,str) and message else 'Google returned an HTTP error without an error message.'
-   except (ValueError,TypeError,AttributeError):
-    last_message='Google returned an HTTP error without an error message.'
-   last_message=last_message.replace(key,'[REDACTED]')
-  except Exception:
-   if last_status is None: last_message='Gemini could not be reached or returned no usable answer.'
- return None,last_status,last_message
+    if not isinstance(message,str) or not message: message=raw or 'Google returned an HTTP error without an error message.'
+   except (ValueError,TypeError,AttributeError): message=raw or 'Google returned an HTTP error without an error message.'
+   if error.code in (429,503) and attempt==0:
+    time.sleep(1)
+    continue
+   return None,error.code,safe(message)
+  except (urllib.error.URLError,TimeoutError,socket.timeout,OSError) as error:
+   reason=getattr(error,'reason',error)
+   if isinstance(reason,(TimeoutError,socket.timeout)) and attempt==0:
+    time.sleep(1)
+    continue
+   return None,None,'Gemini transport error: '+safe(reason)
+ return None,None,'Gemini request failed.'
 
 class Handler(BaseHTTPRequestHandler):
  def respond(self,status,data,ctype='application/json; charset=utf-8'):
