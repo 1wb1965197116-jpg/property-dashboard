@@ -6,7 +6,7 @@ ROOT=Path(__file__).resolve().parent
 def gemini_answer(payload,key):
  last_status=None
  last_message='No usable answer was returned by the Gemini models.'
- for model in ('gemini-2.5-flash-lite','gemini-2.5-flash','gemini-2.0-flash'):
+ for model in ('gemini-3.8-flash',):
   request=urllib.request.Request('https://generativelanguage.googleapis.com/v1beta/models/'+model+':generateContent',data=json.dumps(payload).encode(),headers={'Content-Type':'application/json','x-goog-api-key':key},method='POST')
   try:
    with urllib.request.urlopen(request,timeout=25) as response: result=json.load(response)
