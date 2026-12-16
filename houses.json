@@ -1,5 +1,25 @@
 [
   {
+    "id": "flow_sample_property_20261216",
+    "listing_kind": "owner financed",
+    "address": "SAMPLE ONLY - Not a real listing",
+    "town": null,
+    "county": null,
+    "state": null,
+    "price": null,
+    "property_type": "land",
+    "units": null,
+    "bedrooms": null,
+    "acreage": 2.5,
+    "financing_type": "owner financed",
+    "financing_details": "TEST SAMPLE ONLY - not a property or offer",
+    "source_url": "https://example.com/",
+    "photo_url": null,
+    "date_found": "2026-12-16",
+    "equity_note": "SAMPLE ONLY - no comparable sales or equity established",
+    "snapshot_date": "2026-12-16"
+  },
+  {
     "id": "monmouth_sheriff-FOR-24000207",
     "address": "10 Alba Lane West Long Branch NJ 07764",
     "town": "West Long Branch",
