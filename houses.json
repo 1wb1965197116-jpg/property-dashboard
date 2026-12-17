@@ -17,7 +17,8 @@
     "photo_url": null,
     "date_found": "2026-12-16",
     "equity_note": "SAMPLE ONLY - no comparable sales or equity established",
-    "snapshot_date": "2026-12-16"
+    "snapshot_date": "2026-12-16",
+    "waze_url": null
   },
   {
     "id": "monmouth_sheriff-FOR-24000207",
@@ -35,7 +36,8 @@
     "photo_url": null,
     "date_found": null,
     "equity_note": "County sheriff sale snapshot 12/14/2026: Approx. Judgment field $2,881,941.63; published notice states approximate judgment $3,534,175.01. These are conflicting judgment figures, not asking prices; price left blank pending verification. Subject to additional sums. Source: https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2296195079",
-    "snapshot_date": "2026-12-14"
+    "snapshot_date": "2026-12-14",
+    "waze_url": "https://waze.com/ul?q=10%20Alba%20Lane%20West%20Long%20Branch%20NJ%2007764&navigate=yes"
   },
   {
     "id": "monmouth_sheriff-FOR-24001055",
@@ -53,7 +55,8 @@
     "photo_url": null,
     "date_found": null,
     "equity_note": "County sheriff sale snapshot 12/14/2026: Approx. Judgment field $604,259.23; published notice states approximate judgment $743,158.72. These are conflicting judgment figures, not asking prices; price left blank pending verification. Subject to additional sums. Source: https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2296195211",
-    "snapshot_date": "2026-12-14"
+    "snapshot_date": "2026-12-14",
+    "waze_url": "https://waze.com/ul?q=425%20Iron%20Bridge%20Road%20Freehold%20Twp%20NJ%2007728&navigate=yes"
   },
   {
     "id": "monmouth_sheriff-FOR-24001590",
@@ -71,7 +74,8 @@
     "photo_url": null,
     "date_found": null,
     "equity_note": "County sheriff sale snapshot 12/14/2026: Approx. Judgment field $745,496.77; published notice states approximate judgment $1,046,485.16. These are conflicting judgment figures, not asking prices; price left blank pending verification. Subject to additional sums. Source: https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2296195331",
-    "snapshot_date": "2026-12-14"
+    "snapshot_date": "2026-12-14",
+    "waze_url": null
   },
   {
     "id": "monmouth_sheriff-FOR-25000414",
@@ -89,7 +93,8 @@
     "photo_url": null,
     "date_found": null,
     "equity_note": "County sheriff sale snapshot 12/14/2026: Approx. Judgment field $298,540.35; published notice states approximate judgment $351,877.01. These are conflicting judgment figures, not asking prices; price left blank pending verification. Subject to additional sums. Source: https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2296195730",
-    "snapshot_date": "2026-12-14"
+    "snapshot_date": "2026-12-14",
+    "waze_url": "https://waze.com/ul?q=20%20Highland%20Avenue%20Keansburg%20NJ%2007734&navigate=yes"
   },
   {
     "id": "monmouth_sheriff-FOR-25000665",
@@ -107,7 +112,8 @@
     "photo_url": null,
     "date_found": null,
     "equity_note": "County sheriff sale snapshot 12/14/2026: Approx. Judgment field $299,262.61; published notice states approximate judgment $361,501.85. These are conflicting judgment figures, not asking prices; price left blank pending verification. Subject to additional sums. Source: https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2296195805",
-    "snapshot_date": "2026-12-14"
+    "snapshot_date": "2026-12-14",
+    "waze_url": "https://waze.com/ul?q=1604%20Bangs%20Avenue%20Asbury%20Park%20NJ%2007712&navigate=yes"
   },
   {
     "id": "monmouth_sheriff-FOR-25001822",
@@ -125,7 +131,8 @@
     "photo_url": null,
     "date_found": null,
     "equity_note": "County sheriff sale snapshot 12/14/2026: Approx. Judgment field $10,840,376.04; published notice judgment not found. Judgment figures are not asking prices; verify with the county. Source: https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2296196057 Conflicting or unverified amounts; price left blank.",
-    "snapshot_date": "2026-12-14"
+    "snapshot_date": "2026-12-14",
+    "waze_url": null
   },
   {
     "id": "monmouth_sheriff-FOR-26000911",
@@ -143,7 +150,8 @@
     "photo_url": null,
     "date_found": null,
     "equity_note": "County sheriff sale snapshot 12/14/2026: Approx. Judgment field $516,966.75; published notice judgment $631,600.48. Judgment figures are not asking prices; verify with the county. Source: https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2296196314 Conflicting or unverified amounts; price left blank.",
-    "snapshot_date": "2026-12-14"
+    "snapshot_date": "2026-12-14",
+    "waze_url": "https://waze.com/ul?q=11%20Belfast%20Avenue%20Hazlet%20NJ%2007730&navigate=yes"
   },
   {
     "id": "monmouth_sheriff-FOR-26001307",
@@ -161,7 +169,8 @@
     "photo_url": null,
     "date_found": null,
     "equity_note": "County sheriff sale snapshot 12/14/2026: Approx. Judgment field $76,243.74; published notice judgment not found. Judgment figures are not asking prices; verify with the county. Source: https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2296196358 Conflicting or unverified amounts; price left blank.",
-    "snapshot_date": "2026-12-14"
+    "snapshot_date": "2026-12-14",
+    "waze_url": "https://waze.com/ul?q=665%20Snowdrop%20Court%20Morganville%20NJ%2007751&navigate=yes"
   },
   {
     "id": "monmouth_sheriff-FOR-26001527",
@@ -179,7 +188,8 @@
     "photo_url": null,
     "date_found": null,
     "equity_note": "County sheriff sale snapshot 12/14/2026: Approx. Judgment field $465,288.36; published notice judgment $472,536.07. Judgment figures are not asking prices; verify with the county. Source: https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2296196381 Conflicting or unverified amounts; price left blank.",
-    "snapshot_date": "2026-12-14"
+    "snapshot_date": "2026-12-14",
+    "waze_url": "https://waze.com/ul?q=13%20Evan%20Drive%20Morganville%20NJ%2007751&navigate=yes"
   },
   {
     "id": "monmouth_sheriff-FOR-26001709",
@@ -197,7 +207,8 @@
     "photo_url": null,
     "date_found": null,
     "equity_note": "County sheriff sale snapshot 12/14/2026: Approx. Judgment field $339,188.94; published notice judgment $353,264.96. Judgment figures are not asking prices; verify with the county. Source: https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2296196392 Conflicting or unverified amounts; price left blank.",
-    "snapshot_date": "2026-12-14"
+    "snapshot_date": "2026-12-14",
+    "waze_url": null
   },
   {
     "id": "monmouth_sheriff-FOR-26001731",
@@ -215,7 +226,8 @@
     "photo_url": null,
     "date_found": null,
     "equity_note": "County sheriff sale snapshot 12/14/2026: Approx. Judgment field $192,322.11; published notice judgment $208,195.54. Judgment figures are not asking prices; verify with the county. Source: https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2296196393 Conflicting or unverified amounts; price left blank.",
-    "snapshot_date": "2026-12-14"
+    "snapshot_date": "2026-12-14",
+    "waze_url": "https://waze.com/ul?q=4%20Julian%20Way%20Marlboro%20NJ%2007746&navigate=yes"
   },
   {
     "id": "monmouth_sheriff-FOR-26001774",
@@ -233,7 +245,8 @@
     "photo_url": null,
     "date_found": null,
     "equity_note": null,
-    "snapshot_date": "2026-12-14"
+    "snapshot_date": "2026-12-14",
+    "waze_url": "https://waze.com/ul?q=12%20Concord%20Circle%20Howell%20NJ%2007731&navigate=yes"
   },
   {
     "id": "monmouth_sheriff-FOR-26001788",
@@ -251,7 +264,8 @@
     "photo_url": null,
     "date_found": null,
     "equity_note": "County sheriff sale snapshot 12/14/2026: Approx. Judgment field $159,770.27; published notice judgment $172,733.61. Judgment figures are not asking prices; verify with the county. Source: https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2296196397 Conflicting or unverified amounts; price left blank.",
-    "snapshot_date": "2026-12-14"
+    "snapshot_date": "2026-12-14",
+    "waze_url": "https://waze.com/ul?q=50%20Christopher%20Court%20Unit%202%20Freehold%20Township%20NJ&navigate=yes"
   },
   {
     "id": "monmouth_sheriff-FOR-26001792",
@@ -269,7 +283,8 @@
     "photo_url": null,
     "date_found": null,
     "equity_note": "County sheriff sale snapshot 12/14/2026: Approx. Judgment field $389,504.77; published notice judgment $421,486.40. Judgment figures are not asking prices; verify with the county. Source: https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2296196399 Conflicting or unverified amounts; price left blank.",
-    "snapshot_date": "2026-12-14"
+    "snapshot_date": "2026-12-14",
+    "waze_url": "https://waze.com/ul?q=910%20Central%20Avenue%20Asbury%20Park%20NJ%2007712&navigate=yes"
   },
   {
     "id": "monmouth_sheriff-FOR-26001795",
@@ -287,7 +302,8 @@
     "photo_url": null,
     "date_found": null,
     "equity_note": "County sheriff sale snapshot 12/14/2026: Approx. Judgment field $50,827.98; published notice judgment $55,075.11. Judgment figures are not asking prices; verify with the county. Source: https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2296196402 Conflicting or unverified amounts; price left blank.",
-    "snapshot_date": "2026-12-14"
+    "snapshot_date": "2026-12-14",
+    "waze_url": "https://waze.com/ul?q=787%20Ocean%20Avenue%20Apt.%20909%20Long%20Branch%20NJ%2007740&navigate=yes"
   },
   {
     "id": "monmouth_sheriff-FOR-26001894",
@@ -305,7 +321,8 @@
     "photo_url": null,
     "date_found": null,
     "equity_note": "County sheriff sale snapshot 12/14/2026: Approx. Judgment field $187,174.43; published notice judgment $199,569.05. Judgment figures are not asking prices; verify with the county. Source: https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2296196411 Conflicting or unverified amounts; price left blank.",
-    "snapshot_date": "2026-12-14"
+    "snapshot_date": "2026-12-14",
+    "waze_url": "https://waze.com/ul?q=17%20Pearce%20Avenue%20Eatontown%20NJ%2007724&navigate=yes"
   },
   {
     "id": "monmouth_sheriff-FOR-26001921",
@@ -323,7 +340,8 @@
     "photo_url": null,
     "date_found": null,
     "equity_note": "County sheriff sale snapshot 12/14/2026: Approx. Judgment field $1,014,680.30; published notice judgment $1,137,149.38. Judgment figures are not asking prices; verify with the county. Source: https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2296196418 Conflicting or unverified amounts; price left blank.",
-    "snapshot_date": "2026-12-14"
+    "snapshot_date": "2026-12-14",
+    "waze_url": "https://waze.com/ul?q=8%20Sarah%20Lane%20Eatontown%20NJ%2007724&navigate=yes"
   },
   {
     "id": "monmouth_sheriff-FOR-26001922",
@@ -341,7 +359,8 @@
     "photo_url": null,
     "date_found": null,
     "equity_note": null,
-    "snapshot_date": "2026-12-14"
+    "snapshot_date": "2026-12-14",
+    "waze_url": "https://waze.com/ul?q=1320%20Maple%20Avenue%20Ocean%20Township%20NJ&navigate=yes"
   },
   {
     "id": "monmouth_sheriff-FOR-26002055",
@@ -359,7 +378,8 @@
     "photo_url": null,
     "date_found": null,
     "equity_note": "County sheriff sale snapshot 12/14/2026: Approx. Judgment field $467,966.76; published notice judgment $581,688.21. Judgment figures are not asking prices; verify with the county. Source: https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2296196433 Conflicting or unverified amounts; price left blank.",
-    "snapshot_date": "2026-12-14"
+    "snapshot_date": "2026-12-14",
+    "waze_url": "https://waze.com/ul?q=1805%20Logan%20Road%20Ocean%20Township%20NJ&navigate=yes"
   },
   {
     "id": "monmouth_sheriff-FOR-26002056",
@@ -377,7 +397,8 @@
     "photo_url": null,
     "date_found": null,
     "equity_note": "County sheriff sale snapshot 12/14/2026: Approx. Judgment field $331,115.54; published notice judgment $368,681.28. Judgment figures are not asking prices; verify with the county. Source: https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2296196434 Conflicting or unverified amounts; price left blank.",
-    "snapshot_date": "2026-12-14"
+    "snapshot_date": "2026-12-14",
+    "waze_url": "https://waze.com/ul?q=112%20Maplewood%20Avenue%20Middletown%20NJ%2007716&navigate=yes"
   },
   {
     "id": "monmouth_sheriff-FOR-26002065",
@@ -395,7 +416,8 @@
     "photo_url": null,
     "date_found": null,
     "equity_note": "County sheriff sale snapshot 12/14/2026: Approx. Judgment field $128,187.25; published notice judgment $137,300.67. Judgment figures are not asking prices; verify with the county. Source: https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2296196435 Conflicting or unverified amounts; price left blank.",
-    "snapshot_date": "2026-12-14"
+    "snapshot_date": "2026-12-14",
+    "waze_url": "https://waze.com/ul?q=8%20Players%20Circle%20Tinton%20Falls%20NJ%2007724&navigate=yes"
   },
   {
     "id": "monmouth_sheriff-FOR-26002071",
@@ -413,7 +435,8 @@
     "photo_url": null,
     "date_found": null,
     "equity_note": "County sheriff sale snapshot 12/14/2026: Approx. Judgment field $349,285.29; published notice judgment $402,527.81. Judgment figures are not asking prices; verify with the county. Source: https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2296196436 Conflicting or unverified amounts; price left blank.",
-    "snapshot_date": "2026-12-14"
+    "snapshot_date": "2026-12-14",
+    "waze_url": "https://waze.com/ul?q=25%20Hudson%20Street%20Freehold%20Borough%20NJ&navigate=yes"
   },
   {
     "id": "monmouth_sheriff-FOR-26002084",
@@ -431,7 +454,8 @@
     "photo_url": null,
     "date_found": null,
     "equity_note": "County sheriff sale snapshot 12/14/2026: Approx. Judgment field $475,445.10; published notice judgment $512,265.64. Judgment figures are not asking prices; verify with the county. Source: https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2296196437 Conflicting or unverified amounts; price left blank.",
-    "snapshot_date": "2026-12-14"
+    "snapshot_date": "2026-12-14",
+    "waze_url": "https://waze.com/ul?q=257%20Rockwell%20Avenue%20Long%20Branch%20NJ%2007740&navigate=yes"
   },
   {
     "id": "monmouth_sheriff-FOR-26002097",
@@ -449,7 +473,8 @@
     "photo_url": null,
     "date_found": null,
     "equity_note": "County sheriff sale snapshot 12/14/2026: Approx. Judgment field $372,732.57; published notice judgment $420,615.24. Judgment figures are not asking prices; verify with the county. Source: https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2296196438 Conflicting or unverified amounts; price left blank.",
-    "snapshot_date": "2026-12-14"
+    "snapshot_date": "2026-12-14",
+    "waze_url": "https://waze.com/ul?q=9%20Roberta%20Drive%20Neptune%20NJ%2007753&navigate=yes"
   },
   {
     "id": "monmouth_sheriff-FOR-26002100",
@@ -467,7 +492,8 @@
     "photo_url": null,
     "date_found": null,
     "equity_note": "County sheriff sale snapshot 12/14/2026: Approx. Judgment field $773,176.69; published notice judgment $887,498.13. Judgment figures are not asking prices; verify with the county. Source: https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2296196439 Conflicting or unverified amounts; price left blank.",
-    "snapshot_date": "2026-12-14"
+    "snapshot_date": "2026-12-14",
+    "waze_url": "https://waze.com/ul?q=103%20Gravel%20Hill%20Road%20Freehold%20NJ%2007728&navigate=yes"
   },
   {
     "id": "monmouth_sheriff-FOR-26002119",
@@ -485,7 +511,8 @@
     "photo_url": null,
     "date_found": null,
     "equity_note": "County sheriff sale snapshot 12/14/2026: Approx. Judgment field $1,000,410.25; published notice judgment $1,087,706.02. Judgment figures are not asking prices; verify with the county. Source: https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2296196442 Conflicting or unverified amounts; price left blank.",
-    "snapshot_date": "2026-12-14"
+    "snapshot_date": "2026-12-14",
+    "waze_url": "https://waze.com/ul?q=36%20Heather%20Drive%20Manalapan%20NJ%2007726&navigate=yes"
   },
   {
     "id": "monmouth_sheriff-FOR-25000933",
@@ -503,7 +530,8 @@
     "photo_url": null,
     "date_found": null,
     "equity_note": "County sheriff sale snapshot 12/14/2026: Approx. Judgment field $2,743,307.46; published notice judgment $3,219,559.64. Judgment figures are not asking prices; verify with the county. Source: https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2296195888 Conflicting amounts; price left blank.",
-    "snapshot_date": "2026-12-14"
+    "snapshot_date": "2026-12-14",
+    "waze_url": "https://waze.com/ul?q=227%20Freneau%20Ave%20Matawan%20NJ%2007747&navigate=yes"
   },
   {
     "id": "monmouth_sheriff-FOR-25001088",
@@ -521,7 +549,8 @@
     "photo_url": null,
     "date_found": null,
     "equity_note": "County sheriff sale snapshot 12/14/2026: Approx. Judgment field $172,375.32; published notice judgment $200,300.81. Judgment figures are not asking prices; verify with the county. Source: https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2296195913 Conflicting amounts; price left blank.",
-    "snapshot_date": "2026-12-14"
+    "snapshot_date": "2026-12-14",
+    "waze_url": "https://waze.com/ul?q=79%20Bennett%20Avenue%20Neptune%20City%20NJ%2007753&navigate=yes"
   },
   {
     "id": "monmouth_sheriff-FOR-25001580",
@@ -539,7 +568,8 @@
     "photo_url": null,
     "date_found": null,
     "equity_note": "County sheriff sale snapshot 12/14/2026: Approx. Judgment field $925,955.00; published notice judgment $1,097,083.03. Judgment figures are not asking prices; verify with the county. Source: https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2296196003 Conflicting amounts; price left blank.",
-    "snapshot_date": "2026-12-14"
+    "snapshot_date": "2026-12-14",
+    "waze_url": "https://waze.com/ul?q=19%20Colonial%20Drive%20Shrewsbury%20NJ%2007702&navigate=yes"
   },
   {
     "id": "monmouth_sheriff-FOR-25002312",
@@ -557,7 +587,8 @@
     "photo_url": null,
     "date_found": null,
     "equity_note": "County sheriff sale snapshot 12/14/2026: Approx. Judgment field $398,462.84; published notice judgment $438,550.69. Judgment figures are not asking prices; verify with the county. Source: https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2296196138 Conflicting amounts; price left blank.",
-    "snapshot_date": "2026-12-14"
+    "snapshot_date": "2026-12-14",
+    "waze_url": "https://waze.com/ul?q=24%20Pinebrook%20Drive%20Neptune%20NJ%2007753&navigate=yes"
   },
   {
     "id": "monmouth_sheriff-FOR-25002385",
@@ -575,7 +606,8 @@
     "photo_url": null,
     "date_found": null,
     "equity_note": "County sheriff sale snapshot 12/14/2026: Approx. Judgment field $557,077.67; published notice judgment $650,718.92. Judgment figures are not asking prices; verify with the county. Source: https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2296196153 Conflicting or unverified amounts; price left blank.",
-    "snapshot_date": "2026-12-14"
+    "snapshot_date": "2026-12-14",
+    "waze_url": "https://waze.com/ul?q=9%20Flomar%20Avenue%20Leonardo%20NJ%2007737&navigate=yes"
   },
   {
     "id": "monmouth_sheriff-FOR-26000095",
@@ -593,7 +625,8 @@
     "photo_url": null,
     "date_found": null,
     "equity_note": "County sheriff sale snapshot 12/14/2026: Approx. Judgment field $793,893.34; published notice judgment $881,504.24. Judgment figures are not asking prices; verify with the county. Source: https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2296196190 Conflicting or unverified amounts; price left blank.",
-    "snapshot_date": "2026-12-14"
+    "snapshot_date": "2026-12-14",
+    "waze_url": "https://waze.com/ul?q=15%20Appomattox%20Road%20Manalapan%20NJ%2007726&navigate=yes"
   },
   {
     "id": "monmouth_sheriff-FOR-26000569",
@@ -611,7 +644,8 @@
     "photo_url": null,
     "date_found": null,
     "equity_note": "County sheriff sale snapshot 12/14/2026: Approx. Judgment field $262,727.00; published notice judgment $279,289.00. Judgment figures are not asking prices; verify with the county. Source: https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2296196286 Conflicting or unverified amounts; price left blank.",
-    "snapshot_date": "2026-12-14"
+    "snapshot_date": "2026-12-14",
+    "waze_url": "https://waze.com/ul?q=562%20Lloyd%20Road%20Matawan%20NJ%2007747&navigate=yes"
   },
   {
     "id": "monmouth_sheriff-FOR-26000572",
@@ -629,7 +663,8 @@
     "photo_url": null,
     "date_found": null,
     "equity_note": "County sheriff sale snapshot 12/14/2026: Approx. Judgment field $554,834.30; published notice judgment $692,772.14. Judgment figures are not asking prices; verify with the county. Source: https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2296196287 Conflicting or unverified amounts; price left blank.",
-    "snapshot_date": "2026-12-14"
+    "snapshot_date": "2026-12-14",
+    "waze_url": "https://waze.com/ul?q=40%20Compton%20Avenue%20Hazlet%20NJ%2007734&navigate=yes"
   },
   {
     "id": "monmouth_sheriff-FOR-26001223",
@@ -647,7 +682,8 @@
     "photo_url": null,
     "date_found": null,
     "equity_note": "County sheriff sale snapshot 12/14/2026: Approx. Judgment field $319,070.65; published notice judgment $377,901.77. Judgment figures are not asking prices; verify with the county. Source: https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2296196347 Conflicting or unverified amounts; price left blank.",
-    "snapshot_date": "2026-12-14"
+    "snapshot_date": "2026-12-14",
+    "waze_url": "https://waze.com/ul?q=20%20Church%20Street%20Allentown%20NJ%2008501&navigate=yes"
   },
   {
     "id": "monmouth_sheriff-FOR-26001262",
@@ -665,7 +701,8 @@
     "photo_url": null,
     "date_found": null,
     "equity_note": "County sheriff sale snapshot 12/14/2026: Approx. Judgment field $947,960.53; published notice judgment $1,006,194.73. Judgment figures are not asking prices; verify with the county. Source: https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2296196354 Conflicting or unverified amounts; price left blank.",
-    "snapshot_date": "2026-12-14"
+    "snapshot_date": "2026-12-14",
+    "waze_url": "https://waze.com/ul?q=32%20Joysan%20Terrace%20Freehold%20Township%20NJ&navigate=yes"
   },
   {
     "id": "monmouth_sheriff-FOR-26001365",
@@ -683,7 +720,8 @@
     "photo_url": null,
     "date_found": null,
     "equity_note": "County sheriff sale snapshot 12/14/2026: Approx. Judgment field $509,458.71; published notice judgment $541,669.83. Judgment figures are not asking prices; verify with the county. Source: https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2296196365 Conflicting or unverified amounts; price left blank.",
-    "snapshot_date": "2026-12-14"
+    "snapshot_date": "2026-12-14",
+    "waze_url": "https://waze.com/ul?q=509%20Port%20Au%20Peck%20Avenue%20Oceanport%20NJ%2007757&navigate=yes"
   },
   {
     "id": "monmouth_sheriff-FOR-26001379",
@@ -701,7 +739,8 @@
     "photo_url": null,
     "date_found": null,
     "equity_note": "County sheriff sale snapshot 12/14/2026: Approx. Judgment field $183,354.16; published notice judgment $194,810.69. Judgment figures are not asking prices; verify with the county. Source: https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2296196368 Conflicting or unverified amounts; price left blank.",
-    "snapshot_date": "2026-12-14"
+    "snapshot_date": "2026-12-14",
+    "waze_url": "https://waze.com/ul?q=121%20Clubhouse%20Drive%20Middletown%20NJ%2007748&navigate=yes"
   },
   {
     "id": "monmouth_sheriff-FOR-26001590",
@@ -719,7 +758,8 @@
     "photo_url": null,
     "date_found": null,
     "equity_note": "County sheriff sale snapshot 12/14/2026: Approx. Judgment field $319,522.34; published notice judgment $417,471.44. Judgment figures are not asking prices; verify with the county. Source: https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2296196383 Conflicting or unverified amounts; price left blank.",
-    "snapshot_date": "2026-12-14"
+    "snapshot_date": "2026-12-14",
+    "waze_url": "https://waze.com/ul?q=95%20Twilight%20Avenue%20Keansburg%20NJ%2007734&navigate=yes"
   },
   {
     "id": "monmouth_sheriff-FOR-26001670",
@@ -737,7 +777,8 @@
     "photo_url": null,
     "date_found": null,
     "equity_note": "County sheriff sale snapshot 12/14/2026: Approx. Judgment field $326,748.75; published notice judgment $348,668.36. Judgment figures are not asking prices; verify with the county. Source: https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2296196387 Conflicting or unverified amounts; price left blank.",
-    "snapshot_date": "2026-12-14"
+    "snapshot_date": "2026-12-14",
+    "waze_url": "https://waze.com/ul?q=36%20Orange%20Drive%20Unit%2020%20Building%203%20Marlboro%20NJ%2007746&navigate=yes"
   },
   {
     "id": "monmouth_sheriff-FOR-26001676",
@@ -755,7 +796,8 @@
     "photo_url": null,
     "date_found": null,
     "equity_note": "County sheriff sale snapshot 12/14/2026: Approx. Judgment field $180,836.55; published notice judgment $194,093.37. Judgment figures are not asking prices; verify with the county. Source: https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2296196388 Conflicting or unverified amounts; price left blank.",
-    "snapshot_date": "2026-12-14"
+    "snapshot_date": "2026-12-14",
+    "waze_url": null
   },
   {
     "id": "monmouth_sheriff-FOR-26001681",
@@ -773,7 +815,8 @@
     "photo_url": null,
     "date_found": null,
     "equity_note": "County sheriff sale snapshot 12/14/2026: Approx. Judgment field $425,440.35; published notice judgment $451,342.47. Judgment figures are not asking prices; verify with the county. Source: https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2296196389 Conflicting or unverified amounts; price left blank.",
-    "snapshot_date": "2026-12-14"
+    "snapshot_date": "2026-12-14",
+    "waze_url": "https://waze.com/ul?q=34%20Honeysuckle%20Way%20Howell%20NJ%2007731&navigate=yes"
   },
   {
     "id": "monmouth_sheriff-FOR-26001692",
@@ -791,7 +834,8 @@
     "photo_url": null,
     "date_found": null,
     "equity_note": "County sheriff sale snapshot 12/14/2026: Approx. Judgment field $160,934.78; published notice judgment $173,277.77. Judgment figures are not asking prices; verify with the county. Source: https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2296196391 Conflicting or unverified amounts; price left blank.",
-    "snapshot_date": "2026-12-14"
+    "snapshot_date": "2026-12-14",
+    "waze_url": "https://waze.com/ul?q=1109%20Roseberry%20Court%20Morganville%20NJ%2007751&navigate=yes"
   },
   {
     "id": "monmouth_sheriff-FOR-26001817",
@@ -809,7 +853,8 @@
     "photo_url": null,
     "date_found": null,
     "equity_note": "County sheriff sale snapshot 12/14/2026: Approx. Judgment field $20,549.34; published notice judgment $22,057.12. Judgment figures are not asking prices; verify with the county. Source: https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2296196403 Conflicting or unverified amounts; price left blank.",
-    "snapshot_date": "2026-12-14"
+    "snapshot_date": "2026-12-14",
+    "waze_url": "https://waze.com/ul?q=78%20English%20Club%20Drive%20Englishtown%20NJ%2007726&navigate=yes"
   },
   {
     "id": "monmouth_sheriff-FOR-26001832",
@@ -827,7 +872,8 @@
     "photo_url": null,
     "date_found": null,
     "equity_note": "County sheriff sale snapshot 12/14/2026: Approx. Judgment field $4,592,954.87; published notice judgment $4,921,934.14. Judgment figures are not asking prices; verify with the county. Source: https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2296196404 Conflicting or unverified amounts; price left blank.",
-    "snapshot_date": "2026-12-14"
+    "snapshot_date": "2026-12-14",
+    "waze_url": "https://waze.com/ul?q=15%20Oscar%20Drive%20Roosevelt%20NJ%2008555&navigate=yes"
   },
   {
     "id": "monmouth_sheriff-FOR-26001857",
@@ -845,7 +891,8 @@
     "photo_url": null,
     "date_found": null,
     "equity_note": "County sheriff sale snapshot 12/14/2026: Approx. Judgment field $752,817.74; published notice judgment $801,066.34. Judgment figures are not asking prices; verify with the county. Source: https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2296196407 Conflicting or unverified amounts; price left blank.",
-    "snapshot_date": "2026-12-14"
+    "snapshot_date": "2026-12-14",
+    "waze_url": "https://waze.com/ul?q=1900%20Main%20Street%20Lake%20Como%20NJ%2007719&navigate=yes"
   },
   {
     "id": "monmouth_sheriff-FOR-26001880",
@@ -863,7 +910,8 @@
     "photo_url": null,
     "date_found": null,
     "equity_note": "County sheriff sale snapshot 12/14/2026: Approx. Judgment field $2,283,952.66; published notice judgment $2,432,119.72. Judgment figures are not asking prices; verify with the county. Source: https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2296196409 Conflicting or unverified amounts; price left blank.",
-    "snapshot_date": "2026-12-14"
+    "snapshot_date": "2026-12-14",
+    "waze_url": "https://waze.com/ul?q=136%20Raritan%20Avenue%2C%20the%20Township%20of%20Middletown%2C%20NJ&navigate=yes"
   },
   {
     "id": "monmouth_sheriff-FOR-26001886",
@@ -881,7 +929,8 @@
     "photo_url": null,
     "date_found": null,
     "equity_note": "County sheriff sale snapshot 12/14/2026: Approx. Judgment field $281,292.79; published notice judgment $305,005.02. Judgment figures are not asking prices; verify with the county. Source: https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2296196410 Conflicting or unverified amounts; price left blank.",
-    "snapshot_date": "2026-12-14"
+    "snapshot_date": "2026-12-14",
+    "waze_url": "https://waze.com/ul?q=93%20Farnworth%20Close%20Freehold%20NJ%2007728&navigate=yes"
   },
   {
     "id": "monmouth_sheriff-FOR-26001900",
@@ -899,7 +948,8 @@
     "photo_url": null,
     "date_found": null,
     "equity_note": "County sheriff sale snapshot 12/14/2026: Approx. Judgment field $255,579.89; published notice judgment $271,454.72. Judgment figures are not asking prices; verify with the county. Source: https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2296196412 Conflicting or unverified amounts; price left blank.",
-    "snapshot_date": "2026-12-14"
+    "snapshot_date": "2026-12-14",
+    "waze_url": "https://waze.com/ul?q=616%20Arose%20Lane%20Middletown%20NJ%2007748&navigate=yes"
   },
   {
     "id": "monmouth_sheriff-FOR-26001916",
@@ -917,7 +967,8 @@
     "photo_url": null,
     "date_found": null,
     "equity_note": "County sheriff sale snapshot 12/14/2026: Approx. Judgment field $936,863.54; published notice judgment $995,103.18. Judgment figures are not asking prices; verify with the county. Source: https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2296196416 Conflicting or unverified amounts; price left blank.",
-    "snapshot_date": "2026-12-14"
+    "snapshot_date": "2026-12-14",
+    "waze_url": "https://waze.com/ul?q=68%20Normandy%20Court%20Middletown%20NJ%2007748&navigate=yes"
   },
   {
     "id": "monmouth_sheriff-FOR-26001918",
@@ -935,7 +986,8 @@
     "photo_url": null,
     "date_found": null,
     "equity_note": "County sheriff sale snapshot 12/14/2026: Approx. Judgment field $21,327.34; published notice judgment $22,755.44. Judgment figures are not asking prices; verify with the county. Source: https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2296196417 Conflicting or unverified amounts; price left blank.",
-    "snapshot_date": "2026-12-14"
+    "snapshot_date": "2026-12-14",
+    "waze_url": "https://waze.com/ul?q=25%20Harbor%20Circle%20Howell%20NJ%2007731&navigate=yes"
   },
   {
     "id": "monmouth_sheriff-FOR-26001939",
@@ -953,7 +1005,8 @@
     "photo_url": null,
     "date_found": null,
     "equity_note": "County sheriff sale snapshot 12/14/2026: Approx. Judgment field $506,294.63; published notice judgment $539,442.04. Judgment figures are not asking prices; verify with the county. Source: https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2296196421 Conflicting or unverified amounts; price left blank.",
-    "snapshot_date": "2026-12-14"
+    "snapshot_date": "2026-12-14",
+    "waze_url": "https://waze.com/ul?q=321%20Colts%20Neck%20Road%20Farmingdale%20NJ%2007727&navigate=yes"
   },
   {
     "id": "monmouth_sheriff-FOR-26001947",
@@ -971,7 +1024,8 @@
     "photo_url": null,
     "date_found": null,
     "equity_note": "County sheriff sale snapshot 12/14/2026: Approx. Judgment field $248,858.00; published notice judgment $264,602.38. Judgment figures are not asking prices; verify with the county. Source: https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2296196422 Conflicting or unverified amounts; price left blank.",
-    "snapshot_date": "2026-12-14"
+    "snapshot_date": "2026-12-14",
+    "waze_url": "https://waze.com/ul?q=10%20Lohsen%20Avenue%20Keansburg%20NJ%2007734&navigate=yes"
   },
   {
     "id": "monmouth_sheriff-FOR-26002026",
@@ -989,7 +1043,8 @@
     "photo_url": null,
     "date_found": null,
     "equity_note": "County sheriff sale snapshot 12/14/2026: Approx. Judgment field $297,837.96; published notice judgment $334,276.29. Judgment figures are not asking prices; verify with the county. Source: https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2296196431 Conflicting or unverified amounts; price left blank.",
-    "snapshot_date": "2026-12-14"
+    "snapshot_date": "2026-12-14",
+    "waze_url": "https://waze.com/ul?q=2907%20Harrison%20Street%20Wall%20NJ%2007719&navigate=yes"
   },
   {
     "id": "monmouth_sheriff-FOR-26002195",
@@ -1007,7 +1062,8 @@
     "photo_url": null,
     "date_found": null,
     "equity_note": "County sheriff sale snapshot 12/14/2026: Approx. Judgment field $399,739.31; published notice judgment $424,508.24. Judgment figures are not asking prices; verify with the county. Source: https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2296196444 Conflicting or unverified amounts; price left blank.",
-    "snapshot_date": "2026-12-14"
+    "snapshot_date": "2026-12-14",
+    "waze_url": "https://waze.com/ul?q=35%20Winchester%20Drive%20Tinton%20Falls%20NJ%2007724&navigate=yes"
   },
   {
     "id": "monmouth_sheriff-FOR-26002206",
@@ -1025,7 +1081,8 @@
     "photo_url": null,
     "date_found": null,
     "equity_note": "County sheriff sale snapshot 12/14/2026: Approx. Judgment field $269,800.54; published notice judgment $286,701.27. Judgment figures are not asking prices; verify with the county. Source: https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2296196445 Conflicting or unverified amounts; price left blank.",
-    "snapshot_date": "2026-12-14"
+    "snapshot_date": "2026-12-14",
+    "waze_url": "https://waze.com/ul?q=15%20Reid%20Way%20Freehold%20Borough%20NJ&navigate=yes"
   },
   {
     "id": "monmouth_sheriff-FOR-26002229",
@@ -1043,7 +1100,8 @@
     "photo_url": null,
     "date_found": null,
     "equity_note": "County sheriff sale snapshot 12/14/2026: Approx. Judgment field $82,732.72; published notice judgment $88,712.38. Judgment figures are not asking prices; verify with the county. Source: https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2296196446 Conflicting or unverified amounts; price left blank.",
-    "snapshot_date": "2026-12-14"
+    "snapshot_date": "2026-12-14",
+    "waze_url": "https://waze.com/ul?q=139%20Route%20526%20Upper%20Freehold%20Township%20NJ%2008501&navigate=yes"
   },
   {
     "id": "monmouth_sheriff-FOR-26002237",
@@ -1061,7 +1119,8 @@
     "photo_url": null,
     "date_found": null,
     "equity_note": "County sheriff sale snapshot 12/14/2026: Approx. Judgment field $552,389.33; published notice judgment $594,524.82. Judgment figures are not asking prices; verify with the county. Source: https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2296196447 Conflicting or unverified amounts; price left blank.",
-    "snapshot_date": "2026-12-14"
+    "snapshot_date": "2026-12-14",
+    "waze_url": "https://waze.com/ul?q=17%20Rosewood%20Terrace%20Middletown%20NJ%2007748&navigate=yes"
   },
   {
     "id": "monmouth_sheriff-FOR-26002251",
@@ -1079,7 +1138,8 @@
     "photo_url": null,
     "date_found": null,
     "equity_note": "County sheriff sale snapshot 12/14/2026: Approx. Judgment field $341,353.22; published notice judgment $413,921.11. Judgment figures are not asking prices; verify with the county. Source: https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2296196448 Conflicting or unverified amounts; price left blank.",
-    "snapshot_date": "2026-12-14"
+    "snapshot_date": "2026-12-14",
+    "waze_url": "https://waze.com/ul?q=66%20Whitefield%20Avenue%2C%20Ocean%20Grove%2C%20NJ&navigate=yes"
   },
   {
     "id": "monmouth_sheriff-FOR-26002252",
@@ -1097,7 +1157,8 @@
     "photo_url": null,
     "date_found": null,
     "equity_note": "County sheriff sale snapshot 12/14/2026: Approx. Judgment field $854,639.53; published notice judgment $908,594.07. Judgment figures are not asking prices; verify with the county. Source: https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2296196449 Conflicting or unverified amounts; price left blank.",
-    "snapshot_date": "2026-12-14"
+    "snapshot_date": "2026-12-14",
+    "waze_url": "https://waze.com/ul?q=6%20Puma%20Place%20Tinton%20Falls%20NJ%2007712&navigate=yes"
   },
   {
     "id": "monmouth_sheriff-FOR-26002253",
@@ -1115,7 +1176,8 @@
     "photo_url": null,
     "date_found": null,
     "equity_note": "County sheriff sale snapshot 12/14/2026: Approx. Judgment field $293,782.16; published notice judgment $363,155.22. Judgment figures are not asking prices; verify with the county. Source: https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2296196450 Conflicting or unverified amounts; price left blank.",
-    "snapshot_date": "2026-12-14"
+    "snapshot_date": "2026-12-14",
+    "waze_url": "https://waze.com/ul?q=43%20Harbor%20Rd%20Morganville%20NJ%2007751&navigate=yes"
   },
   {
     "id": "monmouth_sheriff-FOR-26002256",
@@ -1133,7 +1195,8 @@
     "photo_url": null,
     "date_found": null,
     "equity_note": "County sheriff sale snapshot 12/14/2026: Approx. Judgment field $590,447.77; published notice judgment $640,973.71. Judgment figures are not asking prices; verify with the county. Source: https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2296196451 Conflicting or unverified amounts; price left blank.",
-    "snapshot_date": "2026-12-14"
+    "snapshot_date": "2026-12-14",
+    "waze_url": null
   },
   {
     "id": "monmouth_sheriff-FOR-26002257",
@@ -1151,7 +1214,8 @@
     "photo_url": null,
     "date_found": null,
     "equity_note": "County sheriff sale snapshot 12/14/2026: Approx. Judgment field $214,853.30; published notice judgment $228,455.89. Judgment figures are not asking prices; verify with the county. Source: https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2296196452 Conflicting or unverified amounts; price left blank.",
-    "snapshot_date": "2026-12-14"
+    "snapshot_date": "2026-12-14",
+    "waze_url": "https://waze.com/ul?q=305%20Union%20Avenue%20Neptune%20NJ%2007753&navigate=yes"
   },
   {
     "id": "monmouth_sheriff-FOR-26002281",
@@ -1169,7 +1233,8 @@
     "photo_url": null,
     "date_found": null,
     "equity_note": "County sheriff sale snapshot 12/14/2026: Approx. Judgment field $349,593.01; published notice judgment $371,335.64. Judgment figures are not asking prices; verify with the county. Source: https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2296196453 Conflicting or unverified amounts; price left blank.",
-    "snapshot_date": "2026-12-14"
+    "snapshot_date": "2026-12-14",
+    "waze_url": "https://waze.com/ul?q=204%20Elm%20Drive%20Neptune%20NJ%2007753&navigate=yes"
   },
   {
     "id": "monmouth_sheriff-FOR-26002287",
@@ -1187,7 +1252,8 @@
     "photo_url": null,
     "date_found": null,
     "equity_note": "County sheriff sale snapshot 12/14/2026: Approx. Judgment field $850,978.77; published notice judgment $934,623.52. Judgment figures are not asking prices; verify with the county. Source: https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2296196454 Conflicting or unverified amounts; price left blank.",
-    "snapshot_date": "2026-12-14"
+    "snapshot_date": "2026-12-14",
+    "waze_url": "https://waze.com/ul?q=265%20Highland%20Avenue%20Long%20Branch%20NJ%2007740&navigate=yes"
   },
   {
     "id": "monmouth_sheriff-FOR-26002295",
@@ -1205,7 +1271,8 @@
     "photo_url": null,
     "date_found": null,
     "equity_note": "County sheriff sale snapshot 12/14/2026: Approx. Judgment field $675,135.80; published notice judgment $720,311.73. Judgment figures are not asking prices; verify with the county. Source: https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2296196456 Conflicting or unverified amounts; price left blank.",
-    "snapshot_date": "2026-12-14"
+    "snapshot_date": "2026-12-14",
+    "waze_url": "https://waze.com/ul?q=14%20Arlington%20Drive%20Howell%20NJ%2007731&navigate=yes"
   },
   {
     "id": "monmouth_sheriff-FOR-26002310",
@@ -1223,7 +1290,8 @@
     "photo_url": null,
     "date_found": null,
     "equity_note": "County sheriff sale snapshot 12/14/2026: Approx. Judgment field $301,172.06; published notice judgment $322,617.51. Judgment figures are not asking prices; verify with the county. Source: https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2296196457 Conflicting or unverified amounts; price left blank.",
-    "snapshot_date": "2026-12-14"
+    "snapshot_date": "2026-12-14",
+    "waze_url": "https://waze.com/ul?q=35%20Virginia%20Drive%20Howell%20NJ%2007731&navigate=yes"
   },
   {
     "id": "monmouth_sheriff-FOR-26002323",
@@ -1241,7 +1309,8 @@
     "photo_url": null,
     "date_found": null,
     "equity_note": "County sheriff sale snapshot 12/14/2026: Approx. Judgment field $129,376.02; published notice judgment $139,421.34. Judgment figures are not asking prices; verify with the county. Source: https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2296196458 Conflicting or unverified amounts; price left blank.",
-    "snapshot_date": "2026-12-14"
+    "snapshot_date": "2026-12-14",
+    "waze_url": "https://waze.com/ul?q=139%20Route%20526%20Allentown%20NJ%2008501&navigate=yes"
   },
   {
     "id": "monmouth_sheriff-FOR-24001902",
@@ -1259,7 +1328,8 @@
     "photo_url": null,
     "date_found": null,
     "equity_note": "County sheriff sale snapshot 12/14/2026: Approx. Judgment field $868,180.79; published notice judgment $1,060,865.31. Judgment figures are not asking prices; verify with the county. Source: https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2296195393 Conflicting or unverified amounts; price left blank.",
-    "snapshot_date": "2026-12-14"
+    "snapshot_date": "2026-12-14",
+    "waze_url": null
   },
   {
     "id": "monmouth_sheriff-FOR-24002567",
@@ -1277,7 +1347,8 @@
     "photo_url": null,
     "date_found": null,
     "equity_note": "County sheriff sale snapshot 12/14/2026: Approx. Judgment field $211,142.72; published notice judgment $256,699.18. Judgment figures are not asking prices; verify with the county. Source: https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2296195574 Conflicting or unverified amounts; price left blank.",
-    "snapshot_date": "2026-12-14"
+    "snapshot_date": "2026-12-14",
+    "waze_url": "https://waze.com/ul?q=49%20Angela%20Circle%20Hazlet%20NJ%2007730&navigate=yes"
   },
   {
     "id": "monmouth_sheriff-FOR-25001834",
@@ -1295,7 +1366,8 @@
     "photo_url": null,
     "date_found": null,
     "equity_note": "County sheriff sale snapshot 12/14/2026: Approx. Judgment field $520,014.95; published notice judgment $684,702.71. Judgment figures are not asking prices; verify with the county. Source: https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2296196061 Conflicting or unverified amounts; price left blank.",
-    "snapshot_date": "2026-12-14"
+    "snapshot_date": "2026-12-14",
+    "waze_url": "https://waze.com/ul?q=1%20Orchard%20Hill%20Drive%20Manalapan%20NJ%2007726&navigate=yes"
   },
   {
     "id": "monmouth_sheriff-FOR-26000419",
@@ -1313,7 +1385,8 @@
     "photo_url": null,
     "date_found": null,
     "equity_note": "County sheriff sale snapshot 12/14/2026: Approx. Judgment field $365,320.01; published notice judgment $393,260.65. Judgment figures are not asking prices; verify with the county. Source: https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2296196263 Conflicting or unverified amounts; price left blank.",
-    "snapshot_date": "2026-12-14"
+    "snapshot_date": "2026-12-14",
+    "waze_url": "https://waze.com/ul?q=43%20Dalby%20Place%20North%20Middletown%20NJ%2007748&navigate=yes"
   },
   {
     "id": "monmouth_sheriff-FOR-26001373",
@@ -1331,7 +1404,8 @@
     "photo_url": null,
     "date_found": null,
     "equity_note": "County sheriff sale snapshot 12/14/2026: Approx. Judgment field $456,756.80; published notice judgment $486,840.39. Judgment figures are not asking prices; verify with the county. Source: https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2296196367 Conflicting or unverified amounts; price left blank.",
-    "snapshot_date": "2026-12-14"
+    "snapshot_date": "2026-12-14",
+    "waze_url": "https://waze.com/ul?q=814%20Jersey%20Avenue%20Union%20Beach%20NJ%2007735&navigate=yes"
   },
   {
     "id": "monmouth_sheriff-FOR-26002337",
@@ -1349,7 +1423,8 @@
     "photo_url": null,
     "date_found": null,
     "equity_note": "County sheriff sale snapshot 12/14/2026: Approx. Judgment field $463,612.22; published notice judgment $492,407.66. Judgment figures are not asking prices; verify with the county. Source: https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2296196459 Conflicting or unverified amounts; price left blank.",
-    "snapshot_date": "2026-12-14"
+    "snapshot_date": "2026-12-14",
+    "waze_url": "https://waze.com/ul?q=51%20Pinyon%20Street%20Howell%20NJ%2007731&navigate=yes"
   },
   {
     "id": "monmouth_sheriff-FOR-26002361",
@@ -1367,7 +1442,8 @@
     "photo_url": null,
     "date_found": null,
     "equity_note": "County sheriff sale snapshot 12/14/2026: Approx. Judgment field $316,287.55; published notice judgment $336,545.70. Judgment figures are not asking prices; verify with the county. Source: https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2296196462 Conflicting or unverified amounts; price left blank.",
-    "snapshot_date": "2026-12-14"
+    "snapshot_date": "2026-12-14",
+    "waze_url": "https://waze.com/ul?q=76%20Weehawken%20Avenue%20North%20Middletown%20NJ%2007748&navigate=yes"
   },
   {
     "id": "monmouth_sheriff-FOR-26002364",
@@ -1385,7 +1461,8 @@
     "photo_url": null,
     "date_found": null,
     "equity_note": "County sheriff sale snapshot 12/14/2026: Approx. Judgment field $340,259.33; published notice judgment $362,506.33. Judgment figures are not asking prices; verify with the county. Source: https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2296196463 Conflicting or unverified amounts; price left blank.",
-    "snapshot_date": "2026-12-14"
+    "snapshot_date": "2026-12-14",
+    "waze_url": "https://waze.com/ul?q=8%20Johnson%20Avenue%20Matawan%20NJ%2007747&navigate=yes"
   },
   {
     "id": "monmouth_sheriff-FOR-26002365",
@@ -1403,7 +1480,8 @@
     "photo_url": null,
     "date_found": null,
     "equity_note": "County sheriff sale snapshot 12/14/2026: Approx. Judgment field $376,567.24; published notice judgment $402,373.40. Judgment figures are not asking prices; verify with the county. Source: https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2296196464 Conflicting or unverified amounts; price left blank.",
-    "snapshot_date": "2026-12-14"
+    "snapshot_date": "2026-12-14",
+    "waze_url": "https://waze.com/ul?q=20%20Kimberly%20Court%20Manalapan%20NJ%2007726&navigate=yes"
   },
   {
     "id": "monmouth_sheriff-FOR-26002388",
@@ -1421,7 +1499,8 @@
     "photo_url": null,
     "date_found": null,
     "equity_note": "County sheriff sale snapshot 12/14/2026: Approx. Judgment field $307,183.69; published notice judgment $340,724.98. Judgment figures are not asking prices; verify with the county. Source: https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2296196465 Conflicting or unverified amounts; price left blank.",
-    "snapshot_date": "2026-12-14"
+    "snapshot_date": "2026-12-14",
+    "waze_url": "https://waze.com/ul?q=12%20Interlaken%20Court%20Unit%208%20Freehold%20NJ%2007728&navigate=yes"
   },
   {
     "id": "monmouth_sheriff-FOR-26002419",
@@ -1439,7 +1518,8 @@
     "photo_url": null,
     "date_found": null,
     "equity_note": "County sheriff sale snapshot 12/14/2026: Approx. Judgment field $197,778.58; published notice judgment $257,949.54. Judgment figures are not asking prices; verify with the county. Source: https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2296196466 Conflicting or unverified amounts; price left blank.",
-    "snapshot_date": "2026-12-14"
+    "snapshot_date": "2026-12-14",
+    "waze_url": "https://waze.com/ul?q=216%20Elm%20Drive%20Neptune%20NJ%2007753&navigate=yes"
   },
   {
     "id": "monmouth_sheriff-FOR-26002427",
@@ -1457,7 +1537,8 @@
     "photo_url": null,
     "date_found": null,
     "equity_note": "County sheriff sale snapshot 12/14/2026: Approx. Judgment field $856,411.08; published notice judgment $1,088,778.59. Judgment figures are not asking prices; verify with the county. Source: https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2296196467 Conflicting or unverified amounts; price left blank.",
-    "snapshot_date": "2026-12-14"
+    "snapshot_date": "2026-12-14",
+    "waze_url": "https://waze.com/ul?q=211%20Walnut%20Drive%20Marlboro%20NJ%2007751&navigate=yes"
   },
   {
     "id": "monmouth_sheriff-FOR-26001971",
@@ -1475,7 +1556,8 @@
     "photo_url": null,
     "date_found": null,
     "equity_note": "County sheriff sale snapshot 12/14/2026: Approx. Judgment field $358,565.55; published notice judgment $381,334.11. Judgment figures are not asking prices; verify with the county. Source: https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2296196424 Conflicting or unverified amounts; price left blank.",
-    "snapshot_date": "2026-12-14"
+    "snapshot_date": "2026-12-14",
+    "waze_url": "https://waze.com/ul?q=48%20Tennent%20Road%20Morganville%20NJ%2007751&navigate=yes"
   },
   {
     "id": "monmouth_sheriff-FOR-26001992",
@@ -1493,7 +1575,8 @@
     "photo_url": null,
     "date_found": null,
     "equity_note": "County sheriff sale snapshot 12/14/2026: Approx. Judgment field $632,009.69; published notice judgment $690,509.17. Judgment figures are not asking prices; verify with the county. Source: https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2296196425 Conflicting or unverified amounts; price left blank.",
-    "snapshot_date": "2026-12-14"
+    "snapshot_date": "2026-12-14",
+    "waze_url": "https://waze.com/ul?q=822%209th%20Street%20Union%20Beach%20NJ%2007735&navigate=yes"
   },
   {
     "id": "monmouth_sheriff-FOR-26002007",
@@ -1511,7 +1594,8 @@
     "photo_url": null,
     "date_found": null,
     "equity_note": "County sheriff sale snapshot 12/14/2026: Approx. Judgment field $302,562.75; published notice judgment $327,821.45. Judgment figures are not asking prices; verify with the county. Source: https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2296196426 Conflicting or unverified amounts; price left blank.",
-    "snapshot_date": "2026-12-14"
+    "snapshot_date": "2026-12-14",
+    "waze_url": "https://waze.com/ul?q=214%20Bamm%20Hollow%20Road%20Middletown%20NJ%2007748&navigate=yes"
   },
   {
     "id": "monmouth_sheriff-FOR-26002015",
@@ -1529,7 +1613,8 @@
     "photo_url": null,
     "date_found": null,
     "equity_note": "County sheriff sale snapshot 12/14/2026: Approx. Judgment field $367,832.59; published notice judgment $394,477.93. Judgment figures are not asking prices; verify with the county. Source: https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2296196427 Conflicting or unverified amounts; price left blank.",
-    "snapshot_date": "2026-12-14"
+    "snapshot_date": "2026-12-14",
+    "waze_url": "https://waze.com/ul?q=27%20Surrey%20Lane%20Eatontown%20NJ%2007724&navigate=yes"
   },
   {
     "id": "monmouth_sheriff-FOR-26002112",
@@ -1547,7 +1632,8 @@
     "photo_url": null,
     "date_found": null,
     "equity_note": null,
-    "snapshot_date": "2026-12-14"
+    "snapshot_date": "2026-12-14",
+    "waze_url": "https://waze.com/ul?q=505%20Shore%20Road%20Union%20Beach%20NJ%2007735&navigate=yes"
   },
   {
     "id": "monmouth_sheriff-FOR-26002135",
@@ -1565,7 +1651,8 @@
     "photo_url": null,
     "date_found": null,
     "equity_note": "County sheriff sale snapshot 12/14/2026: Approx. Judgment field $561,368.00; published notice judgment $597,051.90. Judgment figures are not asking prices; verify with the county. Source: https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2296196443 Conflicting or unverified amounts; price left blank.",
-    "snapshot_date": "2026-12-14"
+    "snapshot_date": "2026-12-14",
+    "waze_url": "https://waze.com/ul?q=61%20Juniper%20Place%20Aberdeen%20NJ%2007747&navigate=yes"
   },
   {
     "id": "monmouth_sheriff-FOR-25001476",
@@ -1583,7 +1670,8 @@
     "photo_url": null,
     "date_found": null,
     "equity_note": "County sheriff sale snapshot 12/14/2026: Approx. Judgment field $617,372.02; published notice judgment $863,678.08. Judgment figures are not asking prices; verify with the county. Source: https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2296195991 Conflicting amounts; price left blank.",
-    "snapshot_date": "2026-12-14"
+    "snapshot_date": "2026-12-14",
+    "waze_url": "https://waze.com/ul?q=23%20Twin%20Terrace%20Holmdel%20NJ%2007733&navigate=yes"
   },
   {
     "id": "monmouth_sheriff-FOR-26002478",
@@ -1601,7 +1689,8 @@
     "photo_url": null,
     "date_found": null,
     "equity_note": "County sheriff sale snapshot 12/14/2026: Approx. Judgment field $632,929.84; published notice judgment $684,756.97. Judgment figures are not asking prices; verify with the county. Source: https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2296196468 Conflicting or unverified amounts; price left blank.",
-    "snapshot_date": "2026-12-14"
+    "snapshot_date": "2026-12-14",
+    "waze_url": "https://waze.com/ul?q=20%20Buttonwood%20Drive%20Marlboro%20NJ%2007746&navigate=yes"
   },
   {
     "id": "monmouth_sheriff-FOR-26001561",
@@ -1619,7 +1708,8 @@
     "photo_url": null,
     "date_found": null,
     "equity_note": "County sheriff sale snapshot 12/14/2026: Approx. Judgment field $86,095.89; published notice judgment $119,684.97. Judgment figures are not asking prices; verify with the county. Source: https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2296196382 Conflicting or unverified amounts; price left blank.",
-    "snapshot_date": "2026-12-14"
+    "snapshot_date": "2026-12-14",
+    "waze_url": "https://waze.com/ul?q=803%20Stone%20Road%20Union%20Beach%20NJ%2007735&navigate=yes"
   },
   {
     "id": "monmouth_sheriff-FOR-26002491",
@@ -1637,7 +1727,8 @@
     "photo_url": null,
     "date_found": null,
     "equity_note": "County sheriff sale snapshot 12/14/2026: Approx. Judgment field $1,442,030.78; published notice judgment $1,536,473.90. Judgment figures are not asking prices; verify with the county. Source: https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2296196469 Conflicting or unverified amounts; price left blank.",
-    "snapshot_date": "2026-12-14"
+    "snapshot_date": "2026-12-14",
+    "waze_url": "https://waze.com/ul?q=5%20Ramapo%20Court%20Colts%20Neck%20NJ%2007722&navigate=yes"
   },
   {
     "id": "monmouth_sheriff-FOR-26002501",
@@ -1655,7 +1746,8 @@
     "photo_url": null,
     "date_found": null,
     "equity_note": "County sheriff sale snapshot 12/14/2026: Approx. Judgment field $541,664.86; published notice judgment $585,622.82. Judgment figures are not asking prices; verify with the county. Source: https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2296196470 Conflicting or unverified amounts; price left blank.",
-    "snapshot_date": "2026-12-14"
+    "snapshot_date": "2026-12-14",
+    "waze_url": "https://waze.com/ul?q=120%20Deerfield%20Lane%20Aberdeen%20NJ%2007747&navigate=yes"
   },
   {
     "id": "monmouth_sheriff-FOR-26002506",
@@ -1673,7 +1765,8 @@
     "photo_url": null,
     "date_found": null,
     "equity_note": "County sheriff sale snapshot 12/14/2026: Approx. Judgment field $301,518.77; published notice judgment $320,994.39. Judgment figures are not asking prices; verify with the county. Source: https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2296196471 Conflicting or unverified amounts; price left blank.",
-    "snapshot_date": "2026-12-14"
+    "snapshot_date": "2026-12-14",
+    "waze_url": "https://waze.com/ul?q=133%20De%20Witt%20Avenue%20Asbury%20Park%20NJ%2007712&navigate=yes"
   },
   {
     "id": "monmouth_sheriff-FOR-26001141",
@@ -1691,7 +1784,8 @@
     "photo_url": null,
     "date_found": "2026-12-14",
     "equity_note": "County sheriff sale snapshot 12/14/2026: Approx. Judgment field $2,679,523.39; published notice judgment $2,852,895.89. Judgment figures are not asking prices; verify with the county. Source: https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2296196338 Conflicting or unverified amounts; price left blank.",
-    "snapshot_date": "2026-12-14"
+    "snapshot_date": "2026-12-14",
+    "waze_url": "https://waze.com/ul?q=44%20Willow%20Brook%20Road%20Colts%20Neck%20NJ%2007722&navigate=yes"
   },
   {
     "id": "monmouth_sheriff-FOR-26002507",
@@ -1709,7 +1803,8 @@
     "photo_url": null,
     "date_found": "2026-12-14",
     "equity_note": "County sheriff sale snapshot 12/14/2026: Approx. Judgment field $1,065,425.51; published notice judgment $1,150,288.25. Judgment figures are not asking prices; verify with the county. Source: https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2296196472 Conflicting or unverified amounts; price left blank.",
-    "snapshot_date": "2026-12-14"
+    "snapshot_date": "2026-12-14",
+    "waze_url": "https://waze.com/ul?q=630%20Summit%20Place%20Brielle%20NJ%2008730&navigate=yes"
   },
   {
     "id": "monmouth_sheriff-FOR-26002509",
@@ -1727,7 +1822,8 @@
     "photo_url": null,
     "date_found": "2026-12-14",
     "equity_note": "County sheriff sale snapshot 12/14/2026: Approx. Judgment field $260,875.55; published notice judgment $277,858.28. Judgment figures are not asking prices; verify with the county. Source: https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2296196473 Conflicting or unverified amounts; price left blank.",
-    "snapshot_date": "2026-12-14"
+    "snapshot_date": "2026-12-14",
+    "waze_url": "https://waze.com/ul?q=602%20Palmer%20Avenue%20Middletown%20NJ%2007748&navigate=yes"
   },
   {
     "id": "ocean_sheriff-778683",
@@ -1745,7 +1841,8 @@
     "photo_url": null,
     "date_found": null,
     "equity_note": "County sheriff sale snapshot recorded 12/14/2026 for the 12/15/2026 listing: upset amount $237,004.59, not a judgment amount or asking price. Judgment not published in this list; price remains blank. Verify current status and amounts with county. Source: http://www.co.ocean.nj.us//WebContentFiles//3ec14ac4-25a1-41cd-8c8b-d9996a9d686c.pdf",
-    "snapshot_date": "2026-12-14"
+    "snapshot_date": "2026-12-14",
+    "waze_url": "https://waze.com/ul?q=168%20ATTISON%20AVE%2C%20TOMS%20RIVER%2C%20NJ&navigate=yes"
   },
   {
     "id": "ocean_sheriff-778965",
@@ -1763,7 +1860,8 @@
     "photo_url": null,
     "date_found": null,
     "equity_note": "County sheriff sale snapshot recorded 12/14/2026 for the 12/15/2026 listing: upset amount $305,586.26, not a judgment amount or asking price. Judgment not published in this list; price remains blank. Verify current status and amounts with county. Source: http://www.co.ocean.nj.us//WebContentFiles//3ec14ac4-25a1-41cd-8c8b-d9996a9d686c.pdf",
-    "snapshot_date": "2026-12-14"
+    "snapshot_date": "2026-12-14",
+    "waze_url": "https://waze.com/ul?q=1008%20HALLIARD%20AVENUE%2C%20BEACHWOOD%2C%20NJ&navigate=yes"
   },
   {
     "id": "ocean_sheriff-779963",
@@ -1781,7 +1879,8 @@
     "photo_url": null,
     "date_found": null,
     "equity_note": "County sheriff sale snapshot recorded 12/14/2026 for the 12/15/2026 listing: upset amount $275,560.32, not a judgment amount or asking price. Judgment not published in this list; price remains blank. Verify current status and amounts with county. Source: http://www.co.ocean.nj.us//WebContentFiles//3ec14ac4-25a1-41cd-8c8b-d9996a9d686c.pdf",
-    "snapshot_date": "2026-12-14"
+    "snapshot_date": "2026-12-14",
+    "waze_url": "https://waze.com/ul?q=59%20NEWELL%20AVENUE%2C%20WEST%20CREEK%2C%20NJ&navigate=yes"
   },
   {
     "id": "ocean_sheriff-780049",
@@ -1799,7 +1898,8 @@
     "photo_url": null,
     "date_found": null,
     "equity_note": "County sheriff sale snapshot recorded 12/14/2026 for the 12/15/2026 listing: upset amount $243,668.95, not a judgment amount or asking price. Judgment not published in this list; price remains blank. Verify current status and amounts with county. Source: http://www.co.ocean.nj.us//WebContentFiles//3ec14ac4-25a1-41cd-8c8b-d9996a9d686c.pdf",
-    "snapshot_date": "2026-12-14"
+    "snapshot_date": "2026-12-14",
+    "waze_url": "https://waze.com/ul?q=531%20ALFRED%20LANE%2C%20TOMS%20RIVER%2C%20NJ&navigate=yes"
   },
   {
     "id": "ocean_sheriff-780216",
@@ -1817,7 +1917,8 @@
     "photo_url": null,
     "date_found": null,
     "equity_note": "County sheriff sale snapshot recorded 12/14/2026 for the 12/15/2026 listing: upset amount $516,786.73, not a judgment amount or asking price. Judgment not published in this list; price remains blank. Verify current status and amounts with county. Source: http://www.co.ocean.nj.us//WebContentFiles//3ec14ac4-25a1-41cd-8c8b-d9996a9d686c.pdf",
-    "snapshot_date": "2026-12-14"
+    "snapshot_date": "2026-12-14",
+    "waze_url": "https://waze.com/ul?q=266%20HAWTHORNE%20LANE%2C%20BARNEGAT%2C%20NJ&navigate=yes"
   },
   {
     "id": "ocean_sheriff-780272",
@@ -1835,7 +1936,8 @@
     "photo_url": null,
     "date_found": null,
     "equity_note": "County sheriff sale snapshot recorded 12/14/2026 for the 12/15/2026 listing: upset amount $244,535.74, not a judgment amount or asking price. Judgment not published in this list; price remains blank. Verify current status and amounts with county. Source: http://www.co.ocean.nj.us//WebContentFiles//3ec14ac4-25a1-41cd-8c8b-d9996a9d686c.pdf",
-    "snapshot_date": "2026-12-14"
+    "snapshot_date": "2026-12-14",
+    "waze_url": "https://waze.com/ul?q=125%20SOUTH%20COMMODORE%20DRIVE%2C%20LITTLE%20EGG%20HARB%2C%20NJ&navigate=yes"
   },
   {
     "id": "ocean_sheriff-780496",
@@ -1853,7 +1955,8 @@
     "photo_url": null,
     "date_found": null,
     "equity_note": "County sheriff sale snapshot recorded 12/14/2026 for the 12/15/2026 listing: upset amount $22,085.56, not a judgment amount or asking price. Judgment not published in this list; price remains blank. Verify current status and amounts with county. Source: http://www.co.ocean.nj.us//WebContentFiles//3ec14ac4-25a1-41cd-8c8b-d9996a9d686c.pdf",
-    "snapshot_date": "2026-12-14"
+    "snapshot_date": "2026-12-14",
+    "waze_url": "https://waze.com/ul?q=11B%20SUNSET%20ROAD%2C%20WHITING%2C%20NJ&navigate=yes"
   },
   {
     "id": "ocean_sheriff-780558",
@@ -1871,7 +1974,8 @@
     "photo_url": null,
     "date_found": null,
     "equity_note": "County sheriff sale snapshot recorded 12/14/2026 for the 12/15/2026 listing: upset amount $26,705.79, not a judgment amount or asking price. Judgment not published in this list; price remains blank. Verify current status and amounts with county. Source: http://www.co.ocean.nj.us//WebContentFiles//3ec14ac4-25a1-41cd-8c8b-d9996a9d686c.pdf",
-    "snapshot_date": "2026-12-14"
+    "snapshot_date": "2026-12-14",
+    "waze_url": "https://waze.com/ul?q=312%20BEACH%20PLUM%20COURT%2C%20TUCKERTON%2C%20NJ&navigate=yes"
   },
   {
     "id": "ocean_sheriff-780585",
@@ -1889,7 +1993,8 @@
     "photo_url": null,
     "date_found": null,
     "equity_note": "County sheriff sale snapshot recorded 12/14/2026 for the 12/15/2026 listing: upset amount $237,764.16, not a judgment amount or asking price. Judgment not published in this list; price remains blank. Verify current status and amounts with county. Source: http://www.co.ocean.nj.us//WebContentFiles//3ec14ac4-25a1-41cd-8c8b-d9996a9d686c.pdf",
-    "snapshot_date": "2026-12-14"
+    "snapshot_date": "2026-12-14",
+    "waze_url": "https://waze.com/ul?q=502%20PEACHTREE%20LANE%2C%20FORKED%20RIVER%2C%20NJ&navigate=yes"
   },
   {
     "id": "ocean_sheriff-780607",
@@ -1907,7 +2012,8 @@
     "photo_url": null,
     "date_found": null,
     "equity_note": "County sheriff sale snapshot recorded 12/14/2026 for the 12/15/2026 listing: upset amount $628,516.28, not a judgment amount or asking price. Judgment not published in this list; price remains blank. Verify current status and amounts with county. Source: http://www.co.ocean.nj.us//WebContentFiles//3ec14ac4-25a1-41cd-8c8b-d9996a9d686c.pdf",
-    "snapshot_date": "2026-12-14"
+    "snapshot_date": "2026-12-14",
+    "waze_url": "https://waze.com/ul?q=2070%20CHURCH%20ROAD%2C%20TOMS%20RIVER%2C%20NJ&navigate=yes"
   },
   {
     "id": "ocean_sheriff-780647",
@@ -1925,7 +2031,8 @@
     "photo_url": null,
     "date_found": null,
     "equity_note": "County sheriff sale snapshot recorded 12/14/2026 for the 12/15/2026 listing: upset amount $380,992.51, not a judgment amount or asking price. Judgment not published in this list; price remains blank. Verify current status and amounts with county. Source: http://www.co.ocean.nj.us//WebContentFiles//3ec14ac4-25a1-41cd-8c8b-d9996a9d686c.pdf",
-    "snapshot_date": "2026-12-14"
+    "snapshot_date": "2026-12-14",
+    "waze_url": "https://waze.com/ul?q=835%20HERBERTSVILLE%20ROAD%2C%20BRICK%2C%20NJ&navigate=yes"
   },
   {
     "id": "ocean_sheriff-780656",
@@ -1943,7 +2050,8 @@
     "photo_url": null,
     "date_found": null,
     "equity_note": "County sheriff sale snapshot recorded 12/14/2026 for the 12/15/2026 listing: upset amount $2,486,016.82, not a judgment amount or asking price. Judgment not published in this list; price remains blank. Verify current status and amounts with county. Source: http://www.co.ocean.nj.us//WebContentFiles//3ec14ac4-25a1-41cd-8c8b-d9996a9d686c.pdf",
-    "snapshot_date": "2026-12-14"
+    "snapshot_date": "2026-12-14",
+    "waze_url": "https://waze.com/ul?q=97%20FLAG%20POINT%20ROAD%2C%20TOMS%20RIVER%2C%20NJ&navigate=yes"
   },
   {
     "id": "ocean_sheriff-780662",
@@ -1961,7 +2069,8 @@
     "photo_url": null,
     "date_found": null,
     "equity_note": "County sheriff sale snapshot recorded 12/14/2026 for the 12/15/2026 listing: upset amount $955,446.64, not a judgment amount or asking price. Judgment not published in this list; price remains blank. Verify current status and amounts with county. Source: http://www.co.ocean.nj.us//WebContentFiles//3ec14ac4-25a1-41cd-8c8b-d9996a9d686c.pdf",
-    "snapshot_date": "2026-12-14"
+    "snapshot_date": "2026-12-14",
+    "waze_url": "https://waze.com/ul?q=2287%20MAPLE%20MANOR%20COURT%2C%20TOMS%20RIVER%2C%20NJ&navigate=yes"
   },
   {
     "id": "ocean_sheriff-780702",
@@ -1979,7 +2088,8 @@
     "photo_url": null,
     "date_found": null,
     "equity_note": "County sheriff sale snapshot recorded 12/14/2026 for the 12/15/2026 listing: upset amount $266,800.49, not a judgment amount or asking price. Judgment not published in this list; price remains blank. Verify current status and amounts with county. Source: http://www.co.ocean.nj.us//WebContentFiles//3ec14ac4-25a1-41cd-8c8b-d9996a9d686c.pdf",
-    "snapshot_date": "2026-12-14"
+    "snapshot_date": "2026-12-14",
+    "waze_url": "https://waze.com/ul?q=23%20ANCHOR%20ROAD%2C%20BARNEGAT%2C%20NJ&navigate=yes"
   },
   {
     "id": "ocean_sheriff-780707",
@@ -1997,7 +2107,8 @@
     "photo_url": null,
     "date_found": null,
     "equity_note": "County sheriff sale snapshot recorded 12/14/2026 for the 12/15/2026 listing: upset amount $452,415.13, not a judgment amount or asking price. Judgment not published in this list; price remains blank. Verify current status and amounts with county. Source: http://www.co.ocean.nj.us//WebContentFiles//3ec14ac4-25a1-41cd-8c8b-d9996a9d686c.pdf",
-    "snapshot_date": "2026-12-14"
+    "snapshot_date": "2026-12-14",
+    "waze_url": "https://waze.com/ul?q=29%20CANNONBALL%20DRIVE%2C%20BARNEGAT%2C%20NJ&navigate=yes"
   },
   {
     "id": "ocean_sheriff-780715",
@@ -2015,7 +2126,8 @@
     "photo_url": null,
     "date_found": null,
     "equity_note": "County sheriff sale snapshot recorded 12/14/2026 for the 12/15/2026 listing: upset amount $390,808.22, not a judgment amount or asking price. Judgment not published in this list; price remains blank. Verify current status and amounts with county. Source: http://www.co.ocean.nj.us//WebContentFiles//3ec14ac4-25a1-41cd-8c8b-d9996a9d686c.pdf",
-    "snapshot_date": "2026-12-14"
+    "snapshot_date": "2026-12-14",
+    "waze_url": "https://waze.com/ul?q=426%20LAFAYETTE%20AVENUE%2C%20TOMS%20RIVER%2C%20NJ&navigate=yes"
   },
   {
     "id": "ocean_sheriff-780717",
@@ -2033,7 +2145,8 @@
     "photo_url": null,
     "date_found": null,
     "equity_note": "County sheriff sale snapshot recorded 12/14/2026 for the 12/15/2026 listing: upset amount $536,032.50, not a judgment amount or asking price. Judgment not published in this list; price remains blank. Verify current status and amounts with county. Source: http://www.co.ocean.nj.us//WebContentFiles//3ec14ac4-25a1-41cd-8c8b-d9996a9d686c.pdf",
-    "snapshot_date": "2026-12-14"
+    "snapshot_date": "2026-12-14",
+    "waze_url": "https://waze.com/ul?q=1192%20CECIL%20COURT%2C%20LAKEWOOD%2C%20NJ&navigate=yes"
   },
   {
     "id": "ocean_sheriff-780720",
@@ -2051,7 +2164,8 @@
     "photo_url": null,
     "date_found": null,
     "equity_note": "County sheriff sale snapshot recorded 12/14/2026 for the 12/15/2026 listing: upset amount $248,875.05, not a judgment amount or asking price. Judgment not published in this list; price remains blank. Verify current status and amounts with county. Source: http://www.co.ocean.nj.us//WebContentFiles//3ec14ac4-25a1-41cd-8c8b-d9996a9d686c.pdf",
-    "snapshot_date": "2026-12-14"
+    "snapshot_date": "2026-12-14",
+    "waze_url": "https://waze.com/ul?q=1167%20CATTUS%20ISLAND%20BOULEVARD%2C%20TOMS%20RIVER%2C%20NJ&navigate=yes"
   },
   {
     "id": "ocean_sheriff-780724",
@@ -2069,7 +2183,8 @@
     "photo_url": null,
     "date_found": null,
     "equity_note": "County sheriff sale snapshot recorded 12/14/2026 for the 12/15/2026 listing: upset amount $485,839.13, not a judgment amount or asking price. Judgment not published in this list; price remains blank. Verify current status and amounts with county. Source: http://www.co.ocean.nj.us//WebContentFiles//3ec14ac4-25a1-41cd-8c8b-d9996a9d686c.pdf",
-    "snapshot_date": "2026-12-14"
+    "snapshot_date": "2026-12-14",
+    "waze_url": "https://waze.com/ul?q=700%20SE%20CENTRAL%20AVENUE%2C%20SEASIDE%20PARK%2C%20NJ&navigate=yes"
   },
   {
     "id": "ocean_sheriff-780727",
@@ -2087,7 +2202,8 @@
     "photo_url": null,
     "date_found": null,
     "equity_note": "County sheriff sale snapshot recorded 12/14/2026 for the 12/15/2026 listing: upset amount $272,183.35, not a judgment amount or asking price. Judgment not published in this list; price remains blank. Verify current status and amounts with county. Source: http://www.co.ocean.nj.us//WebContentFiles//3ec14ac4-25a1-41cd-8c8b-d9996a9d686c.pdf",
-    "snapshot_date": "2026-12-14"
+    "snapshot_date": "2026-12-14",
+    "waze_url": "https://waze.com/ul?q=603%20MISSISSIPPI%20STREET%2C%20TOMS%20RIVER%2C%20NJ&navigate=yes"
   },
   {
     "id": "ocean_sheriff-780733",
@@ -2105,7 +2221,8 @@
     "photo_url": null,
     "date_found": null,
     "equity_note": "County sheriff sale snapshot recorded 12/14/2026 for the 12/15/2026 listing: upset amount $80,340.80, not a judgment amount or asking price. Judgment not published in this list; price remains blank. Verify current status and amounts with county. Source: http://www.co.ocean.nj.us//WebContentFiles//3ec14ac4-25a1-41cd-8c8b-d9996a9d686c.pdf",
-    "snapshot_date": "2026-12-14"
+    "snapshot_date": "2026-12-14",
+    "waze_url": "https://waze.com/ul?q=13%20STARBOARD%20WAY%2C%20OCEAN%20TOWNSHIP%2C%20NJ&navigate=yes"
   },
   {
     "id": "ocean_sheriff-780735",
@@ -2123,7 +2240,8 @@
     "photo_url": null,
     "date_found": null,
     "equity_note": "County sheriff sale snapshot recorded 12/14/2026 for the 12/15/2026 listing: upset amount $300,521.07, not a judgment amount or asking price. Judgment not published in this list; price remains blank. Verify current status and amounts with county. Source: http://www.co.ocean.nj.us//WebContentFiles//3ec14ac4-25a1-41cd-8c8b-d9996a9d686c.pdf",
-    "snapshot_date": "2026-12-14"
+    "snapshot_date": "2026-12-14",
+    "waze_url": "https://waze.com/ul?q=477%20ADMIRAL%20ROAD%2C%20LACEY%20TOWNSHIP%2C%20NJ&navigate=yes"
   },
   {
     "id": "ocean_sheriff-780739",
@@ -2141,7 +2259,8 @@
     "photo_url": null,
     "date_found": null,
     "equity_note": "County sheriff sale snapshot recorded 12/14/2026 for the 12/15/2026 listing: upset amount $375,534.58, not a judgment amount or asking price. Judgment not published in this list; price remains blank. Verify current status and amounts with county. Source: http://www.co.ocean.nj.us//WebContentFiles//3ec14ac4-25a1-41cd-8c8b-d9996a9d686c.pdf",
-    "snapshot_date": "2026-12-14"
+    "snapshot_date": "2026-12-14",
+    "waze_url": "https://waze.com/ul?q=948%20BRIGHTWOOD%20DR%2C%20TOMS%20RIVER%2C%20NJ&navigate=yes"
   },
   {
     "id": "ocean_sheriff-780740",
@@ -2159,7 +2278,8 @@
     "photo_url": null,
     "date_found": null,
     "equity_note": "County sheriff sale snapshot recorded 12/14/2026 for the 12/15/2026 listing: upset amount $195,037.06, not a judgment amount or asking price. Judgment not published in this list; price remains blank. Verify current status and amounts with county. Source: http://www.co.ocean.nj.us//WebContentFiles//3ec14ac4-25a1-41cd-8c8b-d9996a9d686c.pdf",
-    "snapshot_date": "2026-12-14"
+    "snapshot_date": "2026-12-14",
+    "waze_url": "https://waze.com/ul?q=1008%20HALLIARD%20AVENUE%2C%20BEACHWOOD%2C%20NJ&navigate=yes"
   },
   {
     "id": "ocean_sheriff-780741",
@@ -2177,7 +2297,8 @@
     "photo_url": null,
     "date_found": null,
     "equity_note": "County sheriff sale snapshot recorded 12/14/2026 for the 12/15/2026 listing: upset amount $1,201,716.89, not a judgment amount or asking price. Judgment not published in this list; price remains blank. Verify current status and amounts with county. Source: http://www.co.ocean.nj.us//WebContentFiles//3ec14ac4-25a1-41cd-8c8b-d9996a9d686c.pdf",
-    "snapshot_date": "2026-12-14"
+    "snapshot_date": "2026-12-14",
+    "waze_url": "https://waze.com/ul?q=74%20MILL%20POND%20ROAD%2C%20JACKSON%2C%20NJ&navigate=yes"
   },
   {
     "id": "ocean_sheriff-780755",
@@ -2195,7 +2316,8 @@
     "photo_url": null,
     "date_found": null,
     "equity_note": "County sheriff sale snapshot recorded 12/14/2026 for the 12/15/2026 listing: upset amount $283,270.41, not a judgment amount or asking price. Judgment not published in this list; price remains blank. Verify current status and amounts with county. Source: http://www.co.ocean.nj.us//WebContentFiles//3ec14ac4-25a1-41cd-8c8b-d9996a9d686c.pdf",
-    "snapshot_date": "2026-12-14"
+    "snapshot_date": "2026-12-14",
+    "waze_url": "https://waze.com/ul?q=450%20GODFREY%20LAKE%20DR%2C%20BRICK%2C%20NJ&navigate=yes"
   },
   {
     "id": "ocean_sheriff-780762",
@@ -2213,7 +2335,8 @@
     "photo_url": null,
     "date_found": null,
     "equity_note": "County sheriff sale snapshot recorded 12/14/2026 for the 12/15/2026 listing: upset amount $18,327.10, not a judgment amount or asking price. Judgment not published in this list; price remains blank. Verify current status and amounts with county. Source: http://www.co.ocean.nj.us//WebContentFiles//3ec14ac4-25a1-41cd-8c8b-d9996a9d686c.pdf",
-    "snapshot_date": "2026-12-14"
+    "snapshot_date": "2026-12-14",
+    "waze_url": "https://waze.com/ul?q=1713%20WATERS%20EDGE%20DRIVE%2C%20TOMS%20RIVER%2C%20NJ&navigate=yes"
   },
   {
     "id": "ocean_sheriff-780763",
@@ -2231,7 +2354,8 @@
     "photo_url": null,
     "date_found": null,
     "equity_note": "County sheriff sale snapshot recorded 12/14/2026 for the 12/15/2026 listing: upset amount $411,005.64, not a judgment amount or asking price. Judgment not published in this list; price remains blank. Verify current status and amounts with county. Source: http://www.co.ocean.nj.us//WebContentFiles//3ec14ac4-25a1-41cd-8c8b-d9996a9d686c.pdf",
-    "snapshot_date": "2026-12-14"
+    "snapshot_date": "2026-12-14",
+    "waze_url": "https://waze.com/ul?q=104%20BOWLINE%20ROAD%2C%20MANAHAWKIN%2C%20NJ&navigate=yes"
   },
   {
     "id": "ocean_sheriff-780764",
@@ -2249,7 +2373,8 @@
     "photo_url": null,
     "date_found": null,
     "equity_note": "County sheriff sale snapshot recorded 12/14/2026 for the 12/15/2026 listing: upset amount $295,186.84, not a judgment amount or asking price. Judgment not published in this list; price remains blank. Verify current status and amounts with county. Source: http://www.co.ocean.nj.us//WebContentFiles//3ec14ac4-25a1-41cd-8c8b-d9996a9d686c.pdf",
-    "snapshot_date": "2026-12-14"
+    "snapshot_date": "2026-12-14",
+    "waze_url": "https://waze.com/ul?q=2609%20CEDAR%20STREET%2C%20POINT%20PLEASANT%2C%20NJ&navigate=yes"
   },
   {
     "id": "ocean_sheriff-780765",
@@ -2267,7 +2392,8 @@
     "photo_url": null,
     "date_found": null,
     "equity_note": "County sheriff sale snapshot recorded 12/14/2026 for the 12/15/2026 listing: upset amount $465,068.09, not a judgment amount or asking price. Judgment not published in this list; price remains blank. Verify current status and amounts with county. Source: http://www.co.ocean.nj.us//WebContentFiles//3ec14ac4-25a1-41cd-8c8b-d9996a9d686c.pdf",
-    "snapshot_date": "2026-12-14"
+    "snapshot_date": "2026-12-14",
+    "waze_url": "https://waze.com/ul?q=202%20LORRAINE%20PLACE%2C%20BRICK%2C%20NJ&navigate=yes"
   },
   {
     "id": "ocean_sheriff-780768",
@@ -2285,7 +2411,8 @@
     "photo_url": null,
     "date_found": null,
     "equity_note": "County sheriff sale snapshot recorded 12/14/2026 for the 12/15/2026 listing: upset amount $7,870.54, not a judgment amount or asking price. Judgment not published in this list; price remains blank. Verify current status and amounts with county. Source: http://www.co.ocean.nj.us//WebContentFiles//3ec14ac4-25a1-41cd-8c8b-d9996a9d686c.pdf",
-    "snapshot_date": "2026-12-14"
+    "snapshot_date": "2026-12-14",
+    "waze_url": "https://waze.com/ul?q=505%20GERANIUM%20COURT%2C%20JACKSON%2C%20NJ&navigate=yes"
   },
   {
     "id": "ocean_sheriff-780772",
@@ -2303,7 +2430,8 @@
     "photo_url": null,
     "date_found": null,
     "equity_note": "County sheriff sale snapshot recorded 12/14/2026 for the 12/15/2026 listing: upset amount $196,317.06, not a judgment amount or asking price. Judgment not published in this list; price remains blank. Verify current status and amounts with county. Source: http://www.co.ocean.nj.us//WebContentFiles//3ec14ac4-25a1-41cd-8c8b-d9996a9d686c.pdf",
-    "snapshot_date": "2026-12-14"
+    "snapshot_date": "2026-12-14",
+    "waze_url": "https://waze.com/ul?q=242%20GREAT%20BAY%20BOULEVARD%2C%20LITTLE%20EGG%20HARB%2C%20NJ&navigate=yes"
   },
   {
     "id": "ocean_sheriff-780776",
@@ -2321,7 +2449,8 @@
     "photo_url": null,
     "date_found": null,
     "equity_note": "County sheriff sale snapshot recorded 12/14/2026 for the 12/15/2026 listing: upset amount $15,320.51, not a judgment amount or asking price. Judgment not published in this list; price remains blank. Verify current status and amounts with county. Source: http://www.co.ocean.nj.us//WebContentFiles//3ec14ac4-25a1-41cd-8c8b-d9996a9d686c.pdf",
-    "snapshot_date": "2026-12-14"
+    "snapshot_date": "2026-12-14",
+    "waze_url": "https://waze.com/ul?q=1013C%20ABERDEEN%20DRIVE%2C%20LAKEWOOD%2C%20NJ&navigate=yes"
   },
   {
     "id": "ocean_sheriff-780778",
@@ -2339,7 +2468,8 @@
     "photo_url": null,
     "date_found": null,
     "equity_note": "County sheriff sale snapshot recorded 12/14/2026 for the 12/15/2026 listing: upset amount $104,650.00, not a judgment amount or asking price. Judgment not published in this list; price remains blank. Verify current status and amounts with county. Source: http://www.co.ocean.nj.us//WebContentFiles//3ec14ac4-25a1-41cd-8c8b-d9996a9d686c.pdf",
-    "snapshot_date": "2026-12-14"
+    "snapshot_date": "2026-12-14",
+    "waze_url": "https://waze.com/ul?q=719%20HUNTINGTON%20AVENUE%2C%20PINE%20BEACH%2C%20NJ&navigate=yes"
   },
   {
     "id": "ocean_sheriff-780779",
@@ -2357,7 +2487,8 @@
     "photo_url": null,
     "date_found": null,
     "equity_note": "County sheriff sale snapshot recorded 12/14/2026 for the 12/15/2026 listing: upset amount $43,965.73, not a judgment amount or asking price. Judgment not published in this list; price remains blank. Verify current status and amounts with county. Source: http://www.co.ocean.nj.us//WebContentFiles//3ec14ac4-25a1-41cd-8c8b-d9996a9d686c.pdf",
-    "snapshot_date": "2026-12-14"
+    "snapshot_date": "2026-12-14",
+    "waze_url": "https://waze.com/ul?q=84%20LONDON%20ROAD%2C%20BRICK%2C%20NJ&navigate=yes"
   },
   {
     "id": "ocean_sheriff-780782",
@@ -2375,7 +2506,8 @@
     "photo_url": null,
     "date_found": null,
     "equity_note": "County sheriff sale snapshot recorded 12/14/2026 for the 12/15/2026 listing: upset amount $141,091.65, not a judgment amount or asking price. Judgment not published in this list; price remains blank. Verify current status and amounts with county. Source: http://www.co.ocean.nj.us//WebContentFiles//3ec14ac4-25a1-41cd-8c8b-d9996a9d686c.pdf",
-    "snapshot_date": "2026-12-14"
+    "snapshot_date": "2026-12-14",
+    "waze_url": "https://waze.com/ul?q=108%20MIZZEN%20AVENUE%2C%20MANAHAWKIN%2C%20NJ&navigate=yes"
   },
   {
     "id": "ocean_sheriff-780786",
@@ -2393,7 +2525,8 @@
     "photo_url": null,
     "date_found": null,
     "equity_note": "County sheriff sale snapshot recorded 12/14/2026 for the 12/15/2026 listing: upset amount $462,435.88, not a judgment amount or asking price. Judgment not published in this list; price remains blank. Verify current status and amounts with county. Source: http://www.co.ocean.nj.us//WebContentFiles//3ec14ac4-25a1-41cd-8c8b-d9996a9d686c.pdf",
-    "snapshot_date": "2026-12-14"
+    "snapshot_date": "2026-12-14",
+    "waze_url": "https://waze.com/ul?q=80%20IVINS%20DRIVE%2C%20PLUMSTED%2C%20NJ&navigate=yes"
   },
   {
     "id": "ocean_sheriff-780787",
@@ -2411,7 +2544,8 @@
     "photo_url": null,
     "date_found": null,
     "equity_note": "County sheriff sale snapshot recorded 12/14/2026 for the 12/15/2026 listing: upset amount $93,863.69, not a judgment amount or asking price. Judgment not published in this list; price remains blank. Verify current status and amounts with county. Source: http://www.co.ocean.nj.us//WebContentFiles//3ec14ac4-25a1-41cd-8c8b-d9996a9d686c.pdf",
-    "snapshot_date": "2026-12-14"
+    "snapshot_date": "2026-12-14",
+    "waze_url": "https://waze.com/ul?q=84%20LONDON%20ROAD%2C%20BRICK%2C%20NJ&navigate=yes"
   },
   {
     "id": "ocean_sheriff-780788",
@@ -2429,7 +2563,8 @@
     "photo_url": null,
     "date_found": null,
     "equity_note": "County sheriff sale snapshot recorded 12/14/2026 for the 12/15/2026 listing: upset amount $382,207.42, not a judgment amount or asking price. Judgment not published in this list; price remains blank. Verify current status and amounts with county. Source: http://www.co.ocean.nj.us//WebContentFiles//3ec14ac4-25a1-41cd-8c8b-d9996a9d686c.pdf",
-    "snapshot_date": "2026-12-14"
+    "snapshot_date": "2026-12-14",
+    "waze_url": "https://waze.com/ul?q=243%20LAKEWOOD%20AVENUE%2C%20BAYVILLE%2C%20NJ&navigate=yes"
   },
   {
     "id": "ocean_sheriff-780790",
@@ -2447,7 +2582,8 @@
     "photo_url": null,
     "date_found": null,
     "equity_note": "County sheriff sale snapshot recorded 12/14/2026 for the 12/15/2026 listing: upset amount $217,662.39, not a judgment amount or asking price. Judgment not published in this list; price remains blank. Verify current status and amounts with county. Source: http://www.co.ocean.nj.us//WebContentFiles//3ec14ac4-25a1-41cd-8c8b-d9996a9d686c.pdf",
-    "snapshot_date": "2026-12-14"
+    "snapshot_date": "2026-12-14",
+    "waze_url": "https://waze.com/ul?q=510%20RIVER%20TERRACE%2C%20TOMS%20RIVER%2C%20NJ&navigate=yes"
   },
   {
     "id": "ocean_sheriff-780791",
@@ -2465,7 +2601,8 @@
     "photo_url": null,
     "date_found": null,
     "equity_note": "County sheriff sale snapshot recorded 12/14/2026 for the 12/15/2026 listing: upset amount $50,568.43, not a judgment amount or asking price. Judgment not published in this list; price remains blank. Verify current status and amounts with county. Source: http://www.co.ocean.nj.us//WebContentFiles//3ec14ac4-25a1-41cd-8c8b-d9996a9d686c.pdf",
-    "snapshot_date": "2026-12-14"
+    "snapshot_date": "2026-12-14",
+    "waze_url": "https://waze.com/ul?q=711%20PINE%20AVE%2C%20TUCKERTON%2C%20NJ&navigate=yes"
   },
   {
     "id": "ocean_sheriff-780793",
@@ -2483,7 +2620,8 @@
     "photo_url": null,
     "date_found": null,
     "equity_note": "County sheriff sale snapshot recorded 12/14/2026 for the 12/15/2026 listing: upset amount $300,475.91, not a judgment amount or asking price. Judgment not published in this list; price remains blank. Verify current status and amounts with county. Source: http://www.co.ocean.nj.us//WebContentFiles//3ec14ac4-25a1-41cd-8c8b-d9996a9d686c.pdf",
-    "snapshot_date": "2026-12-14"
+    "snapshot_date": "2026-12-14",
+    "waze_url": "https://waze.com/ul?q=22%20NEGBA%20STREET%2C%20LAKEWOOD%2C%20NJ&navigate=yes"
   },
   {
     "id": "ocean_sheriff-780796",
@@ -2501,7 +2639,8 @@
     "photo_url": null,
     "date_found": null,
     "equity_note": "County sheriff sale snapshot recorded 12/14/2026 for the 12/15/2026 listing: upset amount $282,129.62, not a judgment amount or asking price. Judgment not published in this list; price remains blank. Verify current status and amounts with county. Source: http://www.co.ocean.nj.us//WebContentFiles//3ec14ac4-25a1-41cd-8c8b-d9996a9d686c.pdf",
-    "snapshot_date": "2026-12-14"
+    "snapshot_date": "2026-12-14",
+    "waze_url": "https://waze.com/ul?q=1335%20REED%20ROAD%2C%20JACKSON%2C%20NJ&navigate=yes"
   },
   {
     "id": "ocean_sheriff-780797",
@@ -2519,7 +2658,8 @@
     "photo_url": null,
     "date_found": null,
     "equity_note": "County sheriff sale snapshot recorded 12/14/2026 for the 12/15/2026 listing: upset amount $424,036.48, not a judgment amount or asking price. Judgment not published in this list; price remains blank. Verify current status and amounts with county. Source: http://www.co.ocean.nj.us//WebContentFiles//3ec14ac4-25a1-41cd-8c8b-d9996a9d686c.pdf",
-    "snapshot_date": "2026-12-14"
+    "snapshot_date": "2026-12-14",
+    "waze_url": "https://waze.com/ul?q=508%20SPRAY%20AVENUE%2C%20BEACHWOOD%2C%20NJ&navigate=yes"
   },
   {
     "id": "ocean_sheriff-780798",
@@ -2537,7 +2677,8 @@
     "photo_url": null,
     "date_found": null,
     "equity_note": "County sheriff sale snapshot recorded 12/14/2026 for the 12/15/2026 listing: upset amount $322,701.36, not a judgment amount or asking price. Judgment not published in this list; price remains blank. Verify current status and amounts with county. Source: http://www.co.ocean.nj.us//WebContentFiles//3ec14ac4-25a1-41cd-8c8b-d9996a9d686c.pdf",
-    "snapshot_date": "2026-12-14"
+    "snapshot_date": "2026-12-14",
+    "waze_url": "https://waze.com/ul?q=428%20BROOK%20FOREST%20DRIVE%2C%20TOMS%20RIVER%2C%20NJ&navigate=yes"
   },
   {
     "id": "ocean_sheriff-780803",
@@ -2555,7 +2696,8 @@
     "photo_url": null,
     "date_found": null,
     "equity_note": "County sheriff sale snapshot recorded 12/14/2026 for the 12/15/2026 listing: upset amount $43,714.10, not a judgment amount or asking price. Judgment not published in this list; price remains blank. Verify current status and amounts with county. Source: http://www.co.ocean.nj.us//WebContentFiles//3ec14ac4-25a1-41cd-8c8b-d9996a9d686c.pdf",
-    "snapshot_date": "2026-12-14"
+    "snapshot_date": "2026-12-14",
+    "waze_url": "https://waze.com/ul?q=1122A%20ARGYLL%20CIRCLE%2C%20LAKEWOOD%2C%20NJ&navigate=yes"
   },
   {
     "id": "ocean_sheriff-780814",
@@ -2573,7 +2715,8 @@
     "photo_url": null,
     "date_found": null,
     "equity_note": "County sheriff sale snapshot recorded 12/14/2026 for the 12/15/2026 listing: upset amount $540,398.12, not a judgment amount or asking price. Judgment not published in this list; price remains blank. Verify current status and amounts with county. Source: http://www.co.ocean.nj.us//WebContentFiles//3ec14ac4-25a1-41cd-8c8b-d9996a9d686c.pdf",
-    "snapshot_date": "2026-12-14"
+    "snapshot_date": "2026-12-14",
+    "waze_url": "https://waze.com/ul?q=571%20PINEHURST%20ROAD%2C%20CREAM%20RIDGE%2C%20NJ&navigate=yes"
   },
   {
     "id": "ocean_sheriff-780815",
@@ -2591,7 +2734,8 @@
     "photo_url": null,
     "date_found": null,
     "equity_note": "County sheriff sale snapshot recorded 12/14/2026 for the 12/15/2026 listing: upset amount $275,543.74, not a judgment amount or asking price. Judgment not published in this list; price remains blank. Verify current status and amounts with county. Source: http://www.co.ocean.nj.us//WebContentFiles//3ec14ac4-25a1-41cd-8c8b-d9996a9d686c.pdf",
-    "snapshot_date": "2026-12-14"
+    "snapshot_date": "2026-12-14",
+    "waze_url": "https://waze.com/ul?q=122%20N%20MAIN%20ST%2C%20FORKED%20RIVER%2C%20NJ&navigate=yes"
   },
   {
     "id": "ocean_sheriff-780816",
@@ -2609,7 +2753,8 @@
     "photo_url": null,
     "date_found": null,
     "equity_note": "County sheriff sale snapshot recorded 12/14/2026 for the 12/15/2026 listing: upset amount $321,942.99, not a judgment amount or asking price. Judgment not published in this list; price remains blank. Verify current status and amounts with county. Source: http://www.co.ocean.nj.us//WebContentFiles//3ec14ac4-25a1-41cd-8c8b-d9996a9d686c.pdf",
-    "snapshot_date": "2026-12-14"
+    "snapshot_date": "2026-12-14",
+    "waze_url": "https://waze.com/ul?q=130%20SWAN%20BOULEVARD%2C%20TOMS%20RIVER%2C%20NJ&navigate=yes"
   },
   {
     "id": "ocean_sheriff-780817",
@@ -2627,7 +2772,8 @@
     "photo_url": null,
     "date_found": null,
     "equity_note": "County sheriff sale snapshot recorded 12/14/2026 for the 12/15/2026 listing: upset amount $29,850.87, not a judgment amount or asking price. Judgment not published in this list; price remains blank. Verify current status and amounts with county. Source: http://www.co.ocean.nj.us//WebContentFiles//3ec14ac4-25a1-41cd-8c8b-d9996a9d686c.pdf",
-    "snapshot_date": "2026-12-14"
+    "snapshot_date": "2026-12-14",
+    "waze_url": "https://waze.com/ul?q=14%20KNOLL%20CIRCLE%2C%20MANCHESTER%2C%20NJ&navigate=yes"
   },
   {
     "id": "ocean_sheriff-780818",
@@ -2645,7 +2791,8 @@
     "photo_url": null,
     "date_found": null,
     "equity_note": "County sheriff sale snapshot recorded 12/14/2026 for the 12/15/2026 listing: upset amount $237,815.70, not a judgment amount or asking price. Judgment not published in this list; price remains blank. Verify current status and amounts with county. Source: http://www.co.ocean.nj.us//WebContentFiles//3ec14ac4-25a1-41cd-8c8b-d9996a9d686c.pdf",
-    "snapshot_date": "2026-12-14"
+    "snapshot_date": "2026-12-14",
+    "waze_url": "https://waze.com/ul?q=304%20CEDAR%20DRIVE%2C%20LACEY%20TOWNSHIP%2C%20NJ&navigate=yes"
   },
   {
     "id": "ocean_sheriff-780819",
@@ -2663,7 +2810,8 @@
     "photo_url": null,
     "date_found": null,
     "equity_note": "County sheriff sale snapshot recorded 12/14/2026 for the 12/15/2026 listing: upset amount $318,999.83, not a judgment amount or asking price. Judgment not published in this list; price remains blank. Verify current status and amounts with county. Source: http://www.co.ocean.nj.us//WebContentFiles//3ec14ac4-25a1-41cd-8c8b-d9996a9d686c.pdf",
-    "snapshot_date": "2026-12-14"
+    "snapshot_date": "2026-12-14",
+    "waze_url": "https://waze.com/ul?q=401%20LONGBOAT%20AVENUE%2C%20BEACHWOOD%2C%20NJ&navigate=yes"
   },
   {
     "id": "ocean_sheriff-780820",
@@ -2681,7 +2829,8 @@
     "photo_url": null,
     "date_found": null,
     "equity_note": "County sheriff sale snapshot recorded 12/14/2026 for the 12/15/2026 listing: upset amount $454,761.40, not a judgment amount or asking price. Judgment not published in this list; price remains blank. Verify current status and amounts with county. Source: http://www.co.ocean.nj.us//WebContentFiles//3ec14ac4-25a1-41cd-8c8b-d9996a9d686c.pdf",
-    "snapshot_date": "2026-12-14"
+    "snapshot_date": "2026-12-14",
+    "waze_url": "https://waze.com/ul?q=17%20ENGLEBERG%20TERRACE%2C%20LAKEWOOD%2C%20NJ&navigate=yes"
   },
   {
     "id": "ocean_sheriff-780821",
@@ -2699,7 +2848,8 @@
     "photo_url": null,
     "date_found": null,
     "equity_note": "County sheriff sale snapshot recorded 12/14/2026 for the 12/15/2026 listing: upset amount $82,179.54, not a judgment amount or asking price. Judgment not published in this list; price remains blank. Verify current status and amounts with county. Source: http://www.co.ocean.nj.us//WebContentFiles//3ec14ac4-25a1-41cd-8c8b-d9996a9d686c.pdf",
-    "snapshot_date": "2026-12-14"
+    "snapshot_date": "2026-12-14",
+    "waze_url": "https://waze.com/ul?q=42A%20CAMBRIDGE%20COURT%2C%20LAKEWOOD%2C%20NJ&navigate=yes"
   },
   {
     "id": "ocean_sheriff-780822",
@@ -2717,7 +2867,8 @@
     "photo_url": null,
     "date_found": null,
     "equity_note": "County sheriff sale snapshot recorded 12/14/2026 for the 12/15/2026 listing: upset amount $700,015.99, not a judgment amount or asking price. Judgment not published in this list; price remains blank. Verify current status and amounts with county. Source: http://www.co.ocean.nj.us//WebContentFiles//3ec14ac4-25a1-41cd-8c8b-d9996a9d686c.pdf",
-    "snapshot_date": "2026-12-14"
+    "snapshot_date": "2026-12-14",
+    "waze_url": "https://waze.com/ul?q=1108%204TH%20AVE%2C%20TOMS%20RIVER%2C%20NJ&navigate=yes"
   },
   {
     "id": "ocean_sheriff-780823",
@@ -2735,7 +2886,8 @@
     "photo_url": null,
     "date_found": null,
     "equity_note": "County sheriff sale snapshot recorded 12/14/2026 for the 12/15/2026 listing: upset amount $15,589.86, not a judgment amount or asking price. Judgment not published in this list; price remains blank. Verify current status and amounts with county. Source: http://www.co.ocean.nj.us//WebContentFiles//3ec14ac4-25a1-41cd-8c8b-d9996a9d686c.pdf",
-    "snapshot_date": "2026-12-14"
+    "snapshot_date": "2026-12-14",
+    "waze_url": "https://waze.com/ul?q=1532%20QUINCE%20PLACE%2C%20TOMS%20RIVER%2C%20NJ&navigate=yes"
   },
   {
     "id": "ocean_sheriff-780824",
@@ -2753,7 +2905,8 @@
     "photo_url": null,
     "date_found": null,
     "equity_note": "County sheriff sale snapshot recorded 12/14/2026 for the 12/15/2026 listing: upset amount $341,795.42, not a judgment amount or asking price. Judgment not published in this list; price remains blank. Verify current status and amounts with county. Source: http://www.co.ocean.nj.us//WebContentFiles//3ec14ac4-25a1-41cd-8c8b-d9996a9d686c.pdf",
-    "snapshot_date": "2026-12-14"
+    "snapshot_date": "2026-12-14",
+    "waze_url": "https://waze.com/ul?q=201%20MOHICAN%20LANE%2C%20LITTLE%20EGG%20HARB%2C%20NJ&navigate=yes"
   },
   {
     "id": "ocean_sheriff-780825",
@@ -2771,7 +2924,8 @@
     "photo_url": null,
     "date_found": null,
     "equity_note": "County sheriff sale snapshot recorded 12/14/2026 for the 12/15/2026 listing: upset amount $181,356.80, not a judgment amount or asking price. Judgment not published in this list; price remains blank. Verify current status and amounts with county. Source: http://www.co.ocean.nj.us//WebContentFiles//3ec14ac4-25a1-41cd-8c8b-d9996a9d686c.pdf",
-    "snapshot_date": "2026-12-14"
+    "snapshot_date": "2026-12-14",
+    "waze_url": "https://waze.com/ul?q=373%20E%20MILLSTREAM%20RD%2C%20CREAM%20RIDGE%2C%20NJ&navigate=yes"
   },
   {
     "id": "ocean_sheriff-780826",
@@ -2789,7 +2943,8 @@
     "photo_url": null,
     "date_found": null,
     "equity_note": "County sheriff sale snapshot recorded 12/14/2026 for the 12/15/2026 listing: upset amount $543,417.38, not a judgment amount or asking price. Judgment not published in this list; price remains blank. Verify current status and amounts with county. Source: http://www.co.ocean.nj.us//WebContentFiles//3ec14ac4-25a1-41cd-8c8b-d9996a9d686c.pdf",
-    "snapshot_date": "2026-12-14"
+    "snapshot_date": "2026-12-14",
+    "waze_url": "https://waze.com/ul?q=857%20LINDEN%20AVENUE%2C%20BRICK%2C%20NJ&navigate=yes"
   },
   {
     "id": "ocean_zillow-39535473",
@@ -2807,7 +2962,8 @@
     "photo_url": null,
     "date_found": null,
     "equity_note": null,
-    "snapshot_date": "2026-12-14"
+    "snapshot_date": "2026-12-14",
+    "waze_url": "https://waze.com/ul?q=343%20Dorsey%20Ln%2C%20Bayville%2C%20NJ&navigate=yes"
   },
   {
     "id": "ocean_zillow-466070719",
@@ -2825,7 +2981,8 @@
     "photo_url": "https://photos.zillowstatic.com/fp/93346782b40d33afbc892bf28236a0f4-p_e.webp",
     "date_found": null,
     "equity_note": null,
-    "snapshot_date": "2026-12-14"
+    "snapshot_date": "2026-12-14",
+    "waze_url": "https://waze.com/ul?q=206%20Quadara%20Blvd%2C%20Brick%2C%20NJ&navigate=yes"
   },
   {
     "id": "ocean_zillow-39563583",
@@ -2843,7 +3000,8 @@
     "photo_url": "https://photos.zillowstatic.com/fp/7b688a5722e48f652c14e0922ad59905-p_e.webp",
     "date_found": null,
     "equity_note": null,
-    "snapshot_date": "2026-12-14"
+    "snapshot_date": "2026-12-14",
+    "waze_url": "https://waze.com/ul?q=67%20Blake%20Cir%2C%20Brick%2C%20NJ&navigate=yes"
   },
   {
     "id": "ocean_zillow-39599726",
@@ -2861,7 +3019,8 @@
     "photo_url": "https://photos.zillowstatic.com/fp/7c124163d9bb186e518d3a483a4aeafb-p_e.webp",
     "date_found": null,
     "equity_note": null,
-    "snapshot_date": "2026-12-14"
+    "snapshot_date": "2026-12-14",
+    "waze_url": "https://waze.com/ul?q=2136%20Montgomery%20Rd%2C%20Toms%20River%2C%20NJ&navigate=yes"
   },
   {
     "id": "ocean_zillow-52684327",
@@ -2879,7 +3038,8 @@
     "photo_url": null,
     "date_found": null,
     "equity_note": null,
-    "snapshot_date": "2026-12-14"
+    "snapshot_date": "2026-12-14",
+    "waze_url": "https://waze.com/ul?q=946%20Princewood%20Ave%2C%20Lakewood%2C%20NJ&navigate=yes"
   },
   {
     "id": "ocean_zillow-465563714",
@@ -2897,7 +3057,8 @@
     "photo_url": "https://photos.zillowstatic.com/fp/238896cd779c7a2c65f989c4eea3279f-p_e.webp",
     "date_found": null,
     "equity_note": null,
-    "snapshot_date": "2026-12-14"
+    "snapshot_date": "2026-12-14",
+    "waze_url": "https://waze.com/ul?q=1602%20Byron%20Ct%2C%20Toms%20River%2C%20NJ&navigate=yes"
   },
   {
     "id": "ocean_zillow-39515520",
@@ -2915,7 +3076,8 @@
     "photo_url": "https://photos.zillowstatic.com/fp/a770eed4e02c2c3111e6eb937cf09835-p_e.webp",
     "date_found": null,
     "equity_note": null,
-    "snapshot_date": "2026-12-14"
+    "snapshot_date": "2026-12-14",
+    "waze_url": "https://waze.com/ul?q=450%20E%20Bay%20Ave%2C%20Barnegat%2C%20NJ&navigate=yes"
   },
   {
     "id": "ocean_zillow-39555514",
@@ -2933,7 +3095,8 @@
     "photo_url": "https://photos.zillowstatic.com/fp/9cc563cfa1682e0c94814fe17feda64a-p_e.webp",
     "date_found": null,
     "equity_note": null,
-    "snapshot_date": "2026-12-14"
+    "snapshot_date": "2026-12-14",
+    "waze_url": "https://waze.com/ul?q=77%20Lakeland%20Dr%2C%20Brick%2C%20NJ&navigate=yes"
   },
   {
     "id": "ocean_zillow-466521660",
@@ -2951,7 +3114,8 @@
     "photo_url": "https://photos.zillowstatic.com/fp/43b30e61f7b65ac7500633d9e938e01e-p_e.webp",
     "date_found": null,
     "equity_note": null,
-    "snapshot_date": "2026-12-14"
+    "snapshot_date": "2026-12-14",
+    "waze_url": "https://waze.com/ul?q=9D%20W%20Lake%20Dr%2C%20Manchester%2C%20NJ&navigate=yes"
   },
   {
     "id": "ocean_zillow-87973108",
@@ -2969,7 +3133,8 @@
     "photo_url": "https://photos.zillowstatic.com/fp/af80ee60a3de5f9f635c8b2661cb2a2e-p_e.webp",
     "date_found": null,
     "equity_note": null,
-    "snapshot_date": "2026-12-14"
+    "snapshot_date": "2026-12-14",
+    "waze_url": "https://waze.com/ul?q=66%20Whitewater%20Dr%2C%20Barnegat%2C%20NJ&navigate=yes"
   },
   {
     "id": "ocean_zillow-39579979",
@@ -2987,7 +3152,8 @@
     "photo_url": "https://photos.zillowstatic.com/fp/4e93e378dc8b812bc7af6ad1eb87657f-p_e.webp",
     "date_found": null,
     "equity_note": null,
-    "snapshot_date": "2026-12-14"
+    "snapshot_date": "2026-12-14",
+    "waze_url": "https://waze.com/ul?q=213%20Crest%20Hill%20Rd%2C%20Toms%20River%2C%20NJ&navigate=yes"
   },
   {
     "id": "ocean_zillow-39538070",
@@ -3005,7 +3171,8 @@
     "photo_url": "https://photos.zillowstatic.com/fp/0fda59081529f54642c5a8a0576ba846-p_e.webp",
     "date_found": null,
     "equity_note": null,
-    "snapshot_date": "2026-12-14"
+    "snapshot_date": "2026-12-14",
+    "waze_url": "https://waze.com/ul?q=217%20Oak%20St%2C%20Bayville%2C%20NJ&navigate=yes"
   },
   {
     "id": "ocean_zillow-39648015",
@@ -3023,7 +3190,8 @@
     "photo_url": "https://photos.zillowstatic.com/fp/5022c6b227ccca0526d2119de1bf0772-p_e.webp",
     "date_found": null,
     "equity_note": null,
-    "snapshot_date": "2026-12-14"
+    "snapshot_date": "2026-12-14",
+    "waze_url": "https://waze.com/ul?q=144%20Pershing%20Blvd%2C%20Lavallette%2C%20NJ&navigate=yes"
   },
   {
     "id": "ocean_zillow-240430463",
@@ -3041,7 +3209,8 @@
     "photo_url": "https://photos.zillowstatic.com/fp/61787001f23897ad207d973e818b8a31-p_e.webp",
     "date_found": null,
     "equity_note": null,
-    "snapshot_date": "2026-12-14"
+    "snapshot_date": "2026-12-14",
+    "waze_url": "https://waze.com/ul?q=12%20Cherry%20St%2C%20Barnegat%2C%20NJ&navigate=yes"
   },
   {
     "id": "ocean_zillow-39608330",
@@ -3059,7 +3228,8 @@
     "photo_url": "https://photos.zillowstatic.com/fp/b34aebc89f3e1bb28fd5ea844be3849a-p_e.webp",
     "date_found": null,
     "equity_note": null,
-    "snapshot_date": "2026-12-14"
+    "snapshot_date": "2026-12-14",
+    "waze_url": "https://waze.com/ul?q=218%20Ocean%20Ave%2C%20Island%20Heights%2C%20NJ&navigate=yes"
   },
   {
     "id": "ocean_zillow-39616685",
@@ -3077,7 +3247,8 @@
     "photo_url": "https://photos.zillowstatic.com/fp/dbce4fbed79bfb8728c769f942ec9f28-p_e.webp",
     "date_found": null,
     "equity_note": null,
-    "snapshot_date": "2026-12-14"
+    "snapshot_date": "2026-12-14",
+    "waze_url": "https://waze.com/ul?q=75%20Bates%20Rd%2C%20Jackson%2C%20NJ&navigate=yes"
   },
   {
     "id": "ocean_zillow-39566223",
@@ -3095,7 +3266,8 @@
     "photo_url": "https://photos.zillowstatic.com/fp/43d35b56710c119cc90bbb9dd43b576a-p_e.webp",
     "date_found": null,
     "equity_note": null,
-    "snapshot_date": "2026-12-14"
+    "snapshot_date": "2026-12-14",
+    "waze_url": "https://waze.com/ul?q=335%20Eastham%20Rd%2C%20Point%20Pleasant%20Beach%2C%20NJ&navigate=yes"
   },
   {
     "id": "ocean_zillow-39684691",
@@ -3113,7 +3285,8 @@
     "photo_url": "https://photos.zillowstatic.com/fp/de5ff2765db88d87c867990a7b436ba1-p_e.webp",
     "date_found": null,
     "equity_note": null,
-    "snapshot_date": "2026-12-14"
+    "snapshot_date": "2026-12-14",
+    "waze_url": "https://waze.com/ul?q=601%20Mistletoe%20Ave%20APT%2017%2C%20Point%20Pleasant%20Beach%2C%20NJ&navigate=yes"
   },
   {
     "id": "ocean_zillow-2122582438",
@@ -3131,7 +3304,8 @@
     "photo_url": "https://photos.zillowstatic.com/fp/a50d109e8b9d6a4c39269f1fe48611aa-p_e.webp",
     "date_found": null,
     "equity_note": null,
-    "snapshot_date": "2026-12-14"
+    "snapshot_date": "2026-12-14",
+    "waze_url": "https://waze.com/ul?q=5B%20Swallow%20St%2C%20Manchester%2C%20NJ&navigate=yes"
   },
   {
     "id": "ocean_zillow-39695247",
@@ -3149,7 +3323,8 @@
     "photo_url": "https://photos.zillowstatic.com/fp/939af53ba1e3a9b07b153891ab0f7ff4-p_e.webp",
     "date_found": null,
     "equity_note": null,
-    "snapshot_date": "2026-12-14"
+    "snapshot_date": "2026-12-14",
+    "waze_url": "https://waze.com/ul?q=209%20N%20Ocean%20Ave%2C%20Seaside%20Park%2C%20NJ&navigate=yes"
   },
   {
     "id": "ocean_zillow-39665630",
@@ -3167,7 +3342,8 @@
     "photo_url": "https://photos.zillowstatic.com/fp/a2e1ac0b4d68cd12319f5caa008442b6-p_e.webp",
     "date_found": null,
     "equity_note": null,
-    "snapshot_date": "2026-12-14"
+    "snapshot_date": "2026-12-14",
+    "waze_url": "https://waze.com/ul?q=2148%20Holly%20Hill%20Rd%2C%20Manchester%2C%20NJ&navigate=yes"
   },
   {
     "id": "ocean_zillow-52688268",
@@ -3185,7 +3361,8 @@
     "photo_url": "https://photos.zillowstatic.com/fp/3ff776d18d7f6d768e43b7e2ae6513f4-p_e.webp",
     "date_found": null,
     "equity_note": null,
-    "snapshot_date": "2026-12-14"
+    "snapshot_date": "2026-12-14",
+    "waze_url": "https://waze.com/ul?q=236%20Hiering%20Ave%2C%20Seaside%20Heights%2C%20NJ&navigate=yes"
   },
   {
     "id": "ocean_zillow-465324968",
@@ -3203,7 +3380,8 @@
     "photo_url": "https://photos.zillowstatic.com/fp/fe7746038387f0872b3215add5d96621-p_e.webp",
     "date_found": null,
     "equity_note": null,
-    "snapshot_date": "2026-12-14"
+    "snapshot_date": "2026-12-14",
+    "waze_url": "https://waze.com/ul?q=18D%20Dixie%20Ln%2C%20Jackson%2C%20NJ&navigate=yes"
   },
   {
     "id": "ocean_zillow-39694079",
@@ -3221,7 +3399,8 @@
     "photo_url": "https://photos.zillowstatic.com/fp/6988681f46fd670ae1b6bbf18e2e45bc-p_e.webp",
     "date_found": null,
     "equity_note": null,
-    "snapshot_date": "2026-12-14"
+    "snapshot_date": "2026-12-14",
+    "waze_url": "https://waze.com/ul?q=250%20Fremont%20Ave%2C%20Seaside%20Heights%2C%20NJ&navigate=yes"
   },
   {
     "id": "ocean_zillow-39610163",
@@ -3239,7 +3418,8 @@
     "photo_url": "https://photos.zillowstatic.com/fp/d73ec5874a3dc60dacfe5247052e762e-p_e.webp",
     "date_found": null,
     "equity_note": null,
-    "snapshot_date": "2026-12-14"
+    "snapshot_date": "2026-12-14",
+    "waze_url": "https://waze.com/ul?q=16%20Jenny%20Ln%2C%20Jackson%2C%20NJ&navigate=yes"
   },
   {
     "id": "ocean_zillow-39588963",
@@ -3257,7 +3437,8 @@
     "photo_url": "https://photos.zillowstatic.com/fp/b48f33a18015089b07ab74be7de6c9cd-p_e.webp",
     "date_found": null,
     "equity_note": null,
-    "snapshot_date": "2026-12-14"
+    "snapshot_date": "2026-12-14",
+    "waze_url": "https://waze.com/ul?q=369%20Hilltop%20Rd%2C%20Toms%20River%2C%20NJ&navigate=yes"
   },
   {
     "id": "ocean_zillow-39522529",
@@ -3275,7 +3456,8 @@
     "photo_url": "https://photos.zillowstatic.com/fp/fb55b4f1851d2520bd975f19547cc6d0-p_e.webp",
     "date_found": null,
     "equity_note": null,
-    "snapshot_date": "2026-12-14"
+    "snapshot_date": "2026-12-14",
+    "waze_url": "https://waze.com/ul?q=23%20Chestnut%20St%2C%20Beachwood%2C%20NJ&navigate=yes"
   },
   {
     "id": "ocean_zillow-39603000",
@@ -3293,7 +3475,8 @@
     "photo_url": "https://photos.zillowstatic.com/fp/4d3faad5cecd5011167733472cbdb847-p_e.webp",
     "date_found": null,
     "equity_note": null,
-    "snapshot_date": "2026-12-14"
+    "snapshot_date": "2026-12-14",
+    "waze_url": "https://waze.com/ul?q=119%20W%20Sandpiper%20Way%2C%20Lavallette%2C%20NJ&navigate=yes"
   },
   {
     "id": "ocean_zillow-52683507",
@@ -3311,7 +3494,8 @@
     "photo_url": "https://photos.zillowstatic.com/fp/734f1b16daa0f58efdd762a6f540ead3-p_e.webp",
     "date_found": null,
     "equity_note": null,
-    "snapshot_date": "2026-12-14"
+    "snapshot_date": "2026-12-14",
+    "waze_url": "https://waze.com/ul?q=8%20Brisk%20Ln%2C%20Lakewood%2C%20NJ&navigate=yes"
   },
   {
     "id": "ocean_zillow-2105572329",
@@ -3329,7 +3513,8 @@
     "photo_url": "https://photos.zillowstatic.com/fp/1890abfd2d3af030f7a012163ae681da-p_e.webp",
     "date_found": null,
     "equity_note": null,
-    "snapshot_date": "2026-12-14"
+    "snapshot_date": "2026-12-14",
+    "waze_url": "https://waze.com/ul?q=2708%20Long%20Beach%20Blvd%20%235%2C%20Ship%20Bottom%2C%20NJ&navigate=yes"
   },
   {
     "id": "ocean_zillow-39541259",
@@ -3347,7 +3532,8 @@
     "photo_url": "https://photos.zillowstatic.com/fp/745da4ba877dccc3d1bb906541b519d5-p_e.webp",
     "date_found": null,
     "equity_note": null,
-    "snapshot_date": "2026-12-14"
+    "snapshot_date": "2026-12-14",
+    "waze_url": "https://waze.com/ul?q=159%20Harbor%20Inn%20Rd%2C%20Bayville%2C%20NJ&navigate=yes"
   },
   {
     "id": "ocean_zillow-39635629",
@@ -3365,7 +3551,8 @@
     "photo_url": "https://photos.zillowstatic.com/fp/b926b70fa8fc1ef535b684a98ff77f8d-p_e.webp",
     "date_found": null,
     "equity_note": null,
-    "snapshot_date": "2026-12-14"
+    "snapshot_date": "2026-12-14",
+    "waze_url": "https://waze.com/ul?q=1159%20County%20Line%20Rd%20E%2C%20Lakewood%2C%20NJ&navigate=yes"
   },
   {
     "id": "ocean_zillow-39616650",
@@ -3383,7 +3570,8 @@
     "photo_url": "https://photos.zillowstatic.com/fp/8659adf56c8a7b1248b1b1f21a67f5d3-p_e.webp",
     "date_found": null,
     "equity_note": null,
-    "snapshot_date": "2026-12-14"
+    "snapshot_date": "2026-12-14",
+    "waze_url": "https://waze.com/ul?q=5%20Mulberry%20Ct%2C%20Jackson%2C%20NJ&navigate=yes"
   },
   {
     "id": "ocean_zillow-39640710",
@@ -3401,7 +3589,8 @@
     "photo_url": "https://photos.zillowstatic.com/fp/78f297292f6edf43ba0a3cb5a83dc987-p_e.webp",
     "date_found": null,
     "equity_note": null,
-    "snapshot_date": "2026-12-14"
+    "snapshot_date": "2026-12-14",
+    "waze_url": "https://waze.com/ul?q=285%20Chestnut%20St%2C%20Lakewood%2C%20NJ&navigate=yes"
   },
   {
     "id": "ocean_zillow-52687928",
@@ -3419,7 +3608,8 @@
     "photo_url": "https://photos.zillowstatic.com/fp/f44f14af7cc69a2d1b440df32eb74d72-p_e.webp",
     "date_found": null,
     "equity_note": null,
-    "snapshot_date": "2026-12-14"
+    "snapshot_date": "2026-12-14",
+    "waze_url": "https://waze.com/ul?q=1205%20Barton%20Ave%2C%20Point%20Pleasant%20Beach%2C%20NJ&navigate=yes"
   },
   {
     "id": "ocean_zillow-455966152",
@@ -3437,7 +3627,8 @@
     "photo_url": "https://photos.zillowstatic.com/fp/480c4b74978d2b6df86cdc3a5d9ea6fa-p_e.webp",
     "date_found": null,
     "equity_note": null,
-    "snapshot_date": "2026-12-14"
+    "snapshot_date": "2026-12-14",
+    "waze_url": "https://waze.com/ul?q=2300%20Massachusetts%20Ave%20Trailer%2018%2C%20Toms%20River%2C%20NJ&navigate=yes"
   },
   {
     "id": "ocean_zillow-39691616",
@@ -3455,7 +3646,8 @@
     "photo_url": "https://photos.zillowstatic.com/fp/865a6ffa637a7845e538b460c5ec486f-p_e.webp",
     "date_found": null,
     "equity_note": null,
-    "snapshot_date": "2026-12-14"
+    "snapshot_date": "2026-12-14",
+    "waze_url": "https://waze.com/ul?q=800%20Cedar%20Ave%2C%20Point%20Pleasant%20Beach%2C%20NJ&navigate=yes"
   },
   {
     "id": "ocean_zillow-55350264",
@@ -3473,7 +3665,8 @@
     "photo_url": "https://photos.zillowstatic.com/fp/0b28161137d0e55472afe2d4076b0d6e-p_e.webp",
     "date_found": null,
     "equity_note": null,
-    "snapshot_date": "2026-12-14"
+    "snapshot_date": "2026-12-14",
+    "waze_url": "https://waze.com/ul?q=26%20Ivy%20Hill%20Rd%2C%20Lakewood%2C%20NJ&navigate=yes"
   },
   {
     "id": "ocean_zillow-39583224",
@@ -3491,7 +3684,8 @@
     "photo_url": "https://photos.zillowstatic.com/fp/36216607b88fc4685eb5cc2bdaef3721-p_e.webp",
     "date_found": null,
     "equity_note": null,
-    "snapshot_date": "2026-12-14"
+    "snapshot_date": "2026-12-14",
+    "waze_url": "https://waze.com/ul?q=17%20Fox%20Glove%20Run%2C%20Toms%20River%2C%20NJ&navigate=yes"
   },
   {
     "id": "ocean_zillow-39518276",
@@ -3509,7 +3703,8 @@
     "photo_url": "https://photos.zillowstatic.com/fp/b7697ee8b2d86ed31afdda22de4c0a4e-p_e.webp",
     "date_found": null,
     "equity_note": null,
-    "snapshot_date": "2026-12-14"
+    "snapshot_date": "2026-12-14",
+    "waze_url": "https://waze.com/ul?q=2009%20S%20Bay%20Ave%2C%20Beach%20Haven%2C%20NJ&navigate=yes"
   },
   {
     "id": "ocean_zillow-465902460",
@@ -3527,7 +3722,8 @@
     "photo_url": "https://photos.zillowstatic.com/fp/081f92cb4cdff206c937025313ea7d36-p_e.webp",
     "date_found": null,
     "equity_note": null,
-    "snapshot_date": "2026-12-14"
+    "snapshot_date": "2026-12-14",
+    "waze_url": "https://waze.com/ul?q=261%20Nasto%20Ter%2C%20Brick%2C%20NJ&navigate=yes"
   },
   {
     "id": "ocean_zillow-39664326",
@@ -3545,7 +3741,8 @@
     "photo_url": "https://photos.zillowstatic.com/fp/2b12a0fd6d13fac9f6e5a92fcdf42c28-p_e.webp",
     "date_found": null,
     "equity_note": null,
-    "snapshot_date": "2026-12-14"
+    "snapshot_date": "2026-12-14",
+    "waze_url": "https://waze.com/ul?q=1141%20Commonwealth%20Blvd%2C%20Toms%20River%2C%20NJ&navigate=yes"
   },
   {
     "id": "ocean_zillow-55350012",
@@ -3563,7 +3760,8 @@
     "photo_url": "https://photos.zillowstatic.com/fp/8c6c5733d79a97b56980cc519689f9c2-p_e.webp",
     "date_found": null,
     "equity_note": null,
-    "snapshot_date": "2026-12-14"
+    "snapshot_date": "2026-12-14",
+    "waze_url": "https://waze.com/ul?q=20%20Olivia%20Way%2C%20Jackson%2C%20NJ&navigate=yes"
   },
   {
     "id": "ocean_zillow-39611074",
@@ -3581,7 +3779,8 @@
     "photo_url": "https://photos.zillowstatic.com/fp/f1cbec9ec940ab094dbaf3a267735bed-p_e.webp",
     "date_found": null,
     "equity_note": null,
-    "snapshot_date": "2026-12-14"
+    "snapshot_date": "2026-12-14",
+    "waze_url": "https://waze.com/ul?q=48%20Nature%20Blvd%2C%20Jackson%2C%20NJ&navigate=yes"
   },
   {
     "id": "ocean_zillow-123898048",
@@ -3599,7 +3798,8 @@
     "photo_url": "https://photos.zillowstatic.com/fp/59d8bbb1e236c79d9a820e949e1bffd9-p_e.webp",
     "date_found": null,
     "equity_note": null,
-    "snapshot_date": "2026-12-14"
+    "snapshot_date": "2026-12-14",
+    "waze_url": "https://waze.com/ul?q=14%20June%20St%2C%20Lakewood%2C%20NJ&navigate=yes"
   },
   {
     "id": "ocean_zillow-88939172",
@@ -3617,7 +3817,8 @@
     "photo_url": null,
     "date_found": null,
     "equity_note": null,
-    "snapshot_date": "2026-12-14"
+    "snapshot_date": "2026-12-14",
+    "waze_url": "https://waze.com/ul?q=956%20Madison%20Ave%2C%20Lakewood%2C%20NJ&navigate=yes"
   },
   {
     "id": "ocean_zillow-39541310",
@@ -3635,7 +3836,8 @@
     "photo_url": "https://photos.zillowstatic.com/fp/5ff0aaecb0f28ddd39b1122b9692bda8-p_e.webp",
     "date_found": null,
     "equity_note": null,
-    "snapshot_date": "2026-12-14"
+    "snapshot_date": "2026-12-14",
+    "waze_url": "https://waze.com/ul?q=313%20Vanderwell%20Ave%2C%20Bayville%2C%20NJ&navigate=yes"
   },
   {
     "id": "ocean_zillow-2134730935",
@@ -3653,7 +3855,8 @@
     "photo_url": "https://photos.zillowstatic.com/fp/e39f11531260d478f043403622f1397a-p_e.webp",
     "date_found": null,
     "equity_note": null,
-    "snapshot_date": "2026-12-14"
+    "snapshot_date": "2026-12-14",
+    "waze_url": "https://waze.com/ul?q=48%20Beaver%20Ave%2C%20Whiting%2C%20NJ&navigate=yes"
   },
   {
     "id": "ocean_zillow-39643694",
@@ -3671,7 +3874,8 @@
     "photo_url": "https://photos.zillowstatic.com/fp/5502a408f3e75c0b3e1a8d917ae5aa23-p_e.webp",
     "date_found": null,
     "equity_note": null,
-    "snapshot_date": "2026-12-14"
+    "snapshot_date": "2026-12-14",
+    "waze_url": "https://waze.com/ul?q=39%20Buttonwood%20Ct%2C%20Lakewood%2C%20NJ&navigate=yes"
   },
   {
     "id": "ocean_zillow-39557536",
@@ -3689,7 +3893,8 @@
     "photo_url": "https://photos.zillowstatic.com/fp/523b44f0959fab0c51624e3d06be9e97-p_e.webp",
     "date_found": null,
     "equity_note": null,
-    "snapshot_date": "2026-12-14"
+    "snapshot_date": "2026-12-14",
+    "waze_url": "https://waze.com/ul?q=17%20Chipmunk%20Dr%2C%20Brick%2C%20NJ&navigate=yes"
   },
   {
     "id": "ocean_zillow-65042510",
@@ -3707,7 +3912,8 @@
     "photo_url": null,
     "date_found": null,
     "equity_note": null,
-    "snapshot_date": "2026-12-14"
+    "snapshot_date": "2026-12-14",
+    "waze_url": "https://waze.com/ul?q=74%20Wild%20Dunes%20Way%2C%20Jackson%2C%20NJ&navigate=yes"
   },
   {
     "id": "ocean_zillow-39580106",
@@ -3725,7 +3931,8 @@
     "photo_url": null,
     "date_found": null,
     "equity_note": null,
-    "snapshot_date": "2026-12-14"
+    "snapshot_date": "2026-12-14",
+    "waze_url": "https://waze.com/ul?q=2059%20Nakiska%20Ct%2C%20Toms%20River%2C%20NJ&navigate=yes"
   },
   {
     "id": "ocean_zillow-39512819",
@@ -3743,7 +3950,8 @@
     "photo_url": null,
     "date_found": null,
     "equity_note": null,
-    "snapshot_date": "2026-12-14"
+    "snapshot_date": "2026-12-14",
+    "waze_url": "https://waze.com/ul?q=9%20Sloop%20Ct%2C%20Barnegat%2C%20NJ&navigate=yes"
   },
   {
     "id": "ocean_zillow-39580225",
@@ -3761,7 +3969,8 @@
     "photo_url": "https://photos.zillowstatic.com/fp/421a3c4bfc77d5d30ecfebb4bd581208-p_e.webp",
     "date_found": null,
     "equity_note": null,
-    "snapshot_date": "2026-12-14"
+    "snapshot_date": "2026-12-14",
+    "waze_url": "https://waze.com/ul?q=64%20Stevens%20Rd%2C%20Toms%20River%2C%20NJ&navigate=yes"
   },
   {
     "id": "ocean_zillow-52682881",
@@ -3779,7 +3988,8 @@
     "photo_url": "https://photos.zillowstatic.com/fp/b94962b1f5ac82b578b72b654aad41f5-p_e.webp",
     "date_found": null,
     "equity_note": null,
-    "snapshot_date": "2026-12-14"
+    "snapshot_date": "2026-12-14",
+    "waze_url": "https://waze.com/ul?q=660%20Wright%20Debow%20Rd%2C%20Jackson%2C%20NJ&navigate=yes"
   },
   {
     "id": "ocean_zillow-39534479",
@@ -3797,7 +4007,8 @@
     "photo_url": "https://photos.zillowstatic.com/fp/47834a120cb44719b4958c8a6f31ea73-p_e.webp",
     "date_found": null,
     "equity_note": null,
-    "snapshot_date": "2026-12-14"
+    "snapshot_date": "2026-12-14",
+    "waze_url": "https://waze.com/ul?q=47%20Normanton%20Ct%2C%20Toms%20River%2C%20NJ&navigate=yes"
   },
   {
     "id": "ocean_zillow-464568873",
@@ -3815,7 +4026,8 @@
     "photo_url": "https://photos.zillowstatic.com/fp/2a215d817f941cffc2de6bd9c6a4590c-p_e.webp",
     "date_found": null,
     "equity_note": null,
-    "snapshot_date": "2026-12-14"
+    "snapshot_date": "2026-12-14",
+    "waze_url": "https://waze.com/ul?q=30%20Mobile%20Ln%2C%20Toms%20River%2C%20NJ&navigate=yes"
   },
   {
     "id": "ocean_zillow-39563576",
@@ -3833,7 +4045,8 @@
     "photo_url": "https://photos.zillowstatic.com/fp/fce4b38ac3f6e1c46d27246f41437f33-p_e.webp",
     "date_found": null,
     "equity_note": null,
-    "snapshot_date": "2026-12-14"
+    "snapshot_date": "2026-12-14",
+    "waze_url": "https://waze.com/ul?q=58%20Clay%20Cir%2C%20Brick%2C%20NJ&navigate=yes"
   },
   {
     "id": "ocean_zillow-39535498",
@@ -3851,7 +4064,8 @@
     "photo_url": null,
     "date_found": null,
     "equity_note": null,
-    "snapshot_date": "2026-12-14"
+    "snapshot_date": "2026-12-14",
+    "waze_url": "https://waze.com/ul?q=328%20Dorsey%20Ln%2C%20Bayville%2C%20NJ&navigate=yes"
   },
   {
     "id": "ocean_zillow-39623495",
@@ -3869,7 +4083,8 @@
     "photo_url": "https://photos.zillowstatic.com/fp/36d09d5010b54a1990991c4fd0c01965-p_e.webp",
     "date_found": null,
     "equity_note": null,
-    "snapshot_date": "2026-12-14"
+    "snapshot_date": "2026-12-14",
+    "waze_url": "https://waze.com/ul?q=824%20Anchor%20Dr%2C%20Forked%20River%2C%20NJ&navigate=yes"
   },
   {
     "id": "ocean_zillow-68305393",
@@ -3887,7 +4102,8 @@
     "photo_url": "https://photos.zillowstatic.com/fp/d82ec5a5f35224770761c0c75a8f264e-p_e.webp",
     "date_found": null,
     "equity_note": null,
-    "snapshot_date": "2026-12-14"
+    "snapshot_date": "2026-12-14",
+    "waze_url": "https://waze.com/ul?q=1133%20Grinnell%20Ave%2C%20Toms%20River%2C%20NJ&navigate=yes"
   },
   {
     "id": "ocean_zillow-39643120",
@@ -3905,7 +4121,8 @@
     "photo_url": null,
     "date_found": null,
     "equity_note": null,
-    "snapshot_date": "2026-12-14"
+    "snapshot_date": "2026-12-14",
+    "waze_url": "https://waze.com/ul?q=709B%20Plymouth%20Dr%2C%20Lakewood%2C%20NJ&navigate=yes"
   },
   {
     "id": "ocean_zillow-39632975",
@@ -3923,7 +4140,8 @@
     "photo_url": null,
     "date_found": null,
     "equity_note": null,
-    "snapshot_date": "2026-12-14"
+    "snapshot_date": "2026-12-14",
+    "waze_url": "https://waze.com/ul?q=1182%20W%20County%20Line%20Rd%2C%20Lakewood%2C%20NJ&navigate=yes"
   },
   {
     "id": "ocean_zillow-87972248",
@@ -3941,7 +4159,8 @@
     "photo_url": "https://photos.zillowstatic.com/fp/071173f66b777b65cc9f0dca05f9cd8a-p_e.webp",
     "date_found": null,
     "equity_note": null,
-    "snapshot_date": "2026-12-14"
+    "snapshot_date": "2026-12-14",
+    "waze_url": "https://waze.com/ul?q=7%20Bridle%20Ct%2C%20Jackson%2C%20NJ&navigate=yes"
   },
   {
     "id": "ocean_zillow-52675779",
@@ -3959,7 +4178,8 @@
     "photo_url": "https://photos.zillowstatic.com/fp/696c27f4dbabf38bb21cd87b32d48875-p_e.webp",
     "date_found": null,
     "equity_note": null,
-    "snapshot_date": "2026-12-14"
+    "snapshot_date": "2026-12-14",
+    "waze_url": "https://waze.com/ul?q=174%20Biabou%20Dr%2C%20Toms%20River%2C%20NJ&navigate=yes"
   },
   {
     "id": "ocean_zillow-39536694",
@@ -3977,7 +4197,8 @@
     "photo_url": "https://photos.zillowstatic.com/fp/4b58c9bc9196454e0f72e754ea63fe77-p_e.webp",
     "date_found": null,
     "equity_note": null,
-    "snapshot_date": "2026-12-14"
+    "snapshot_date": "2026-12-14",
+    "waze_url": "https://waze.com/ul?q=90%20Hickory%20Ln%2C%20Bayville%2C%20NJ&navigate=yes"
   },
   {
     "id": "ocean_zillow-52674591",
@@ -3995,7 +4216,8 @@
     "photo_url": "https://photos.zillowstatic.com/fp/2d4daac65a2c9a596105d2c3ee368428-p_e.webp",
     "date_found": null,
     "equity_note": null,
-    "snapshot_date": "2026-12-14"
+    "snapshot_date": "2026-12-14",
+    "waze_url": "https://waze.com/ul?q=79%20Sandpiper%20Rd%2C%20Barnegat%2C%20NJ&navigate=yes"
   },
   {
     "id": "ocean_zillow-2065202012",
@@ -4013,7 +4235,8 @@
     "photo_url": "https://photos.zillowstatic.com/fp/abfe2e422fabe882bdab485bfa8bd128-p_e.webp",
     "date_found": null,
     "equity_note": null,
-    "snapshot_date": "2026-12-14"
+    "snapshot_date": "2026-12-14",
+    "waze_url": "https://waze.com/ul?q=1%20Walnut%20St%20%23A%2C%20Toms%20River%2C%20NJ&navigate=yes"
   },
   {
     "id": "ocean_zillow-39525990",
@@ -4031,7 +4254,8 @@
     "photo_url": "https://photos.zillowstatic.com/fp/a8eaba012cc403fd880fd05db5b8d3a0-p_e.webp",
     "date_found": null,
     "equity_note": null,
-    "snapshot_date": "2026-12-14"
+    "snapshot_date": "2026-12-14",
+    "waze_url": "https://waze.com/ul?q=194%20Biabou%20Dr%2C%20Toms%20River%2C%20NJ&navigate=yes"
   },
   {
     "id": "ocean_zillow-52675663",
@@ -4049,7 +4273,8 @@
     "photo_url": "https://photos.zillowstatic.com/fp/d4801aeadd75501687e5fa0dca5465a6-p_e.webp",
     "date_found": null,
     "equity_note": null,
-    "snapshot_date": "2026-12-14"
+    "snapshot_date": "2026-12-14",
+    "waze_url": "https://waze.com/ul?q=8%20Rio%20Ct%2C%20Toms%20River%2C%20NJ&navigate=yes"
   },
   {
     "id": "ocean_zillow-39520781",
@@ -4067,7 +4292,8 @@
     "photo_url": "https://photos.zillowstatic.com/fp/7342f666f9ad837083fb6cc3a4435619-p_e.webp",
     "date_found": null,
     "equity_note": null,
-    "snapshot_date": "2026-12-14"
+    "snapshot_date": "2026-12-14",
+    "waze_url": "https://waze.com/ul?q=45%20Locker%20St%2C%20Beachwood%2C%20NJ&navigate=yes"
   },
   {
     "id": "ocean_zillow-39531730",
@@ -4085,7 +4311,8 @@
     "photo_url": "https://photos.zillowstatic.com/fp/68bcc34c6affc64c625c869fccd6127f-p_e.webp",
     "date_found": null,
     "equity_note": null,
-    "snapshot_date": "2026-12-14"
+    "snapshot_date": "2026-12-14",
+    "waze_url": "https://waze.com/ul?q=9%20Bennington%20Dr%2C%20Toms%20River%2C%20NJ&navigate=yes"
   },
   {
     "id": "ocean_zillow-466110496",
@@ -4103,7 +4330,8 @@
     "photo_url": null,
     "date_found": null,
     "equity_note": null,
-    "snapshot_date": "2026-12-14"
+    "snapshot_date": "2026-12-14",
+    "waze_url": "https://waze.com/ul?q=4%20W%20Oceanview%20Dr%2C%20Long%20Beach%20Township%2C%20NJ&navigate=yes"
   },
   {
     "id": "ocean_zillow-39514024",
@@ -4121,7 +4349,8 @@
     "photo_url": "https://photos.zillowstatic.com/fp/526980aa0d3b117cf6e4cf7416903d0c-p_e.webp",
     "date_found": null,
     "equity_note": null,
-    "snapshot_date": "2026-12-14"
+    "snapshot_date": "2026-12-14",
+    "waze_url": "https://waze.com/ul?q=42%20Deer%20Run%20Dr%20S%2C%20Barnegat%2C%20NJ&navigate=yes"
   },
   {
     "id": "ocean_zillow-464265812",
@@ -4139,7 +4368,8 @@
     "photo_url": "https://photos.zillowstatic.com/fp/774fcc80d492d3fd13f966bb24af85e9-p_e.webp",
     "date_found": null,
     "equity_note": null,
-    "snapshot_date": "2026-12-14"
+    "snapshot_date": "2026-12-14",
+    "waze_url": "https://waze.com/ul?q=50%20Marigold%20Ln%20%23L%2C%20Little%20Egg%20Harbor%2C%20NJ&navigate=yes"
   },
   {
     "id": "ocean_zillow-175718866",
@@ -4157,7 +4387,8 @@
     "photo_url": null,
     "date_found": null,
     "equity_note": null,
-    "snapshot_date": "2026-12-14"
+    "snapshot_date": "2026-12-14",
+    "waze_url": "https://waze.com/ul?q=504%20W%20Veterans%20Hwy%2C%20Jackson%2C%20NJ&navigate=yes"
   },
   {
     "id": "ocean_zillow-455045475",
@@ -4175,7 +4406,8 @@
     "photo_url": "https://photos.zillowstatic.com/fp/fb097b6589ab0f541a311b6a68b3f01b-p_e.webp",
     "date_found": null,
     "equity_note": null,
-    "snapshot_date": "2026-12-14"
+    "snapshot_date": "2026-12-14",
+    "waze_url": "https://waze.com/ul?q=2300%20Massachusetts%20Ave%20Trailer%2038%2C%20Toms%20River%2C%20NJ&navigate=yes"
   },
   {
     "id": "ocean_zillow-402151951",
@@ -4193,7 +4425,8 @@
     "photo_url": "https://photos.zillowstatic.com/fp/3f376c5f45b6b2d7e75c185f85a5614e-p_e.webp",
     "date_found": null,
     "equity_note": null,
-    "snapshot_date": "2026-12-14"
+    "snapshot_date": "2026-12-14",
+    "waze_url": "https://waze.com/ul?q=1131%20S%20Green%20St%20%23A%2C%20Tuckerton%2C%20NJ&navigate=yes"
   },
   {
     "id": "ocean_zillow-240426289",
@@ -4211,7 +4444,8 @@
     "photo_url": "https://photos.zillowstatic.com/fp/d23a712e656e49f437b312705c9a275d-p_e.webp",
     "date_found": null,
     "equity_note": null,
-    "snapshot_date": "2026-12-14"
+    "snapshot_date": "2026-12-14",
+    "waze_url": "https://waze.com/ul?q=0%20Peach%20Tree%20St%2C%20Jackson%2C%20NJ&navigate=yes"
   },
   {
     "id": "ocean_zillow-39634670",
@@ -4229,7 +4463,8 @@
     "photo_url": "https://photos.zillowstatic.com/fp/72507857a88b3bd75b94971e97701368-p_e.webp",
     "date_found": null,
     "equity_note": null,
-    "snapshot_date": "2026-12-14"
+    "snapshot_date": "2026-12-14",
+    "waze_url": "https://waze.com/ul?q=194%20Colony%20Cir%2C%20Lakewood%2C%20NJ&navigate=yes"
   },
   {
     "id": "ocean_zillow-39665380",
@@ -4247,7 +4482,8 @@
     "photo_url": "https://photos.zillowstatic.com/fp/f9ffa95f9dd40e3379f2a5aadbd8f5d7-p_e.webp",
     "date_found": null,
     "equity_note": null,
-    "snapshot_date": "2026-12-14"
+    "snapshot_date": "2026-12-14",
+    "waze_url": "https://waze.com/ul?q=1732%205th%20Ave%2C%20Toms%20River%2C%20NJ&navigate=yes"
   },
   {
     "id": "ocean_zillow-39580595",
@@ -4265,7 +4501,8 @@
     "photo_url": "https://photos.zillowstatic.com/fp/4aac62e71ad35a5009e409e79c8ca072-p_e.webp",
     "date_found": null,
     "equity_note": null,
-    "snapshot_date": "2026-12-14"
+    "snapshot_date": "2026-12-14",
+    "waze_url": "https://waze.com/ul?q=2%20Castro%20Grove%20Dr%2C%20Toms%20River%2C%20NJ&navigate=yes"
   },
   {
     "id": "ocean_zillow-2086606868",
@@ -4283,7 +4520,8 @@
     "photo_url": "https://photos.zillowstatic.com/fp/8e7093e4ef660776d26ab1853ec94410-p_e.webp",
     "date_found": null,
     "equity_note": null,
-    "snapshot_date": "2026-12-14"
+    "snapshot_date": "2026-12-14",
+    "waze_url": "https://waze.com/ul?q=66%20Perrys%20Ln%2C%20Manahawkin%2C%20NJ&navigate=yes"
   },
   {
     "id": "ocean_zillow-39594860",
@@ -4301,7 +4539,8 @@
     "photo_url": "https://photos.zillowstatic.com/fp/f62fb3ed9eabc53243dcd66ec3b05cf2-p_e.webp",
     "date_found": null,
     "equity_note": null,
-    "snapshot_date": "2026-12-14"
+    "snapshot_date": "2026-12-14",
+    "waze_url": "https://waze.com/ul?q=16%20Point%20Rd%2C%20Toms%20River%2C%20NJ&navigate=yes"
   },
   {
     "id": "ocean_zillow-39603879",
@@ -4319,7 +4558,8 @@
     "photo_url": "https://photos.zillowstatic.com/fp/572c508c69ec3b2976ea3d8ffb2e191a-p_e.webp",
     "date_found": null,
     "equity_note": null,
-    "snapshot_date": "2026-12-14"
+    "snapshot_date": "2026-12-14",
+    "waze_url": "https://waze.com/ul?q=1878%20Skiff%20Ct%2C%20Toms%20River%2C%20NJ&navigate=yes"
   },
   {
     "id": "ocean_zillow-325522817",
@@ -4337,7 +4577,8 @@
     "photo_url": "https://photos.zillowstatic.com/fp/3c4174936c2348aef758902d1fad842f-p_e.webp",
     "date_found": null,
     "equity_note": null,
-    "snapshot_date": "2026-12-14"
+    "snapshot_date": "2026-12-14",
+    "waze_url": "https://waze.com/ul?q=39%20Woodside%20Ln%2C%20Whiting%2C%20NJ&navigate=yes"
   },
   {
     "id": "ocean_zillow-39702370",
@@ -4355,7 +4596,8 @@
     "photo_url": null,
     "date_found": null,
     "equity_note": null,
-    "snapshot_date": "2026-12-14"
+    "snapshot_date": "2026-12-14",
+    "waze_url": "https://waze.com/ul?q=1059%20Sailor%20Dr%2C%20Manahawkin%2C%20NJ&navigate=yes"
   },
   {
     "id": "ocean_zillow-39705646",
@@ -4373,7 +4615,8 @@
     "photo_url": "https://photos.zillowstatic.com/fp/e2b98283e19b8d6422e16cc34a60f0c5-p_e.webp",
     "date_found": null,
     "equity_note": null,
-    "snapshot_date": "2026-12-14"
+    "snapshot_date": "2026-12-14",
+    "waze_url": "https://waze.com/ul?q=59%20David%20Dr%2C%20Manahawkin%2C%20NJ&navigate=yes"
   },
   {
     "id": "ocean_zillow-39677961",
@@ -4391,7 +4634,8 @@
     "photo_url": "https://photos.zillowstatic.com/fp/9ad7dba63097173d1b22c0a19086c8d0-p_e.webp",
     "date_found": null,
     "equity_note": null,
-    "snapshot_date": "2026-12-14"
+    "snapshot_date": "2026-12-14",
+    "waze_url": "https://waze.com/ul?q=2%20Skippers%20Blvd%2C%20Waretown%2C%20NJ&navigate=yes"
   },
   {
     "id": "ocean_zillow-39666697",
@@ -4409,7 +4653,8 @@
     "photo_url": "https://photos.zillowstatic.com/fp/b044a136a8a833c8cc5331703591165a-p_e.webp",
     "date_found": null,
     "equity_note": null,
-    "snapshot_date": "2026-12-14"
+    "snapshot_date": "2026-12-14",
+    "waze_url": "https://waze.com/ul?q=45B%20Cambridge%20Cir%2C%20Manchester%2C%20NJ&navigate=yes"
   },
   {
     "id": "ocean_zillow-65052261",
@@ -4427,7 +4672,8 @@
     "photo_url": "https://photos.zillowstatic.com/fp/323f9514b7e1fa2d086df9c66d4d30f3-p_e.webp",
     "date_found": null,
     "equity_note": null,
-    "snapshot_date": "2026-12-14"
+    "snapshot_date": "2026-12-14",
+    "waze_url": "https://waze.com/ul?q=760%20Opatut%20Ct%2C%20Toms%20River%2C%20NJ&navigate=yes"
   },
   {
     "id": "ocean_zillow-52681947",
@@ -4445,7 +4691,8 @@
     "photo_url": "https://photos.zillowstatic.com/fp/a2709662be91dd1d2351cae190847772-p_e.webp",
     "date_found": null,
     "equity_note": null,
-    "snapshot_date": "2026-12-14"
+    "snapshot_date": "2026-12-14",
+    "waze_url": "https://waze.com/ul?q=3%20Rye%20Ct%2C%20Jackson%2C%20NJ&navigate=yes"
   },
   {
     "id": "ocean_zillow-39551302",
@@ -4463,7 +4710,8 @@
     "photo_url": "https://photos.zillowstatic.com/fp/4f028f3064a42b10b29c000bc51a5709-p_e.webp",
     "date_found": "2026-12-14",
     "equity_note": null,
-    "snapshot_date": "2026-12-14"
+    "snapshot_date": "2026-12-14",
+    "waze_url": "https://waze.com/ul?q=67%20Courtshire%20Dr%2C%20Brick%2C%20NJ&navigate=yes"
   },
   {
     "id": "monmouth_zillow-70160651",
@@ -4481,7 +4729,8 @@
     "photo_url": "https://photos.zillowstatic.com/fp/91f961ba6e5643a62e2f43c05270ccf7-p_e.webp",
     "date_found": null,
     "equity_note": null,
-    "snapshot_date": "2026-12-14"
+    "snapshot_date": "2026-12-14",
+    "waze_url": "https://waze.com/ul?q=108%20Drives%20James%20Parker%20Blvd%20%23D6%2C%20Red%20Bank%2C%20NJ&navigate=yes"
   },
   {
     "id": "monmouth_zillow-64521942",
@@ -4499,7 +4748,8 @@
     "photo_url": null,
     "date_found": null,
     "equity_note": null,
-    "snapshot_date": "2026-12-14"
+    "snapshot_date": "2026-12-14",
+    "waze_url": "https://waze.com/ul?q=188%20Chapel%20Hill%20Rd%2C%20Red%20Bank%2C%20NJ&navigate=yes"
   },
   {
     "id": "monmouth_zillow-39267774",
@@ -4517,7 +4767,8 @@
     "photo_url": "https://photos.zillowstatic.com/fp/360e2036847c86799df7f743e96807cb-p_e.webp",
     "date_found": null,
     "equity_note": null,
-    "snapshot_date": "2026-12-14"
+    "snapshot_date": "2026-12-14",
+    "waze_url": "https://waze.com/ul?q=215%20Oak%20Glen%20Rd%2C%20Howell%2C%20NJ&navigate=yes"
   },
   {
     "id": "monmouth_zillow-39314353",
@@ -4535,7 +4786,8 @@
     "photo_url": "https://photos.zillowstatic.com/fp/708ae713545bbe5f61a2c26528c93e33-p_e.webp",
     "date_found": null,
     "equity_note": null,
-    "snapshot_date": "2026-12-14"
+    "snapshot_date": "2026-12-14",
+    "waze_url": "https://waze.com/ul?q=8%20Elisa%20Dr%2C%20Marlboro%2C%20NJ&navigate=yes"
   },
   {
     "id": "monmouth_zillow-39373803",
@@ -4553,7 +4805,8 @@
     "photo_url": "https://photos.zillowstatic.com/fp/66604ef695678f7abde96bb8f6960fff-p_e.webp",
     "date_found": null,
     "equity_note": null,
-    "snapshot_date": "2026-12-14"
+    "snapshot_date": "2026-12-14",
+    "waze_url": "https://waze.com/ul?q=900%20Keith%20Ave%2C%20Spring%20Lake%2C%20NJ&navigate=yes"
   },
   {
     "id": "monmouth_zillow-39320326",
@@ -4571,7 +4824,8 @@
     "photo_url": "https://photos.zillowstatic.com/fp/21c17af4325f423d28a998a8ae552ebf-p_e.webp",
     "date_found": null,
     "equity_note": null,
-    "snapshot_date": "2026-12-14"
+    "snapshot_date": "2026-12-14",
+    "waze_url": "https://waze.com/ul?q=83%20Palmer%20St%2C%20Belford%2C%20NJ&navigate=yes"
   },
   {
     "id": "monmouth_zillow-39249297",
@@ -4589,7 +4843,8 @@
     "photo_url": "https://photos.zillowstatic.com/fp/db90c596e897a9df0a4dc678165c8336-p_e.webp",
     "date_found": null,
     "equity_note": null,
-    "snapshot_date": "2026-12-14"
+    "snapshot_date": "2026-12-14",
+    "waze_url": "https://waze.com/ul?q=324%20Jackson%20Mills%20Rd%2C%20Freehold%2C%20NJ&navigate=yes"
   },
   {
     "id": "monmouth_zillow-466762823",
@@ -4607,7 +4862,8 @@
     "photo_url": "https://photos.zillowstatic.com/fp/7b9648f764a18d3eca4fa739ab69be94-p_e.webp",
     "date_found": null,
     "equity_note": null,
-    "snapshot_date": "2026-12-14"
+    "snapshot_date": "2026-12-14",
+    "waze_url": "https://waze.com/ul?q=380%20Main%20St%20E%2C%20Manasquan%2C%20NJ&navigate=yes"
   },
   {
     "id": "monmouth_zillow-70165606",
@@ -4625,7 +4881,8 @@
     "photo_url": "https://photos.zillowstatic.com/fp/f65b29b01e6b467ead78b1493ecbcdd0-p_e.webp",
     "date_found": null,
     "equity_note": null,
-    "snapshot_date": "2026-12-14"
+    "snapshot_date": "2026-12-14",
+    "waze_url": "https://waze.com/ul?q=81%20S%20Manor%20Ct%20%238001%2C%20Wall%20Township%2C%20NJ&navigate=yes"
   },
   {
     "id": "monmouth_zillow-39234556",
@@ -4643,7 +4900,8 @@
     "photo_url": "https://photos.zillowstatic.com/fp/9b43ab0d71a5c461aaec444f93b9f0e3-p_e.webp",
     "date_found": null,
     "equity_note": null,
-    "snapshot_date": "2026-12-14"
+    "snapshot_date": "2026-12-14",
+    "waze_url": "https://waze.com/ul?q=8%20Heath%20St%2C%20Eatontown%2C%20NJ&navigate=yes"
   },
   {
     "id": "monmouth_zillow-464669763",
@@ -4661,7 +4919,8 @@
     "photo_url": "https://photos.zillowstatic.com/fp/9907d57589acb52fba0f49344f52dacc-p_e.webp",
     "date_found": null,
     "equity_note": null,
-    "snapshot_date": "2026-12-14"
+    "snapshot_date": "2026-12-14",
+    "waze_url": "https://waze.com/ul?q=44%20Pinckney%20Rd%20APT%20C%2C%20Red%20Bank%2C%20NJ&navigate=yes"
   },
   {
     "id": "monmouth_zillow-39269336",
@@ -4679,7 +4938,8 @@
     "photo_url": "https://photos.zillowstatic.com/fp/2573ca6f1f2526831357910c2137ed5b-p_e.webp",
     "date_found": null,
     "equity_note": null,
-    "snapshot_date": "2026-12-14"
+    "snapshot_date": "2026-12-14",
+    "waze_url": "https://waze.com/ul?q=203%20Sunset%20Ln%2C%20Howell%2C%20NJ&navigate=yes"
   },
   {
     "id": "monmouth_zillow-39303721",
@@ -4697,7 +4957,8 @@
     "photo_url": "https://photos.zillowstatic.com/fp/ad6282388078e2d867d15b1426254083-p_e.webp",
     "date_found": null,
     "equity_note": null,
-    "snapshot_date": "2026-12-14"
+    "snapshot_date": "2026-12-14",
+    "waze_url": "https://waze.com/ul?q=119%201st%20Ave%2C%20Manasquan%2C%20NJ&navigate=yes"
   },
   {
     "id": "monmouth_zillow-70158945",
@@ -4715,7 +4976,8 @@
     "photo_url": "https://photos.zillowstatic.com/fp/2aabd2a3fe83ca2fc6109d20ac943c9a-p_e.webp",
     "date_found": null,
     "equity_note": null,
-    "snapshot_date": "2026-12-14"
+    "snapshot_date": "2026-12-14",
+    "waze_url": "https://waze.com/ul?q=904%20Alpine%20Trl%2C%20Neptune%2C%20NJ&navigate=yes"
   },
   {
     "id": "monmouth_zillow-39269010",
@@ -4733,7 +4995,8 @@
     "photo_url": "https://photos.zillowstatic.com/fp/8dbda630fd382f82a58bd8369baabc85-p_e.webp",
     "date_found": null,
     "equity_note": null,
-    "snapshot_date": "2026-12-14"
+    "snapshot_date": "2026-12-14",
+    "waze_url": "https://waze.com/ul?q=56%20Bernard%20Dr%2C%20Howell%2C%20NJ&navigate=yes"
   },
   {
     "id": "monmouth_zillow-2089021807",
@@ -4751,7 +5014,8 @@
     "photo_url": "https://photos.zillowstatic.com/fp/6a8a141fc3320d56cff80fadb2ad5be5-p_e.webp",
     "date_found": null,
     "equity_note": null,
-    "snapshot_date": "2026-12-14"
+    "snapshot_date": "2026-12-14",
+    "waze_url": "https://waze.com/ul?q=13%20Calvert%20Ave%20%231%2C%20Long%20Branch%2C%20NJ&navigate=yes"
   },
   {
     "id": "monmouth_zillow-39374606",
@@ -4769,7 +5033,8 @@
     "photo_url": "https://photos.zillowstatic.com/fp/426969b8266c31887eda670b25425612-p_e.webp",
     "date_found": null,
     "equity_note": null,
-    "snapshot_date": "2026-12-14"
+    "snapshot_date": "2026-12-14",
+    "waze_url": "https://waze.com/ul?q=23%20Gloria%20Ct%2C%20Tinton%20Falls%2C%20NJ&navigate=yes"
   },
   {
     "id": "monmouth_zillow-39288373",
@@ -4787,7 +5052,8 @@
     "photo_url": null,
     "date_found": null,
     "equity_note": null,
-    "snapshot_date": "2026-12-14"
+    "snapshot_date": "2026-12-14",
+    "waze_url": "https://waze.com/ul?q=687%20Morford%20Ave%2C%20Long%20Branch%2C%20NJ&navigate=yes"
   },
   {
     "id": "monmouth_zillow-39301653",
@@ -4805,7 +5071,8 @@
     "photo_url": "https://photos.zillowstatic.com/fp/ca0056c33b802be535c1f189ea8d8847-p_e.webp",
     "date_found": "2026-12-14",
     "equity_note": null,
-    "snapshot_date": "2026-12-14"
+    "snapshot_date": "2026-12-14",
+    "waze_url": "https://waze.com/ul?q=9%20Tamar%20Ct%2C%20Manalapan%2C%20NJ&navigate=yes"
   },
   {
     "id": "monmouth_zillow-61906987",
@@ -4823,7 +5090,8 @@
     "photo_url": "https://photos.zillowstatic.com/fp/3c6d6ac46698d58983e5b89109e14b66-p_e.webp",
     "date_found": null,
     "equity_note": null,
-    "snapshot_date": "2026-12-14"
+    "snapshot_date": "2026-12-14",
+    "waze_url": "https://waze.com/ul?q=364%20Westwood%20Ave%20APT%2032%2C%20Long%20Branch%2C%20NJ&navigate=yes"
   },
   {
     "id": "monmouth_zillow-39295540",
@@ -4841,7 +5109,8 @@
     "photo_url": "https://photos.zillowstatic.com/fp/10346565a406e2ea0cc880be18b37379-p_e.webp",
     "date_found": null,
     "equity_note": null,
-    "snapshot_date": "2026-12-14"
+    "snapshot_date": "2026-12-14",
+    "waze_url": "https://waze.com/ul?q=231%20Medford%20Ct%20Unit%20F%2C%20Manalapan%2C%20NJ&navigate=yes"
   },
   {
     "id": "monmouth_zillow-39361409",
@@ -4859,7 +5128,8 @@
     "photo_url": "https://photos.zillowstatic.com/fp/5e57a330f0aab7aac310736c687157f7-p_e.webp",
     "date_found": null,
     "equity_note": null,
-    "snapshot_date": "2026-12-14"
+    "snapshot_date": "2026-12-14",
+    "waze_url": "https://waze.com/ul?q=157%20Manor%20Dr%20%231505%2C%20Red%20Bank%2C%20NJ&navigate=yes"
   },
   {
     "id": "monmouth_zillow-39352250",
@@ -4877,7 +5147,8 @@
     "photo_url": "https://photos.zillowstatic.com/fp/d64c588711bfc122f01d8d0ba8a86e1e-p_e.webp",
     "date_found": null,
     "equity_note": null,
-    "snapshot_date": "2026-12-14"
+    "snapshot_date": "2026-12-14",
+    "waze_url": "https://waze.com/ul?q=10%20Johnston%20St%2C%20Oakhurst%2C%20NJ&navigate=yes"
   },
   {
     "id": "monmouth_zillow-39218259",
@@ -4895,7 +5166,8 @@
     "photo_url": null,
     "date_found": null,
     "equity_note": null,
-    "snapshot_date": "2026-12-14"
+    "snapshot_date": "2026-12-14",
+    "waze_url": null
   },
   {
     "id": "monmouth_zillow-39277914",
@@ -4913,7 +5185,8 @@
     "photo_url": null,
     "date_found": null,
     "equity_note": null,
-    "snapshot_date": "2026-12-14"
+    "snapshot_date": "2026-12-14",
+    "waze_url": "https://waze.com/ul?q=21%20Woodland%20Ave%2C%20Keansburg%2C%20NJ&navigate=yes"
   },
   {
     "id": "monmouth_zillow-457309689",
@@ -4931,7 +5204,8 @@
     "photo_url": "https://photos.zillowstatic.com/fp/2d08dfa998863f97147c3f904c67587a-p_e.webp",
     "date_found": null,
     "equity_note": null,
-    "snapshot_date": "2026-12-14"
+    "snapshot_date": "2026-12-14",
+    "waze_url": "https://waze.com/ul?q=406%20Osborne%20Ave%2C%20Brielle%2C%20NJ&navigate=yes"
   },
   {
     "id": "monmouth_zillow-462768686",
@@ -4949,7 +5223,8 @@
     "photo_url": "https://photos.zillowstatic.com/fp/9ba7ce1884a66d00855a014a7a26a5f4-p_e.webp",
     "date_found": null,
     "equity_note": null,
-    "snapshot_date": "2026-12-14"
+    "snapshot_date": "2026-12-14",
+    "waze_url": "https://waze.com/ul?q=605%20Saint%20Andrews%20Pl%20%23605%2C%20Englishtown%2C%20NJ&navigate=yes"
   },
   {
     "id": "monmouth_zillow-2072036068",
@@ -4967,7 +5242,8 @@
     "photo_url": "https://photos.zillowstatic.com/fp/adabb9a97fd874b840a8579ce60d6d38-p_e.webp",
     "date_found": null,
     "equity_note": null,
-    "snapshot_date": "2026-12-14"
+    "snapshot_date": "2026-12-14",
+    "waze_url": "https://waze.com/ul?q=198%20Manor%20E%20%23I-98%2C%20Red%20Bank%2C%20NJ&navigate=yes"
   },
   {
     "id": "monmouth_zillow-39337951",
@@ -4985,7 +5261,8 @@
     "photo_url": "https://photos.zillowstatic.com/fp/b9d7185b01ea57607d1b111028b7722a-p_e.webp",
     "date_found": null,
     "equity_note": null,
-    "snapshot_date": "2026-12-14"
+    "snapshot_date": "2026-12-14",
+    "waze_url": "https://waze.com/ul?q=16%20Perrine%20Cir%2C%20Millstone%20Township%2C%20NJ&navigate=yes"
   },
   {
     "id": "monmouth_zillow-466071985",
@@ -5003,7 +5280,8 @@
     "photo_url": "https://photos.zillowstatic.com/fp/91ea4a331fa0c989d2bb4ac3bf214f8f-p_e.webp",
     "date_found": null,
     "equity_note": null,
-    "snapshot_date": "2026-12-14"
+    "snapshot_date": "2026-12-14",
+    "waze_url": "https://waze.com/ul?q=99%20Carlisle%20Ct%2C%20Howell%2C%20NJ&navigate=yes"
   },
   {
     "id": "monmouth_zillow-53359614",
@@ -5021,7 +5299,8 @@
     "photo_url": "https://photos.zillowstatic.com/fp/ca752ab966f31c27e5a815f18505d7ef-p_e.webp",
     "date_found": null,
     "equity_note": null,
-    "snapshot_date": "2026-12-14"
+    "snapshot_date": "2026-12-14",
+    "waze_url": "https://waze.com/ul?q=13%20Sam%20Dr%2C%20Tinton%20Falls%2C%20NJ&navigate=yes"
   },
   {
     "id": "monmouth_zillow-39348098",
@@ -5039,7 +5318,8 @@
     "photo_url": "https://photos.zillowstatic.com/fp/19717dd4c755424764b01123ea7366af-p_e.webp",
     "date_found": null,
     "equity_note": null,
-    "snapshot_date": "2026-12-14"
+    "snapshot_date": "2026-12-14",
+    "waze_url": "https://waze.com/ul?q=11%20Jumping%20Brook%20Dr%2C%20Neptune%2C%20NJ&navigate=yes"
   },
   {
     "id": "monmouth_zillow-39355044",
@@ -5057,7 +5337,8 @@
     "photo_url": "https://photos.zillowstatic.com/fp/9ba58bc990a62ed9618097b5ad9d7718-p_e.webp",
     "date_found": null,
     "equity_note": null,
-    "snapshot_date": "2026-12-14"
+    "snapshot_date": "2026-12-14",
+    "waze_url": "https://waze.com/ul?q=52%20Ascot%20Dr%2C%20Ocean%2C%20NJ&navigate=yes"
   },
   {
     "id": "monmouth_zillow-39361353",
@@ -5075,7 +5356,8 @@
     "photo_url": "https://photos.zillowstatic.com/fp/2a58e6bc60d4745ef9d5a3283dbefa91-p_e.webp",
     "date_found": null,
     "equity_note": null,
-    "snapshot_date": "2026-12-14"
+    "snapshot_date": "2026-12-14",
+    "waze_url": "https://waze.com/ul?q=100%20Manor%20Dr%20%23909%2C%20Red%20Bank%2C%20NJ&navigate=yes"
   },
   {
     "id": "monmouth_zillow-39357042",
@@ -5093,7 +5375,8 @@
     "photo_url": "https://photos.zillowstatic.com/fp/2782681ddfc264880fa47a313b5ef4c1-p_e.webp",
     "date_found": null,
     "equity_note": null,
-    "snapshot_date": "2026-12-14"
+    "snapshot_date": "2026-12-14",
+    "waze_url": "https://waze.com/ul?q=1318%20Vina%20Ave%2C%20Ocean%2C%20NJ&navigate=yes"
   },
   {
     "id": "monmouth_zillow-39263627",
@@ -5111,7 +5394,8 @@
     "photo_url": null,
     "date_found": null,
     "equity_note": null,
-    "snapshot_date": "2026-12-14"
+    "snapshot_date": "2026-12-14",
+    "waze_url": "https://waze.com/ul?q=22%20Evergreen%20Pl%2C%20Howell%2C%20NJ&navigate=yes"
   },
   {
     "id": "monmouth_zillow-114472848",
@@ -5129,7 +5413,8 @@
     "photo_url": "https://photos.zillowstatic.com/fp/61ae66229d54d0205901f6cb76c5750a-p_e.webp",
     "date_found": null,
     "equity_note": null,
-    "snapshot_date": "2026-12-14"
+    "snapshot_date": "2026-12-14",
+    "waze_url": "https://waze.com/ul?q=12%20Pate%20Dr%2C%20Middletown%2C%20NJ&navigate=yes"
   },
   {
     "id": "monmouth_zillow-53359996",
@@ -5147,7 +5432,8 @@
     "photo_url": null,
     "date_found": "2026-12-14",
     "equity_note": null,
-    "snapshot_date": "2026-12-14"
+    "snapshot_date": "2026-12-14",
+    "waze_url": "https://waze.com/ul?q=37%20School%20House%20Rd%2C%20Cream%20Ridge%2C%20NJ&navigate=yes"
   },
   {
     "id": "monmouth_zillow-39225253",
@@ -5165,7 +5451,8 @@
     "photo_url": null,
     "date_found": "2026-12-14",
     "equity_note": null,
-    "snapshot_date": "2026-12-14"
+    "snapshot_date": "2026-12-14",
+    "waze_url": "https://waze.com/ul?q=205%2019th%20Ave%2C%20Belmar%2C%20NJ&navigate=yes"
   },
   {
     "id": "owner-317-occidental",
@@ -5183,7 +5470,8 @@
     "photo_url": "https://cdn.datafloat.com/CAL_PUBLIC/MLSPhotos/CRMCMN/1192910630_1.jpg",
     "date_found": "2026-12-06",
     "equity_note": null,
-    "snapshot_date": null
+    "snapshot_date": null,
+    "waze_url": "https://waze.com/ul?q=317%20N%20Occidental%20Blvd%2C%20Los%20Angeles%2C%20CA&navigate=yes"
   },
   {
     "id": "lofty-8201-madison",
@@ -5201,7 +5489,8 @@
     "photo_url": null,
     "date_found": "2026-12-08",
     "equity_note": "Value and financing structure unverified; offering description and mortgage tag conflict.",
-    "snapshot_date": null
+    "snapshot_date": null,
+    "waze_url": "https://waze.com/ul?q=8201%20Madison%20Ave%2C%20Cleveland%2C%20OH&navigate=yes"
   },
   {
     "id": "denver-federal-6",
@@ -5219,7 +5508,8 @@
     "photo_url": "https://d36xftgacqn2p.cloudfront.net/listingphotos6/2516852-1.jpg",
     "date_found": "2026-12-14",
     "equity_note": "equity unverified: same-building comparisons are too thin to value the offered units.",
-    "snapshot_date": null
+    "snapshot_date": null,
+    "waze_url": "https://waze.com/ul?q=3100%20S%20Federal%20Blvd%2C%20Units%20207%2C%20215%2C%20219%2C%20227%2C%20324%2C%20328%2C%20Denver%2C%20CO&navigate=yes"
   },
   {
     "id": "vincentown-128-route-72",
@@ -5237,7 +5527,8 @@
     "photo_url": "https://sparkmark-cdn.flexmls.cloud/e1/RlMB7wGTRE003dcXFlI2FZTelWIRFU5jW8yOWb_9XZFo0iLsGwLhoXkbBkZOKqhYEnFlcDfI_Pwf3-M6el6zQk790ZsNBDgaQpXt27wvUH8T6HQAk_aGs2c5wdyI8RkQ5XoducFt8l3ZZsCJTU2RYC0Nh07ZbAmHwnfIk0IPQSibod-13izjHeG3fGjd9t0bk4CYjQ",
     "date_found": "2026-12-14",
     "equity_note": "equity unverified: one comparable sale is too thin.",
-    "snapshot_date": null
+    "snapshot_date": null,
+    "waze_url": "https://waze.com/ul?q=128%20Route%2072%2C%20Vincentown%2C%20NJ&navigate=yes"
   },
   {
     "id": "matthews-mf-691-elizabeth-ave-15-goldsmith-ave-2",
@@ -5257,7 +5548,8 @@
     "photo_url": "https://images1.showcase.com/i2/3tmuSk7TcyDKYpf5ss-qVc55PlzyKNomPMp1eLGquA/116/image.jpg",
     "date_found": "2026-12-16",
     "snapshot_date": "2026-12-16",
-    "equity_note": "Equity unverified: insufficient comparable recent sales matching property type, condition and size."
+    "equity_note": "Equity unverified: insufficient comparable recent sales matching property type, condition and size.",
+    "waze_url": null
   },
   {
     "id": "momls-22635215",
@@ -5277,6 +5569,7 @@
     "photo_url": "https://sparkmark-cdn.flexmls.cloud/e1/RlMBq0M7XPzbh7RooCJBvG9g6tzIr8RybLVmITdYqCbyQILPd1Sy4V4m0XHcbTWRCOVWB7dNkoccdHne1BDqG65XQ2qqs_fZPbCT4BEtbCaUY-4IDT9Xm0LIlfmAguyBWKAYYRXFAWJXj3u4_HhAeabAyw2y8TgfcjjSxpkpeqzp1gWr6IyL",
     "date_found": "2026-12-16",
     "snapshot_date": "2026-12-16",
-    "equity_note": "Equity unverified: no comparable same-town land sales of similar size and use established."
+    "equity_note": "Equity unverified: no comparable same-town land sales of similar size and use established.",
+    "waze_url": "https://waze.com/ul?q=000%20Whiteville%20Road%2C%20Jackson%2C%20NJ%2008527&navigate=yes"
   }
 ]
