@@ -6806,5 +6806,25 @@
     "date_found": "2026-12-18",
     "snapshot_date": "2026-12-18",
     "equity_note": "not established"
+  },
+  {
+    "id": "landwatch-425376517",
+    "listing_kind": "cash - financing not stated",
+    "address": "58 Johnson Lane, Jackson, NJ 08527",
+    "town": "Jackson",
+    "county": "Ocean",
+    "state": "NJ",
+    "price": 125000,
+    "property_type": "land",
+    "units": null,
+    "bedrooms": null,
+    "acreage": 1.41,
+    "financing_type": "financing not stated",
+    "financing_details": "No owner financing or assumable loan stated. Wooded lot zoned R1 for a single-family home. Septic system required.",
+    "source_url": "https://www.landwatch.com/ocean-county-new-jersey-homesite-for-sale/pid/425376517",
+    "photo_url": "https://sparkmark-cdn.flexmls.cloud/e1/RlMB5BYFz1eN4M72lVWqEnfOXmCTqqLDNd0koavggLO0kHe3KENRNdUWss_D3EszuEsshXm47sZnYXyoHaHZHNgUvrrmfwBZWmNJLlAJIljeKq7N8pPWEDCfnSpkJFTCIXMRl7Pb1ad_MkeLYHA4JnP5ryP8RdKSUVtkvbiZ6EfevAKzh4Mf",
+    "date_found": "2026-12-18",
+    "snapshot_date": "2026-12-18",
+    "equity_note": "Equity unverified: no sufficiently comparable recent vacant land sales with matching approvals and condition established."
   }
 ]
