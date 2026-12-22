@@ -7097,5 +7097,25 @@
     "financing_details": "Sheriff sale FOR-26002543; status: Scheduled; listed sale date: 2/22/2027.",
     "source_url": "https://salesweb.civilview.com/Sales/SaleDetails?PropertyId=2309825842",
     "snapshot_date": "2026-12-22"
+  },
+  {
+    "id": "momls-22636481",
+    "listing_kind": "cash - financing not stated",
+    "address": "575 Whitecomb Street, Jackson, NJ 08527",
+    "town": "Jackson",
+    "county": "Ocean",
+    "state": "NJ",
+    "price": 299000,
+    "property_type": "land",
+    "units": null,
+    "bedrooms": null,
+    "acreage": 2.38,
+    "financing_type": "financing not stated",
+    "financing_details": "Residential-zoned wooded land; financing not stated, not confirmed cash-only. Listed to be sold in conjunction with 571 Whitecomb Avenue, separately listed at $699,000; combined price and terms need confirmation. Occupancy and rent not stated.",
+    "source_url": "https://www.weichert.com/139527221/",
+    "photo_url": "https://d36xftgacqn2p.cloudfront.net/listingphotos135/22636481-1.jpg",
+    "date_found": "2026-12-22",
+    "snapshot_date": "2026-12-22",
+    "equity_note": "Equity unverified: 6 Fagans Run, Jackson, 2.06-acre residential land sold for $450,000 on 2026-09-29, but that lot was build-ready with septic, well, engineering and township approvals in a luxury community. The subject is required to be sold with a house; available evidence is too thin and different to value the package. https://resourcesrealestate.com/sold-listing/detail/1199861209/6-Fagans-Run-Jackson-NJ"
   }
 ]
