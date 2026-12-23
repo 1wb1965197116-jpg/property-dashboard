@@ -7299,5 +7299,25 @@
     "date_found": "2026-12-23",
     "snapshot_date": "2026-12-23",
     "equity_note": "not established"
+  },
+  {
+    "id": "momls-22624429",
+    "listing_kind": "land for sale",
+    "address": "0 Lakehurst Avenue",
+    "town": "Jackson",
+    "county": "Ocean",
+    "state": "NJ",
+    "price": 375000,
+    "property_type": "land",
+    "units": null,
+    "bedrooms": null,
+    "acreage": 2.2,
+    "financing_type": "financing not stated",
+    "financing_details": "Financing terms and rental income not stated. Residential-zoned wooded land; listing describes an outbuilding.",
+    "source_url": "https://www.landsearch.com/properties/lakehurst-ave-jackson-township-nj-08527/5473045",
+    "photo_url": "https://cdn.landsearch.com/listings/4VVK7/large/jackson-township-nj-176854662.jpg",
+    "date_found": "2026-12-23",
+    "snapshot_date": "2026-12-23",
+    "equity_note": "Equity unverified: insufficient comparable same-town sold land with similar characteristics. 6 Fagans Run is a build-ready lot with approvals, limiting comparability."
   }
 ]
