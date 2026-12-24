@@ -7319,5 +7319,25 @@
     "date_found": "2026-12-23",
     "snapshot_date": "2026-12-23",
     "equity_note": "Equity unverified: insufficient comparable same-town sold land with similar characteristics. 6 Fagans Run is a build-ready lot with approvals, limiting comparability."
+  },
+  {
+    "id": "zillow-467264959",
+    "listing_kind": "FSBO",
+    "address": "30A Michigan Ave, Whiting, NJ 08759",
+    "town": "Whiting",
+    "county": "Ocean",
+    "state": "NJ",
+    "price": 58000,
+    "property_type": null,
+    "units": null,
+    "bedrooms": 2,
+    "acreage": null,
+    "financing_type": null,
+    "financing_details": null,
+    "source_url": "https://www.zillow.com/homedetails/30A-Michigan-Ave-Whiting-NJ-08759/467264959_zpid/",
+    "photo_url": "https://photos.zillowstatic.com/fp/2c6230819892eba034e03160982dde7d-p_e.jpg",
+    "date_found": "2026-12-24",
+    "snapshot_date": "2026-12-24",
+    "equity_note": "not established"
   }
 ]
